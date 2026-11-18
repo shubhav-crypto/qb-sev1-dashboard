@@ -15,12 +15,25 @@ from __future__ import annotations
 import argparse
 import glob
 import json
+import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 MANAGERS = ["Nikhil", "Jyothirmayee", "Shubha", "Mirza", "Sai Vikram", "Rohit"]
 HISTORY_CAP = 200
+
+
+def default_runner() -> str:
+    """Who is refreshing: GitHub/GitSoma login via gh, else git user.name."""
+    for cmd in (["gh", "api", "user", "--jq", ".login"], ["git", "config", "user.name"]):
+        try:
+            out = subprocess.run(cmd, capture_output=True, text=True, timeout=15).stdout.strip()
+        except (OSError, subprocess.SubprocessError):
+            out = ""
+        if out:
+            return out
+    return "unknown"
 
 
 def public_case(case):
@@ -85,6 +98,7 @@ def build(work: Path) -> dict:
     return {
         "meta": {
             "generated": generated,
+            "refreshedBy": default_runner(),
             "source": "OrgCS (Case, Severity_Level__c = Level 1 - Critical, open) + Slack sev1 channels",
             "managers": MANAGERS,
             "totalOpen": len(out),

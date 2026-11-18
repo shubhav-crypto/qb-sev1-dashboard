@@ -11,11 +11,13 @@ allowed-tools:
 
 # Live Sev1 Audit refresh
 
-The dashboard is static (GitHub Pages). The tab reads `live-sev1.json` + `live-sev1-history.json`; ages and health flags are computed in the browser. This skill regenerates those files. It needs the OrgCS and Slack MCP tools, so it runs in an AI session, not as a cron script.
+The dashboard is static (GitSoma Pages: https://git.soma.salesforce.com/pages/shubha-v/qb-sev1-dashboard/). The tab reads `live-sev1.json` + `live-sev1-history.json`; ages and health flags are computed in the browser. This skill regenerates those files. It needs the OrgCS and Slack MCP tools, so it runs in an AI session, not as a cron script. Anyone with write access to the repo can run it from a clone; the guard in step 0 stops two people refreshing at once. Everything against OrgCS and Slack is read-only: never post, react or send in Slack, and never publish message text, case comments or links.
 
 Managers (OrgCS `User.Name`): Nikhil Srivastava · Jyothirmayee Ramineni · Shubha V · Mirza Ameer Ali Baig · Sai Vikram Kinnera · Rohit Kala.
 
 ## Steps
+
+0. **Guard against double runs.** `python3 skills/live-sev1/scripts/cic_publish.py --set sev1 check --window 30` pulls `main` and prints JSON. If `"skip": true`, someone else refreshed less than 30 minutes ago: say "Skipped: refreshed <ageMin> min ago by <refreshedBy>" and stop. If `"ok": false`, report the error and stop.
 
 1. **Owners → manager.** `Case.Owner.Manager` is not a valid path, and `Case_Owner_s_Manager__c` is mostly empty. Resolve via users:
    ```sql
@@ -39,7 +41,7 @@ Managers (OrgCS `User.Name`): Nikhil Srivastava · Jyothirmayee Ramineni · Shub
    `{caseNum, subject, status, subStatus, account, owner, manager, created, sev1Start, cicFlag, cicSubstatus, lastPublicActivity, lastModified, lastComment, activeSwarm, isEscalated, redAccount, internalBridge, resolverBridge, serviceRestored, ageDays}` (manager = short name: Nikhil, Jyothirmayee, Shubha, Mirza, Sai Vikram, Rohit).
 3. **Slack signals.** Channels are named `sev1-<caseNumber>-<account-slug>-sig`. Split the case numbers into 4 batches (`batch0.json`..`batch3.json`) and fan out read-only agents that write `batchN_slack.json` keyed by case number (channelId, channelName, channelCreated, msgCount24h/72h, lastHumanMessageTs, participants, roleSignals{cicEngaged, bridgeMentioned, customerUpdateGiven, csmOrTamPresent, engineeringOrBacklineEngaged, nextStepOrEtaStated}, recentMessages, summary). Never post to Slack. Booleans are `null` when unclear.
 4. **Merge:** `python3 skills/live-sev1/scripts/build_live.py`
-5. **Publish:** commit `live-sev1.json` and `live-sev1-history.json` and push to `main` (the Pages workflow deploys on push).
+5. **Publish:** `python3 skills/live-sev1/scripts/cic_publish.py --set sev1 publish`. It refuses if a URL, comment or bridge field slipped in, stages only `live-sev1.json` and `live-sev1-history.json`, rebases on `origin/main` and pushes (never force). The Pages site redeploys from `main`. If it prints `PUSH FAILED`, report that and stop.
 
 ## CIC engaged vs not engaged
 

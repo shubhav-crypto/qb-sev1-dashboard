@@ -1,6 +1,6 @@
 ---
 name: cic-monitor
-description: Refresh and publish the CIC live monitor on the QB Sev1 dashboard (https://shubhav-crypto.github.io/qb-sev1-dashboard/). Pulls open CIC-engaged Sev1s for the six managers from OrgCS, reads each Sev1 Slack channel (read-only), rebuilds live-cic.json and pushes it to main so GitHub Pages redeploys. Use when asked to refresh/run/update the CIC monitor, or when you are on shift and need to keep it live (loop it every 10 minutes).
+description: Refresh and publish the CIC live monitor on the QB Sev1 dashboard (https://git.soma.salesforce.com/pages/shubha-v/qb-sev1-dashboard/). Pulls open CIC-engaged Sev1s for the six managers from OrgCS, reads each Sev1 Slack channel (read-only), rebuilds live-cic.json and pushes it to main so GitSoma Pages redeploys. Use when asked to refresh/run/update the CIC monitor, or when you are on shift and need to keep it live (loop it every 10 minutes).
 user-invocable: true
 disable-model-invocation: false
 allowed-tools:
@@ -16,9 +16,9 @@ Everything is read-only against OrgCS and Slack. The only thing written outside 
 
 ## Before you start (check once, stop and tell the user if any fails)
 
-1. Your working directory is a clone of `shubhav-crypto/qb-sev1-dashboard` (`git remote -v`) and you have push access to it (`gh api repos/shubhav-crypto/qb-sev1-dashboard --jq .permissions.push` returns `true`).
+1. Your working directory is a clone of `shubha-v/qb-sev1-dashboard` on GitSoma (`git remote -v` shows `git.soma.salesforce.com`) and you can push to it (`git push --dry-run origin HEAD` succeeds). If you have no write access, ask the repo owner to add you under Settings → Collaborators.
 2. You have the OrgCS MCP tool `mcp__orgcs__soqlQuery` and the Slack read tools `mcp__plugin_slack_slack__slack_search_channels` and `mcp__plugin_slack_slack__slack_read_channel`. If any is missing or unauthenticated, stop and say which one.
-3. Never post, react or send in Slack. Never put Slack message text, case comments or any link (meeting, bridge, Slack, GUS) in a published file. The site is public.
+3. Never post, react or send in Slack. Never put Slack message text, case comments or any link (meeting, bridge, Slack, GUS) in a published file. The repo is private, but every collaborator and every viewer of the Pages site can read it, so keep it clean.
 
 ## Steps
 
