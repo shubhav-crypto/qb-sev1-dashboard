@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated": "2026-11-18T15:24:10+00:00",
+  "generated": "2026-11-18T15:39:46+00:00",
   "intervalMin": 10,
-  "refreshedBy": "shubhav-crypto",
+  "refreshedBy": "bchennupati",
   "totalCic": 6,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
@@ -10,8 +10,8 @@
   {
    "caseNum": "485040434",
    "subject": "Receiving HTTP Error Code 500 again when Extracting EmailMessage Object via API Call",
-   "status": "Call/Meeting Scheduled",
-   "subStatus": "Manually Scheduled",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
    "account": "Aledade, Inc.",
    "owner": "Sai Sankar Padamata Padamata",
    "manager": "Shubha",
@@ -19,14 +19,13 @@
    "sev1Start": "2026-11-18T14:24:46.000+0000",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-18T14:33:28.000+0000",
-   "lastModified": "2026-11-18T14:46:40.000+0000",
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-18T15:32:24.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.04,
-   "biLabel": "Daily export job failing with an HTTP error on a large EmailMessage dataset; batching by date filters agreed",
+   "ageDays": 0.05,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -37,7 +36,7 @@
     "cicJoinedAt": "2026-11-18T14:25:21Z",
     "lastHumanTs": "2026-11-18T14:54:56Z",
     "lastCicTs": "2026-11-18T14:54:56Z",
-    "humanMsgLast30m": 1,
+    "humanMsgLast30m": 0,
     "humanMsgLast60m": 1,
     "humanMsgLast24h": 1,
     "participants": [
@@ -64,7 +63,7 @@
       "text": ""
      }
     ],
-    "summary": "CIC commander posted a status and next steps after a customer bridge: customer to batch the export by date filters and clean up duplicate records, then rerun the failing job; CIC stays engaged.",
+    "summary": "No new human messages since the last refresh; CIC commander status and next steps still stand.",
     "error": null
    }
   },
@@ -80,14 +79,13 @@
    "sev1Start": "2026-11-18T07:45:39.000+0000",
    "cicFlag": true,
    "cicSubstatus": "Customer - Active Troubleshooting",
-   "lastPublicActivity": "2026-11-18T15:01:43.000+0000",
+   "lastPublicActivity": "2026-11-18T07:48:00.000+0000",
    "lastModified": "2026-11-18T15:11:53.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.32,
-   "biLabel": "Flow execution issue; product confirms behaviour is working as designed, recommended flow change shared with customer",
+   "ageDays": 0.33,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -125,19 +123,9 @@
       "ts": "2026-11-18T15:09:59Z",
       "author": "Jess Lane",
       "text": ""
-     },
-     {
-      "ts": "2026-11-18T15:08:38Z",
-      "author": "Rahul Tiwari",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-18T15:08:26Z",
-      "author": "Jess Lane",
-      "text": ""
      }
     ],
-    "summary": "Behaviour confirmed as working as designed; discussion on whether the case should stay on a preventative follow-the-sun handover or be a proper handover, and whether the customer has acknowledged the next steps.",
+    "summary": "No new human messages since the last refresh; case still on the handover and customer-acknowledgement discussion.",
     "error": null
    }
   },
@@ -153,14 +141,13 @@
    "sev1Start": "2026-11-17T13:20:49.000+0000",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-18T11:21:43.000+0000",
+   "lastPublicActivity": null,
    "lastModified": "2026-11-18T15:15:26.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 1.09,
-   "biLabel": "Aura site deployment blocked by a Partner Enablement permission; red account",
+   "ageDays": 1.1,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -169,11 +156,11 @@
     "channelCreated": "2026-11-17T13:20:54Z",
     "cicCommander": "Myles Slevin",
     "cicJoinedAt": "2026-11-18T09:57:22Z",
-    "lastHumanTs": "2026-11-18T14:59:44Z",
-    "lastCicTs": "2026-11-18T14:59:44Z",
+    "lastHumanTs": "2026-11-18T15:37:55Z",
+    "lastCicTs": "2026-11-18T15:37:55Z",
     "humanMsgLast30m": 1,
     "humanMsgLast60m": 2,
-    "humanMsgLast24h": 31,
+    "humanMsgLast24h": 32,
     "participants": [
      "Pavan Kumar Boya",
      "Myles Slevin",
@@ -192,22 +179,12 @@
     "backlineEngaged": null,
     "recent": [
      {
-      "ts": "2026-11-18T14:59:44Z",
+      "ts": "2026-11-18T15:37:55Z",
       "author": "Myles Slevin",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-18T14:24:45Z",
-      "author": "Myles Slevin",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-18T14:15:31Z",
-      "author": "Pavan Kumar Boya",
       "text": ""
      }
     ],
-    "summary": "CIC commander asked a product contact for an update on the open investigation.",
+    "summary": "CIC commander asked the case owner to jump on a call.",
     "error": null
    }
   },
@@ -223,14 +200,13 @@
    "sev1Start": "2026-11-17T18:30:02.000+0000",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-18T14:53:29.000+0000",
+   "lastPublicActivity": "2026-11-18T14:36:40.000+0000",
    "lastModified": "2026-11-18T15:09:06.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.33,
-   "biLabel": "SMS spam flagging stops all agents sending renewal consent",
+   "ageDays": 1.34,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -241,7 +217,7 @@
     "cicJoinedAt": "2026-11-18T01:07:39Z",
     "lastHumanTs": "2026-11-18T14:58:15Z",
     "lastCicTs": "2026-11-18T13:30:21Z",
-    "humanMsgLast30m": 1,
+    "humanMsgLast30m": 0,
     "humanMsgLast60m": 1,
     "humanMsgLast24h": 35,
     "participants": [
@@ -266,19 +242,9 @@
       "ts": "2026-11-18T14:58:15Z",
       "author": "Vasumathi Chalasani",
       "text": ""
-     },
-     {
-      "ts": "2026-11-18T13:30:21Z",
-      "author": "Sonia Notani",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-18T12:12:04Z",
-      "author": "Ali Arquam Ansari",
-      "text": ""
      }
     ],
-    "summary": "Account team asked for help answering the customer's questions on the recent suspension and how to handle similar events with more transparency.",
+    "summary": "No new human messages since the last refresh; account team still waiting on help answering the customer.",
     "error": null
    }
   },
@@ -294,14 +260,13 @@
    "sev1Start": "2026-11-18T06:45:51.000+0000",
    "cicFlag": true,
    "cicSubstatus": "Customer - Active Troubleshooting",
-   "lastPublicActivity": "2026-11-18T12:25:09.000+0000",
-   "lastModified": "2026-11-18T14:28:58.000+0000",
+   "lastPublicActivity": "2026-11-18T07:14:09.000+0000",
+   "lastModified": "2026-11-18T15:32:33.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 8.95,
-   "biLabel": "Production deployment readiness window 17-20 Nov; customer retry planned, cause update awaited; red account",
+   "ageDays": 8.96,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -343,19 +308,9 @@
       "ts": "2026-11-18T14:43:17Z",
       "author": "Jess Lane",
       "text": ""
-     },
-     {
-      "ts": "2026-11-18T14:18:04Z",
-      "author": "Rohit Kala",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-18T13:55:05Z",
-      "author": "Yasmin Mahmoud",
-      "text": ""
      }
     ],
-    "summary": "New CIC commander took over for AMER hours; customer retry planned tomorrow night IST and cause update still awaited.",
+    "summary": "No new human messages since the last refresh; AMER CIC commander still awaiting the cause update before the planned customer retry.",
     "error": null
    }
   },
@@ -371,14 +326,13 @@
    "sev1Start": "2026-11-04T13:19:12.000+0000",
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
-   "lastPublicActivity": "2026-11-18T10:21:35.000+0000",
+   "lastPublicActivity": "2026-11-17T15:41:14.000+0000",
    "lastModified": "2026-11-18T14:58:36.000+0000",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 14.09,
-   "biLabel": "Swarming action buttons unresponsive in Slack sandbox; case escalated",
+   "ageDays": 14.1,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -387,11 +341,11 @@
     "channelCreated": "2026-11-04T13:19:18Z",
     "cicCommander": "Raj Lakshman",
     "cicJoinedAt": "2026-11-18T10:22:37Z",
-    "lastHumanTs": "2026-11-18T15:22:15Z",
+    "lastHumanTs": "2026-11-18T15:32:25Z",
     "lastCicTs": "2026-11-18T15:11:30Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 3,
-    "humanMsgLast24h": 13,
+    "humanMsgLast30m": 4,
+    "humanMsgLast60m": 5,
+    "humanMsgLast24h": 15,
     "participants": [
      "Neha Mishra",
      "Nimit Vikrama",
@@ -400,96 +354,33 @@
      "Dorin Fazli",
      "Sai Vikram Kinnera",
      "Lakshmana Rao Chintala",
-     "Chelsea Beerse"
+     "Chelsea Beerse",
+     "Sloane Pote"
     ],
     "bridgeMentioned": false,
     "lastBridgeTs": null,
     "customerUpdateGiven": true,
     "nextStepOrEtaStated": true,
     "csmPresent": true,
-    "backlineEngaged": null,
+    "backlineEngaged": true,
     "recent": [
      {
-      "ts": "2026-11-18T15:22:15Z",
-      "author": "Chelsea Beerse",
+      "ts": "2026-11-18T15:32:25Z",
+      "author": "Sloane Pote",
       "text": ""
      },
      {
-      "ts": "2026-11-18T15:11:30Z",
-      "author": "Raj Lakshman",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-18T14:46:04Z",
-      "author": "Neha Mishra",
+      "ts": "2026-11-18T15:26:30Z",
+      "author": "Sloane Pote",
       "text": ""
      }
     ],
-    "summary": "Product-side swarm member asked a colleague to take a look at the investigation after the CIC commander requested an engineer assignment.",
+    "summary": "A product engineer picked up the investigation, matched the button failures to a stale Foyer route after a My Domain change, and is checking Black Tab and logs before proposing a route reset.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-18T13:34:12+00:00",
-   "cases": {
-    "485013520": {
-     "m60": 7,
-     "m30": 1,
-     "lastHuman": "2026-11-18T13:05:45Z",
-     "status": "Working"
-    },
-    "485013416": {
-     "m60": 3,
-     "m30": 1,
-     "lastHuman": "2026-11-18T13:27:32Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:04:16Z",
-     "status": "Need More Information"
-    },
-    "484960341": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T13:31:23Z",
-     "status": "Working"
-    },
-    "484669121": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T13:30:21Z",
-     "status": "Working"
-    },
-    "482442680": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T13:28:11Z",
-     "status": "Need More Information"
-    },
-    "480445853": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:23:54Z",
-     "status": "Working"
-    },
-    "480436048": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T11:27:47Z",
-     "status": "Working"
-    },
-    "484740694": {
-     "m60": 4,
-     "m30": 2,
-     "lastHuman": "2026-11-18T13:18:41Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-18T13:45:10+00:00",
    "cases": {
@@ -1045,6 +936,47 @@
      "m60": 3,
      "m30": 2,
      "lastHuman": "2026-11-18T15:22:15Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-18T15:39:46+00:00",
+   "cases": {
+    "485040434": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-18T14:54:56Z",
+     "status": "Need More Information"
+    },
+    "484960341": {
+     "m60": 8,
+     "m30": 5,
+     "lastHuman": "2026-11-18T15:09:59Z",
+     "status": "Working"
+    },
+    "484740694": {
+     "m60": 2,
+     "m30": 1,
+     "lastHuman": "2026-11-18T15:37:55Z",
+     "status": "Working"
+    },
+    "484669121": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-18T14:58:15Z",
+     "status": "Working"
+    },
+    "482442680": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-18T14:43:17Z",
+     "status": "Need More Information"
+    },
+    "480445853": {
+     "m60": 5,
+     "m30": 4,
+     "lastHuman": "2026-11-18T15:32:25Z",
      "status": "Working"
     }
    }
