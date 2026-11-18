@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-18T15:14:14+00:00",
+  "generated": "2026-11-18T15:24:10+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 7,
+  "totalCic": 6,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -25,7 +25,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.03,
+   "ageDays": 0.04,
    "biLabel": "Daily export job failing with an HTTP error on a large EmailMessage dataset; batching by date filters agreed",
    "hasBridge": false,
    "slack": {
@@ -69,81 +69,6 @@
    }
   },
   {
-   "caseNum": "485013416",
-   "subject": "Urgent: CMC 1.0 Production \u2013 ExternalCMCId__c Unique Indexing Job Still Running",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Bank of America, N.A.",
-   "owner": "Manikanta Mullaguru",
-   "manager": "Mirza",
-   "created": "2026-11-18T12:10:50.000+0000",
-   "sev1Start": "2026-11-18T12:10:52.000+0000",
-   "cicFlag": true,
-   "cicSubstatus": "Initial Impact Assessment",
-   "lastPublicActivity": "2026-11-18T13:41:58.000+0000",
-   "lastModified": "2026-11-18T15:10:12.000+0000",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.13,
-   "biLabel": "Production indexing job still running; customer service marked restored",
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CKPBT8ZPA",
-    "channelName": "sev1-485013416-bank-of-america-na-sig",
-    "channelCreated": "2026-11-18T12:10:58Z",
-    "cicCommander": "Dorin Fazli",
-    "cicJoinedAt": "2026-11-18T12:11:25Z",
-    "lastHumanTs": "2026-11-18T13:27:32Z",
-    "lastCicTs": "2026-11-18T12:23:03Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 7,
-    "participants": [
-     "Dorin Fazli",
-     "Venkata Ravi Teja Sunkara",
-     "Manikanta Mullaguru",
-     "Sai Vikram Kinnera",
-     "Peter Ryttel",
-     "Shreya Loni",
-     "Alejandro Pelaez",
-     "Victor Rivera",
-     "Brooks Toth",
-     "Nikita Padhi",
-     "David Meyer",
-     "Fernanda Granado",
-     "Ravi Sankar Kota"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-18T12:57:32Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": false,
-    "csmPresent": true,
-    "backlineEngaged": null,
-    "recent": [
-     {
-      "ts": "2026-11-18T13:27:32Z",
-      "author": "Manikanta Mullaguru",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-18T12:57:32Z",
-      "author": "Manikanta Mullaguru",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-18T12:53:54Z",
-      "author": "Manikanta Mullaguru",
-      "text": ""
-     }
-    ],
-    "summary": "Owner reported that the backend indexing job is still running and passed the customer's questions on duration and business impact to the swarm; a further swarm member joined.",
-    "error": null
-   }
-  },
-  {
    "caseNum": "484960341",
    "subject": "Issue with flow execution",
    "status": "Working",
@@ -161,7 +86,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.31,
+   "ageDays": 0.32,
    "biLabel": "Flow execution issue; product confirms behaviour is working as designed, recommended flow change shared with customer",
    "hasBridge": false,
    "slack": {
@@ -173,8 +98,8 @@
     "cicJoinedAt": "2026-11-18T07:47:27Z",
     "lastHumanTs": "2026-11-18T15:09:59Z",
     "lastCicTs": "2026-11-18T15:09:59Z",
-    "humanMsgLast30m": 7,
-    "humanMsgLast60m": 10,
+    "humanMsgLast30m": 5,
+    "humanMsgLast60m": 8,
     "humanMsgLast24h": 29,
     "participants": [
      "Vishnu Nambiar",
@@ -229,12 +154,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-18T11:21:43.000+0000",
-   "lastModified": "2026-11-18T14:02:43.000+0000",
+   "lastModified": "2026-11-18T15:15:26.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 1.08,
+   "ageDays": 1.09,
    "biLabel": "Aura site deployment blocked by a Partner Enablement permission; red account",
    "hasBridge": false,
    "slack": {
@@ -247,7 +172,7 @@
     "lastHumanTs": "2026-11-18T14:59:44Z",
     "lastCicTs": "2026-11-18T14:59:44Z",
     "humanMsgLast30m": 1,
-    "humanMsgLast60m": 3,
+    "humanMsgLast60m": 2,
     "humanMsgLast24h": 31,
     "participants": [
      "Pavan Kumar Boya",
@@ -375,7 +300,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 8.94,
+   "ageDays": 8.95,
    "biLabel": "Production deployment readiness window 17-20 Nov; customer retry planned, cause update awaited; red account",
    "hasBridge": false,
    "slack": {
@@ -388,7 +313,7 @@
     "lastHumanTs": "2026-11-18T14:43:17Z",
     "lastCicTs": "2026-11-18T14:43:17Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 2,
+    "humanMsgLast60m": 1,
     "humanMsgLast24h": 58,
     "participants": [
      "Vishnu Nambiar",
@@ -452,7 +377,7 @@
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 14.08,
+   "ageDays": 14.09,
    "biLabel": "Swarming action buttons unresponsive in Slack sandbox; case escalated",
    "hasBridge": false,
    "slack": {
@@ -462,11 +387,11 @@
     "channelCreated": "2026-11-04T13:19:18Z",
     "cicCommander": "Raj Lakshman",
     "cicJoinedAt": "2026-11-18T10:22:37Z",
-    "lastHumanTs": "2026-11-18T15:11:30Z",
+    "lastHumanTs": "2026-11-18T15:22:15Z",
     "lastCicTs": "2026-11-18T15:11:30Z",
     "humanMsgLast30m": 2,
-    "humanMsgLast60m": 2,
-    "humanMsgLast24h": 12,
+    "humanMsgLast60m": 3,
+    "humanMsgLast24h": 13,
     "participants": [
      "Neha Mishra",
      "Nimit Vikrama",
@@ -474,7 +399,8 @@
      "Raj Lakshman",
      "Dorin Fazli",
      "Sai Vikram Kinnera",
-     "Lakshmana Rao Chintala"
+     "Lakshmana Rao Chintala",
+     "Chelsea Beerse"
     ],
     "bridgeMentioned": false,
     "lastBridgeTs": null,
@@ -484,6 +410,11 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-18T15:22:15Z",
+      "author": "Chelsea Beerse",
+      "text": ""
+     },
+     {
       "ts": "2026-11-18T15:11:30Z",
       "author": "Raj Lakshman",
       "text": ""
@@ -492,78 +423,14 @@
       "ts": "2026-11-18T14:46:04Z",
       "author": "Neha Mishra",
       "text": ""
-     },
-     {
-      "ts": "2026-11-18T14:05:50Z",
-      "author": "Neha Mishra",
-      "text": ""
      }
     ],
-    "summary": "CIC commander linked the channel to the investigation work item and asked the product team to assign an engineer and give an update.",
+    "summary": "Product-side swarm member asked a colleague to take a look at the investigation after the CIC commander requested an engineer assignment.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-18T13:28:39+00:00",
-   "cases": {
-    "485013520": {
-     "m60": 8,
-     "m30": 1,
-     "lastHuman": "2026-11-18T13:05:45Z",
-     "status": "Working"
-    },
-    "485013416": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:57:32Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:04:16Z",
-     "status": "Need More Information"
-    },
-    "484960341": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:21:17Z",
-     "status": "Working"
-    },
-    "484669121": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:12:04Z",
-     "status": "Working"
-    },
-    "482442680": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:18:34Z",
-     "status": "Need More Information"
-    },
-    "480445853": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:23:54Z",
-     "status": "Working"
-    },
-    "480436048": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T11:27:47Z",
-     "status": "Working"
-    },
-    "484740694": {
-     "m60": 4,
-     "m30": 2,
-     "lastHuman": "2026-11-18T13:18:41Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-18T13:34:12+00:00",
    "cases": {
@@ -1137,6 +1004,47 @@
      "m60": 2,
      "m30": 2,
      "lastHuman": "2026-11-18T15:11:30Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-18T15:24:10+00:00",
+   "cases": {
+    "485040434": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-18T14:54:56Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "484960341": {
+     "m60": 8,
+     "m30": 5,
+     "lastHuman": "2026-11-18T15:09:59Z",
+     "status": "Working"
+    },
+    "484740694": {
+     "m60": 2,
+     "m30": 1,
+     "lastHuman": "2026-11-18T14:59:44Z",
+     "status": "Working"
+    },
+    "484669121": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-18T14:58:15Z",
+     "status": "Working"
+    },
+    "482442680": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-18T14:43:17Z",
+     "status": "Need More Information"
+    },
+    "480445853": {
+     "m60": 3,
+     "m30": 2,
+     "lastHuman": "2026-11-18T15:22:15Z",
      "status": "Working"
     }
    }
