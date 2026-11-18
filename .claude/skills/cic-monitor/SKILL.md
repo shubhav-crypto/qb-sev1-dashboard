@@ -11,7 +11,7 @@ allowed-tools:
 
 # CIC monitor refresh (shareable)
 
-One run = one refresh. For a continuous shift, run `/loop 10m /cic-monitor` (see "Running a shift").
+**One run = one refresh. It does NOT repeat by itself.** To keep the monitor live for a shift, start `/loop 10m /cic-monitor` in your own session and leave that session open (see "Running a shift"). A scheduled job started by someone else's session does not carry over to yours.
 Everything is read-only against OrgCS and Slack. The only thing written outside your machine is `live-cic.json` and `live-cic-history.json` pushed to `main`.
 
 ## Before you start (check once, stop and tell the user if any fails)
@@ -52,6 +52,7 @@ Write `.agents/artifacts/live/cic_cases.json` (create the folder; it is not comm
  "serviceRestored":false,"ageDays":0.08}
 ```
 Keep `lastComment` empty and set the bridge fields to `null` (the builder also strips them).
+Optional: add `"biLabel"`, a one-line, non-sensitive Business Impact summary written from the subject and Slack (never pasted from `Business_Issues__c`, which is free text and usually empty). The page shows it as "Business impact: …" next to the case age.
 If the query returns zero cases, write `[]` to both JSON files and still build and publish, so the page shows "none".
 
 ### 3. Slack: one channel per case (read-only)
@@ -90,6 +91,8 @@ It refuses if a URL slipped in, stages only the two data files, skips the commit
 
 ### 6. Report one line
 `<N> CIC cases · Needs action: <cases> · Watch: <cases> · push <succeeded|failed>`
+
+Effective OrgCS public update time = the newest of `Last_Public_Activity_DateTime__c` and the newest published human CaseComment (`IsPublished = true`, created by someone other than "Salesforce Support Automation"). The field lags behind comments and overstates staleness. Query comments with `Parent.CaseNumber IN (...)` and `CreatedDate >= <previousSnapshot>`; do not nest a semi-join and do not run it unfiltered (it times out).
 
 Judge Needs action / Watch with the page's thresholds:
 | Signal | Watch | Needs action |
