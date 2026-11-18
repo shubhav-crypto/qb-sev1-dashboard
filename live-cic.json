@@ -1,12 +1,66 @@
 {
  "meta": {
-  "generated": "2026-11-18T14:24:10+00:00",
+  "generated": "2026-11-18T14:41:45+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 7,
+  "totalCic": 8,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "485040434",
+   "subject": "Receiving HTTP Error Code 500 again when Extracting EmailMessage Object via API Call",
+   "status": "Call/Meeting Scheduled",
+   "subStatus": "Manually Scheduled",
+   "account": "Aledade, Inc.",
+   "owner": "Sai Sankar Padamata Padamata",
+   "manager": "Shubha",
+   "created": "2026-11-18T14:24:45.000+0000",
+   "sev1Start": "2026-11-18T14:24:46.000+0000",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-18T14:33:34.000+0000",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.01,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CJYCPQS2V",
+    "channelName": "sev1-485040434-aledade-inc-sig",
+    "channelCreated": "2026-11-18T14:24:51Z",
+    "cicCommander": "Larry Owens",
+    "cicJoinedAt": "2026-11-18T14:25:21Z",
+    "lastHumanTs": null,
+    "lastCicTs": null,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
+    "humanMsgLast24h": 0,
+    "participants": [
+     "Larry Owens",
+     "Venkata Ravi Teja Sunkara",
+     "Sai Vikram Kinnera",
+     "Shreya Loni",
+     "Cody Prudhomme",
+     "Jen Bocanegra",
+     "Chelsea Fitzgerald",
+     "Avinash Varanasi",
+     "Shabnum Moomand"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": false,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": null,
+    "recent": [],
+    "summary": "Channel just created; swarm, CSMs and CIC commander joined, no discussion yet.",
+    "error": null
+   }
+  },
   {
    "caseNum": "485013416",
    "subject": "Urgent: CMC 1.0 Production \u2013 ExternalCMCId__c Unique Indexing Job Still Running",
@@ -20,12 +74,12 @@
    "cicFlag": true,
    "cicSubstatus": "Initial Impact Assessment",
    "lastPublicActivity": "2026-11-18T13:41:58.000+0000",
-   "lastModified": "2026-11-18T14:15:06.000+0000",
+   "lastModified": "2026-11-18T14:28:47.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.09,
+   "ageDays": 0.1,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -37,7 +91,7 @@
     "lastHumanTs": "2026-11-18T13:27:32Z",
     "lastCicTs": "2026-11-18T12:23:03Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 1,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 7,
     "participants": [
      "Dorin Fazli",
@@ -94,12 +148,12 @@
    "cicFlag": true,
    "cicSubstatus": "Customer - Active Troubleshooting",
    "lastPublicActivity": "2026-11-18T13:35:38.000+0000",
-   "lastModified": "2026-11-18T13:59:03.000+0000",
+   "lastModified": "2026-11-18T14:35:52.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.28,
+   "ageDays": 0.29,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -108,11 +162,11 @@
     "channelCreated": "2026-11-18T07:45:44Z",
     "cicCommander": "Vishnu Nambiar",
     "cicJoinedAt": "2026-11-18T07:47:27Z",
-    "lastHumanTs": "2026-11-18T14:21:49Z",
+    "lastHumanTs": "2026-11-18T14:36:23Z",
     "lastCicTs": "2026-11-18T13:31:23Z",
     "humanMsgLast30m": 3,
     "humanMsgLast60m": 4,
-    "humanMsgLast24h": 21,
+    "humanMsgLast24h": 22,
     "participants": [
      "Vishnu Nambiar",
      "Gaurang Joshi",
@@ -123,7 +177,8 @@
      "David Ryan",
      "Gowrisankar Shanmugasundaram",
      "Tara Peyerl",
-     "Rick Gyan"
+     "Rick Gyan",
+     "Jess Lane"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-18T08:21:36Z",
@@ -133,6 +188,11 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-18T14:36:23Z",
+      "author": "Rahul Tiwari",
+      "text": ""
+     },
+     {
       "ts": "2026-11-18T14:21:49Z",
       "author": "Gaurang Joshi",
       "text": ""
@@ -141,14 +201,78 @@
       "ts": "2026-11-18T14:18:45Z",
       "author": "Rahul Tiwari",
       "text": ""
+     }
+    ],
+    "summary": "Reproduced in demo orgs (likely working as designed), PM confirmation pending and customer debug logs still requested; a second CIC commander joined.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "484740694",
+   "subject": "Unable to Deploy Aura Site Due to Partner Enablement Setting",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Aalto University Foundation sr",
+   "owner": "Pavan Kumar Boya",
+   "manager": "Rohit",
+   "created": "2026-11-17T13:20:47.000+0000",
+   "sev1Start": "2026-11-17T13:20:49.000+0000",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": "2026-11-18T11:21:43.000+0000",
+   "lastModified": "2026-11-18T14:02:43.000+0000",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": true,
+   "serviceRestored": false,
+   "ageDays": 1.05,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CJAU4ABRB",
+    "channelName": "sev1-484740694-aalto-university-foundation-sr-sig",
+    "channelCreated": "2026-11-17T13:20:54Z",
+    "cicCommander": "Myles Slevin",
+    "cicJoinedAt": "2026-11-18T09:57:22Z",
+    "lastHumanTs": "2026-11-18T14:24:45Z",
+    "lastCicTs": "2026-11-18T14:24:45Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 4,
+    "humanMsgLast24h": 30,
+    "participants": [
+     "Pavan Kumar Boya",
+     "Myles Slevin",
+     "Karen Nash-Marchand",
+     "Arvind Kumar Attri",
+     "Rohit Kala",
+     "Naveen Salutagi",
+     "Sai Vikram Kinnera",
+     "Sakshi Raghuvanshi"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-18T13:59:10Z",
+    "customerUpdateGiven": true,
+    "nextStepOrEtaStated": true,
+    "csmPresent": null,
+    "backlineEngaged": null,
+    "recent": [
+     {
+      "ts": "2026-11-18T14:24:45Z",
+      "author": "Myles Slevin",
+      "text": ""
      },
      {
-      "ts": "2026-11-18T14:05:57Z",
-      "author": "Gowrisankar Shanmugasundaram",
+      "ts": "2026-11-18T14:15:31Z",
+      "author": "Pavan Kumar Boya",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-18T14:08:50Z",
+      "author": "Sai Vikram Kinnera",
       "text": ""
      }
     ],
-    "summary": "Leadership joined the channel and asked for a status and next steps; the owner reproduced the issue in demo orgs, suspects it is working as designed, has asked the product teams to confirm, and still needs debug logs from the customer.",
+    "summary": "Product investigation open; CIC commander set a wait for the SLO response, with a page planned if no reply from the product team.",
     "error": null
    }
   },
@@ -164,13 +288,13 @@
    "sev1Start": "2026-11-17T18:30:02.000+0000",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-18T13:40:47.000+0000",
-   "lastModified": "2026-11-18T13:40:51.000+0000",
+   "lastPublicActivity": "2026-11-18T14:36:40.000+0000",
+   "lastModified": "2026-11-18T14:36:44.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.29,
+   "ageDays": 1.3,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -182,7 +306,7 @@
     "lastHumanTs": "2026-11-18T13:30:21Z",
     "lastCicTs": "2026-11-18T13:30:21Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 1,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 34,
     "participants": [
      "Sonia Notani",
@@ -234,12 +358,12 @@
    "cicFlag": true,
    "cicSubstatus": "Customer - Active Troubleshooting",
    "lastPublicActivity": "2026-11-18T12:25:09.000+0000",
-   "lastModified": "2026-11-18T13:35:45.000+0000",
+   "lastModified": "2026-11-18T14:28:58.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 8.9,
+   "ageDays": 8.92,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -250,8 +374,8 @@
     "cicJoinedAt": "2026-11-18T06:54:34Z",
     "lastHumanTs": "2026-11-18T14:18:04Z",
     "lastCicTs": "2026-11-18T13:28:11Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 4,
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 3,
     "humanMsgLast24h": 57,
     "participants": [
      "Vishnu Nambiar",
@@ -267,7 +391,8 @@
      "Yasmin Mahmoud",
      "Manpreet Sareen",
      "Victor Ashby",
-     "David Ryan"
+     "David Ryan",
+     "Jess Lane"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-18T09:50:31Z",
@@ -292,7 +417,7 @@
       "text": ""
      }
     ],
-    "summary": "The customer plans to retry the deployment tomorrow night IST and wants an update on the cause; the team is checking for release activity on the pod and will tell the customer the failure is not due to their implementation.",
+    "summary": "Customer plans to retry tomorrow night IST and expects a cause update; swim-lane review of release activity continues; extra swarm members and a CIC commander joined.",
     "error": null
    }
   },
@@ -314,7 +439,7 @@
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 14.04,
+   "ageDays": 14.06,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -325,7 +450,7 @@
     "cicJoinedAt": "2026-11-18T10:22:37Z",
     "lastHumanTs": "2026-11-18T14:05:50Z",
     "lastCicTs": "2026-11-18T12:23:54Z",
-    "humanMsgLast30m": 1,
+    "humanMsgLast30m": 0,
     "humanMsgLast60m": 1,
     "humanMsgLast24h": 10,
     "participants": [
@@ -376,12 +501,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-18T11:27:52.000+0000",
-   "lastModified": "2026-11-18T12:19:11.000+0000",
+   "lastModified": "2026-11-18T14:36:05.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 14.06,
+   "ageDays": 14.07,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -432,137 +557,9 @@
     "summary": "Customer call concluded and next steps agreed; owner asked CIC to stay on standby until 7 PM IST, then disengage and route the case back to APAC.",
     "error": null
    }
-  },
-  {
-   "caseNum": "484740694",
-   "subject": "Unable to Deploy Aura Site Due to Partner Enablement Setting",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Aalto University Foundation sr",
-   "owner": "Pavan Kumar Boya",
-   "manager": "Rohit",
-   "created": "2026-11-17T13:20:47.000+0000",
-   "sev1Start": "2026-11-17T13:20:49.000+0000",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-18T11:21:43.000+0000",
-   "lastModified": "2026-11-18T14:02:43.000+0000",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": true,
-   "serviceRestored": false,
-   "ageDays": 1.04,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CJAU4ABRB",
-    "channelName": "sev1-484740694-aalto-university-foundation-sr-sig",
-    "channelCreated": "2026-11-17T13:20:54Z",
-    "cicCommander": "Myles Slevin",
-    "cicJoinedAt": "2026-11-18T09:57:22Z",
-    "lastHumanTs": "2026-11-18T14:15:31Z",
-    "lastCicTs": "2026-11-18T13:16:42Z",
-    "humanMsgLast30m": 3,
-    "humanMsgLast60m": 6,
-    "humanMsgLast24h": 29,
-    "participants": [
-     "Pavan Kumar Boya",
-     "Myles Slevin",
-     "Karen Nash-Marchand",
-     "Arvind Kumar Attri",
-     "Rohit Kala",
-     "Naveen Salutagi",
-     "Sai Vikram Kinnera",
-     "Sakshi Raghuvanshi"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-18T13:59:10Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": null,
-    "backlineEngaged": null,
-    "recent": [
-     {
-      "ts": "2026-11-18T14:15:31Z",
-      "author": "Pavan Kumar Boya",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-18T14:08:50Z",
-      "author": "Sai Vikram Kinnera",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-18T14:01:33Z",
-      "author": "Pavan Kumar Boya",
-      "text": ""
-     }
-    ],
-    "summary": "The owner posted a status: a product-team investigation was opened to find out why Partner Enablement is enabled; a known workaround exists but the customer wants the permissions disabled from the backend.",
-    "error": null
-   }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-18T12:34:15+00:00",
-   "cases": {
-    "485013416": {
-     "m60": 4,
-     "m30": 4,
-     "lastHuman": "2026-11-18T12:30:51Z",
-     "status": "Working"
-    },
-    "484988675": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:03:07Z",
-     "status": "Need More Information"
-    },
-    "484979598": {
-     "m60": 3,
-     "m30": 1,
-     "lastHuman": "2026-11-18T12:04:16Z",
-     "status": "Need More Information"
-    },
-    "484960341": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T12:21:17Z",
-     "status": "Working"
-    },
-    "484669121": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T12:12:04Z",
-     "status": "Working"
-    },
-    "482442680": {
-     "m60": 4,
-     "m30": 2,
-     "lastHuman": "2026-11-18T12:18:34Z",
-     "status": "Need More Information"
-    },
-    "480445853": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-18T12:23:54Z",
-     "status": "Working"
-    },
-    "480436048": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T11:27:47Z",
-     "status": "Working"
-    },
-    "484740694": {
-     "m60": 3,
-     "m30": 1,
-     "lastHuman": "2026-11-18T12:25:22Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-18T12:48:31+00:00",
    "cases": {
@@ -1190,6 +1187,59 @@
      "m60": 6,
      "m30": 3,
      "lastHuman": "2026-11-18T14:15:31Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-18T14:41:45+00:00",
+   "cases": {
+    "485040434": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": null,
+     "status": "Call/Meeting Scheduled"
+    },
+    "485013416": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-18T13:27:32Z",
+     "status": "Need More Information"
+    },
+    "484960341": {
+     "m60": 4,
+     "m30": 3,
+     "lastHuman": "2026-11-18T14:36:23Z",
+     "status": "Working"
+    },
+    "484740694": {
+     "m60": 4,
+     "m30": 2,
+     "lastHuman": "2026-11-18T14:24:45Z",
+     "status": "Working"
+    },
+    "484669121": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-18T13:30:21Z",
+     "status": "Working"
+    },
+    "482442680": {
+     "m60": 3,
+     "m30": 1,
+     "lastHuman": "2026-11-18T14:18:04Z",
+     "status": "Need More Information"
+    },
+    "480445853": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-18T14:05:50Z",
+     "status": "Working"
+    },
+    "480436048": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-18T11:27:47Z",
      "status": "Working"
     }
    }
