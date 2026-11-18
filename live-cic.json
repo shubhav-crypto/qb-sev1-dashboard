@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-18T14:41:45+00:00",
+  "generated": "2026-11-18T14:49:44+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 8,
@@ -19,13 +19,13 @@
    "sev1Start": "2026-11-18T14:24:46.000+0000",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-18T14:33:34.000+0000",
+   "lastPublicActivity": "2026-11-18T14:33:28.000+0000",
+   "lastModified": "2026-11-18T14:46:40.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.01,
+   "ageDays": 0.02,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -79,7 +79,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.1,
+   "ageDays": 0.11,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -160,13 +160,13 @@
     "channelId": "C0CJLSV75U5",
     "channelName": "sev1-484960341-williams-sonoma-inc-sig",
     "channelCreated": "2026-11-18T07:45:44Z",
-    "cicCommander": "Vishnu Nambiar",
+    "cicCommander": "Jess Lane",
     "cicJoinedAt": "2026-11-18T07:47:27Z",
-    "lastHumanTs": "2026-11-18T14:36:23Z",
-    "lastCicTs": "2026-11-18T13:31:23Z",
+    "lastHumanTs": "2026-11-18T14:44:23Z",
+    "lastCicTs": "2026-11-18T14:44:23Z",
     "humanMsgLast30m": 3,
-    "humanMsgLast60m": 4,
-    "humanMsgLast24h": 22,
+    "humanMsgLast60m": 5,
+    "humanMsgLast24h": 23,
     "participants": [
      "Vishnu Nambiar",
      "Gaurang Joshi",
@@ -188,6 +188,11 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-18T14:44:23Z",
+      "author": "Jess Lane",
+      "text": ""
+     },
+     {
       "ts": "2026-11-18T14:36:23Z",
       "author": "Rahul Tiwari",
       "text": ""
@@ -196,14 +201,9 @@
       "ts": "2026-11-18T14:21:49Z",
       "author": "Gaurang Joshi",
       "text": ""
-     },
-     {
-      "ts": "2026-11-18T14:18:45Z",
-      "author": "Rahul Tiwari",
-      "text": ""
      }
     ],
-    "summary": "Reproduced in demo orgs (likely working as designed), PM confirmation pending and customer debug logs still requested; a second CIC commander joined.",
+    "summary": "New CIC commander took over for AMER hours; owner/lead reaching out to the customer for debug logs while PM confirmation on the reproduced behaviour is pending.",
     "error": null
    }
   },
@@ -225,7 +225,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 1.05,
+   "ageDays": 1.06,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -236,7 +236,7 @@
     "cicJoinedAt": "2026-11-18T09:57:22Z",
     "lastHumanTs": "2026-11-18T14:24:45Z",
     "lastCicTs": "2026-11-18T14:24:45Z",
-    "humanMsgLast30m": 2,
+    "humanMsgLast30m": 1,
     "humanMsgLast60m": 4,
     "humanMsgLast24h": 30,
     "participants": [
@@ -289,12 +289,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-18T14:36:40.000+0000",
-   "lastModified": "2026-11-18T14:36:44.000+0000",
+   "lastModified": "2026-11-18T14:48:51.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.3,
+   "ageDays": 1.31,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -370,13 +370,13 @@
     "channelId": "C0CJTDZUWUR",
     "channelName": "sev1-482442680-general-motors-holdings-llc-sig",
     "channelCreated": "2026-11-18T06:45:56Z",
-    "cicCommander": "Vishnu Nambiar",
+    "cicCommander": "Jess Lane",
     "cicJoinedAt": "2026-11-18T06:54:34Z",
-    "lastHumanTs": "2026-11-18T14:18:04Z",
-    "lastCicTs": "2026-11-18T13:28:11Z",
+    "lastHumanTs": "2026-11-18T14:43:17Z",
+    "lastCicTs": "2026-11-18T14:43:17Z",
     "humanMsgLast30m": 1,
-    "humanMsgLast60m": 3,
-    "humanMsgLast24h": 57,
+    "humanMsgLast60m": 4,
+    "humanMsgLast24h": 58,
     "participants": [
      "Vishnu Nambiar",
      "Ravindra Ejjada",
@@ -402,6 +402,11 @@
     "backlineEngaged": true,
     "recent": [
      {
+      "ts": "2026-11-18T14:43:17Z",
+      "author": "Jess Lane",
+      "text": ""
+     },
+     {
       "ts": "2026-11-18T14:18:04Z",
       "author": "Rohit Kala",
       "text": ""
@@ -410,14 +415,9 @@
       "ts": "2026-11-18T13:55:05Z",
       "author": "Yasmin Mahmoud",
       "text": ""
-     },
-     {
-      "ts": "2026-11-18T13:49:50Z",
-      "author": "Rohit Kala",
-      "text": ""
      }
     ],
-    "summary": "Customer plans to retry tomorrow night IST and expects a cause update; swim-lane review of release activity continues; extra swarm members and a CIC commander joined.",
+    "summary": "New CIC commander took over for AMER hours; customer retry planned tomorrow night IST and cause update still awaited.",
     "error": null
    }
   },
@@ -434,7 +434,7 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-18T10:21:35.000+0000",
-   "lastModified": "2026-11-18T13:40:10.000+0000",
+   "lastModified": "2026-11-18T14:48:26.000+0000",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
@@ -448,18 +448,19 @@
     "channelCreated": "2026-11-04T13:19:18Z",
     "cicCommander": "Raj Lakshman",
     "cicJoinedAt": "2026-11-18T10:22:37Z",
-    "lastHumanTs": "2026-11-18T14:05:50Z",
+    "lastHumanTs": "2026-11-18T14:46:04Z",
     "lastCicTs": "2026-11-18T12:23:54Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 1,
-    "humanMsgLast24h": 10,
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 11,
     "participants": [
      "Neha Mishra",
      "Nimit Vikrama",
      "Rohit Kala",
      "Raj Lakshman",
      "Dorin Fazli",
-     "Sai Vikram Kinnera"
+     "Sai Vikram Kinnera",
+     "Lakshmana Rao Chintala"
     ],
     "bridgeMentioned": false,
     "lastBridgeTs": null,
@@ -469,6 +470,11 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-18T14:46:04Z",
+      "author": "Neha Mishra",
+      "text": ""
+     },
+     {
       "ts": "2026-11-18T14:05:50Z",
       "author": "Neha Mishra",
       "text": ""
@@ -477,14 +483,9 @@
       "ts": "2026-11-18T12:23:54Z",
       "author": "Raj Lakshman",
       "text": ""
-     },
-     {
-      "ts": "2026-11-18T11:51:05Z",
-      "author": "Neha Mishra",
-      "text": ""
      }
     ],
-    "summary": "The owner has drafted a structured investigation in case the swarming channel gets no response.",
+    "summary": "Owner submitted an investigation work item after a new swarm member reviewed it.",
     "error": null
    }
   },
@@ -500,13 +501,13 @@
    "sev1Start": "2026-11-18T06:34:21.000+0000",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-18T11:27:52.000+0000",
-   "lastModified": "2026-11-18T14:36:05.000+0000",
+   "lastPublicActivity": "2026-11-18T14:40:06.000+0000",
+   "lastModified": "2026-11-18T14:40:22.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 14.07,
+   "ageDays": 14.08,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -515,11 +516,11 @@
     "channelCreated": "2026-11-18T06:34:26Z",
     "cicCommander": "Sonia Notani",
     "cicJoinedAt": "2026-11-18T09:28:42Z",
-    "lastHumanTs": "2026-11-18T11:27:47Z",
-    "lastCicTs": "2026-11-18T11:13:09Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 28,
+    "lastHumanTs": "2026-11-18T14:43:18Z",
+    "lastCicTs": "2026-11-18T14:43:18Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 29,
     "participants": [
      "Manikanta Mullaguru",
      "Ravindra Ejjada",
@@ -539,6 +540,11 @@
     "backlineEngaged": true,
     "recent": [
      {
+      "ts": "2026-11-18T14:43:18Z",
+      "author": "Sonia Notani",
+      "text": ""
+     },
+     {
       "ts": "2026-11-18T11:27:47Z",
       "author": "Sai Vikram Kinnera",
       "text": ""
@@ -547,78 +553,14 @@
       "ts": "2026-11-18T11:16:38Z",
       "author": "Ravindra Ejjada",
       "text": ""
-     },
-     {
-      "ts": "2026-11-18T11:16:32Z",
-      "author": "Ravindra Ejjada",
-      "text": ""
      }
     ],
-    "summary": "Customer call concluded and next steps agreed; owner asked CIC to stay on standby until 7 PM IST, then disengage and route the case back to APAC.",
+    "summary": "CIC commander asked the owner whether the customer has come back; owner added a public case comment.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-18T12:48:31+00:00",
-   "cases": {
-    "485013416": {
-     "m60": 4,
-     "m30": 2,
-     "lastHuman": "2026-11-18T12:30:51Z",
-     "status": "Working"
-    },
-    "484988675": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:03:07Z",
-     "status": "Need More Information"
-    },
-    "484979598": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:04:16Z",
-     "status": "Need More Information"
-    },
-    "484960341": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T12:21:17Z",
-     "status": "Working"
-    },
-    "484669121": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:12:04Z",
-     "status": "Working"
-    },
-    "482442680": {
-     "m60": 4,
-     "m30": 1,
-     "lastHuman": "2026-11-18T12:18:34Z",
-     "status": "Need More Information"
-    },
-    "480445853": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-18T12:23:54Z",
-     "status": "Working"
-    },
-    "480436048": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T11:27:47Z",
-     "status": "Working"
-    },
-    "484740694": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T12:25:22Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-18T12:54:16+00:00",
    "cases": {
@@ -1240,6 +1182,59 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-18T11:27:47Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-18T14:49:44+00:00",
+   "cases": {
+    "485040434": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": null,
+     "status": "Call/Meeting Scheduled"
+    },
+    "485013416": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-18T13:27:32Z",
+     "status": "Need More Information"
+    },
+    "484960341": {
+     "m60": 5,
+     "m30": 3,
+     "lastHuman": "2026-11-18T14:44:23Z",
+     "status": "Working"
+    },
+    "484740694": {
+     "m60": 4,
+     "m30": 1,
+     "lastHuman": "2026-11-18T14:24:45Z",
+     "status": "Working"
+    },
+    "484669121": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-18T13:30:21Z",
+     "status": "Working"
+    },
+    "482442680": {
+     "m60": 4,
+     "m30": 1,
+     "lastHuman": "2026-11-18T14:43:17Z",
+     "status": "Need More Information"
+    },
+    "480445853": {
+     "m60": 2,
+     "m30": 1,
+     "lastHuman": "2026-11-18T14:46:04Z",
+     "status": "Working"
+    },
+    "480436048": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-18T14:43:18Z",
      "status": "Working"
     }
    }
