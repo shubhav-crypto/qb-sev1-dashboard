@@ -1028,6 +1028,11 @@ function renderCic(){
     const t=document.createElement('div');t.className='cic-title';t.textContent=c.account+' · '+c.caseNum;
     const sub=document.createElement('div');sub.className='cic-sub';sub.textContent=c.subject+' — '+c.owner+' ('+c.manager+') · '+c.status;
     l.appendChild(t);l.appendChild(sub);
+    const fx=function(v){return v?String(v).replace(/([+-]\d\d)(\d\d)$/,'$1:$2'):v;};const ca=cicMins(fx(c.created)),sa=cicMins(fx(c.sev1Start));
+    const age=document.createElement('div');age.className='cic-sub';
+    age.textContent='Case age '+(ca==null?'?':cicFmt(ca))+(sa!=null&&c.sev1Start!==c.created?' · Sev1 running '+cicFmt(sa):'');
+    l.appendChild(age);
+    if(c.biLabel){const bi=document.createElement('div');bi.className='cic-sub';bi.textContent='Business impact: '+c.biLabel;l.appendChild(bi);}
     const hp=document.createElement('span');hp.className='lv-health '+e.h;hp.textContent={crit:'Needs action',warn:'Watch',ok:'On track'}[e.h];
     top.appendChild(l);top.appendChild(hp);card.appendChild(top);
     if(e.fl.length){const f=document.createElement('div');e.fl.forEach(function(k){const sp=document.createElement('span');sp.className='lv-flag '+k.sev;sp.textContent=k.k;f.appendChild(sp);});card.appendChild(f);}
