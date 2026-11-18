@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-18T15:04:17+00:00",
+  "generated": "2026-11-18T15:14:14+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 8,
+  "totalCic": 7,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -71,8 +71,8 @@
   {
    "caseNum": "485013416",
    "subject": "Urgent: CMC 1.0 Production \u2013 ExternalCMCId__c Unique Indexing Job Still Running",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
+   "status": "Working",
+   "subStatus": "In Progress",
    "account": "Bank of America, N.A.",
    "owner": "Manikanta Mullaguru",
    "manager": "Mirza",
@@ -81,12 +81,12 @@
    "cicFlag": true,
    "cicSubstatus": "Initial Impact Assessment",
    "lastPublicActivity": "2026-11-18T13:41:58.000+0000",
-   "lastModified": "2026-11-18T14:28:47.000+0000",
+   "lastModified": "2026-11-18T15:10:12.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.12,
+   "ageDays": 0.13,
    "biLabel": "Production indexing job still running; customer service marked restored",
    "hasBridge": false,
    "slack": {
@@ -156,12 +156,12 @@
    "cicFlag": true,
    "cicSubstatus": "Customer - Active Troubleshooting",
    "lastPublicActivity": "2026-11-18T15:01:43.000+0000",
-   "lastModified": "2026-11-18T15:01:46.000+0000",
+   "lastModified": "2026-11-18T15:11:53.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.3,
+   "ageDays": 0.31,
    "biLabel": "Flow execution issue; product confirms behaviour is working as designed, recommended flow change shared with customer",
    "hasBridge": false,
    "slack": {
@@ -171,11 +171,11 @@
     "channelCreated": "2026-11-18T07:45:44Z",
     "cicCommander": "Jess Lane",
     "cicJoinedAt": "2026-11-18T07:47:27Z",
-    "lastHumanTs": "2026-11-18T15:03:21Z",
-    "lastCicTs": "2026-11-18T14:44:23Z",
-    "humanMsgLast30m": 4,
-    "humanMsgLast60m": 7,
-    "humanMsgLast24h": 25,
+    "lastHumanTs": "2026-11-18T15:09:59Z",
+    "lastCicTs": "2026-11-18T15:09:59Z",
+    "humanMsgLast30m": 7,
+    "humanMsgLast60m": 10,
+    "humanMsgLast24h": 29,
     "participants": [
      "Vishnu Nambiar",
      "Gaurang Joshi",
@@ -197,22 +197,22 @@
     "backlineEngaged": null,
     "recent": [
      {
-      "ts": "2026-11-18T15:03:21Z",
-      "author": "Gaurang Joshi",
+      "ts": "2026-11-18T15:09:59Z",
+      "author": "Jess Lane",
       "text": ""
      },
      {
-      "ts": "2026-11-18T14:50:40Z",
+      "ts": "2026-11-18T15:08:38Z",
       "author": "Rahul Tiwari",
       "text": ""
      },
      {
-      "ts": "2026-11-18T14:44:23Z",
+      "ts": "2026-11-18T15:08:26Z",
       "author": "Jess Lane",
       "text": ""
      }
     ],
-    "summary": "Product team responded that the behaviour is working as designed; owner shared a recommended flow change with the customer and debug logs are no longer required.",
+    "summary": "Behaviour confirmed as working as designed; discussion on whether the case should stay on a preventative follow-the-sun handover or be a proper handover, and whether the customer has acknowledged the next steps.",
     "error": null
    }
   },
@@ -234,7 +234,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 1.07,
+   "ageDays": 1.08,
    "biLabel": "Aura site deployment blocked by a Partner Enablement permission; red account",
    "hasBridge": false,
    "slack": {
@@ -247,7 +247,7 @@
     "lastHumanTs": "2026-11-18T14:59:44Z",
     "lastCicTs": "2026-11-18T14:59:44Z",
     "humanMsgLast30m": 1,
-    "humanMsgLast60m": 4,
+    "humanMsgLast60m": 3,
     "humanMsgLast24h": 31,
     "participants": [
      "Pavan Kumar Boya",
@@ -299,12 +299,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-18T14:53:29.000+0000",
-   "lastModified": "2026-11-18T14:53:33.000+0000",
+   "lastModified": "2026-11-18T15:09:06.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.32,
+   "ageDays": 1.33,
    "biLabel": "SMS spam flagging stops all agents sending renewal consent",
    "hasBridge": false,
    "slack": {
@@ -375,7 +375,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 8.93,
+   "ageDays": 8.94,
    "biLabel": "Production deployment readiness window 17-20 Nov; customer retry planned, cause update awaited; red account",
    "hasBridge": false,
    "slack": {
@@ -387,7 +387,7 @@
     "cicJoinedAt": "2026-11-18T06:54:34Z",
     "lastHumanTs": "2026-11-18T14:43:17Z",
     "lastCicTs": "2026-11-18T14:43:17Z",
-    "humanMsgLast30m": 1,
+    "humanMsgLast30m": 0,
     "humanMsgLast60m": 2,
     "humanMsgLast24h": 58,
     "participants": [
@@ -452,7 +452,7 @@
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 14.07,
+   "ageDays": 14.08,
    "biLabel": "Swarming action buttons unresponsive in Slack sandbox; case escalated",
    "hasBridge": false,
    "slack": {
@@ -462,11 +462,11 @@
     "channelCreated": "2026-11-04T13:19:18Z",
     "cicCommander": "Raj Lakshman",
     "cicJoinedAt": "2026-11-18T10:22:37Z",
-    "lastHumanTs": "2026-11-18T14:46:04Z",
-    "lastCicTs": "2026-11-18T12:23:54Z",
-    "humanMsgLast30m": 1,
+    "lastHumanTs": "2026-11-18T15:11:30Z",
+    "lastCicTs": "2026-11-18T15:11:30Z",
+    "humanMsgLast30m": 2,
     "humanMsgLast60m": 2,
-    "humanMsgLast24h": 11,
+    "humanMsgLast24h": 12,
     "participants": [
      "Neha Mishra",
      "Nimit Vikrama",
@@ -484,6 +484,11 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-18T15:11:30Z",
+      "author": "Raj Lakshman",
+      "text": ""
+     },
+     {
       "ts": "2026-11-18T14:46:04Z",
       "author": "Neha Mishra",
       "text": ""
@@ -492,149 +497,14 @@
       "ts": "2026-11-18T14:05:50Z",
       "author": "Neha Mishra",
       "text": ""
-     },
-     {
-      "ts": "2026-11-18T12:23:54Z",
-      "author": "Raj Lakshman",
-      "text": ""
      }
     ],
-    "summary": "Owner submitted an investigation work item after a new swarm member reviewed it.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "480436048",
-   "subject": "Unable to Trigger Emails in Digital Portal User Context \u2013 External Credential Access Error",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Sky Business",
-   "owner": "Manikanta Mullaguru",
-   "manager": "Mirza",
-   "created": "2026-11-04T12:54:06.000+0000",
-   "sev1Start": "2026-11-18T06:34:21.000+0000",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-18T14:40:06.000+0000",
-   "lastModified": "2026-11-18T14:40:22.000+0000",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 14.09,
-   "biLabel": "Emails cannot be triggered in portal user context (external credential access error)",
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CJPEZB81L",
-    "channelName": "sev1-480436048-sky-business-sig",
-    "channelCreated": "2026-11-18T06:34:26Z",
-    "cicCommander": "Sonia Notani",
-    "cicJoinedAt": "2026-11-18T09:28:42Z",
-    "lastHumanTs": "2026-11-18T14:43:18Z",
-    "lastCicTs": "2026-11-18T14:43:18Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 1,
-    "humanMsgLast24h": 29,
-    "participants": [
-     "Manikanta Mullaguru",
-     "Ravindra Ejjada",
-     "Sai Vikram Kinnera",
-     "Sonia Notani",
-     "Rajashree Das",
-     "Charlotte Montaut",
-     "Joao Roque",
-     "Vinay Pratap Singh",
-     "Mallikarjuna Burra"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": null,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-18T14:43:18Z",
-      "author": "Sonia Notani",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-18T11:27:47Z",
-      "author": "Sai Vikram Kinnera",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-18T11:16:38Z",
-      "author": "Ravindra Ejjada",
-      "text": ""
-     }
-    ],
-    "summary": "CIC commander asked the owner whether the customer has come back; owner added a public case comment.",
+    "summary": "CIC commander linked the channel to the investigation work item and asked the product team to assign an engineer and give an update.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-18T13:24:52+00:00",
-   "cases": {
-    "485013520": {
-     "m60": 8,
-     "m30": 3,
-     "lastHuman": "2026-11-18T13:05:45Z",
-     "status": "Working"
-    },
-    "485013416": {
-     "m60": 3,
-     "m30": 1,
-     "lastHuman": "2026-11-18T12:57:32Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:04:16Z",
-     "status": "Need More Information"
-    },
-    "484960341": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:21:17Z",
-     "status": "Working"
-    },
-    "484669121": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:12:04Z",
-     "status": "Working"
-    },
-    "482442680": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:18:34Z",
-     "status": "Need More Information"
-    },
-    "480445853": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:23:54Z",
-     "status": "Working"
-    },
-    "480436048": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T11:27:47Z",
-     "status": "Working"
-    },
-    "484740694": {
-     "m60": 5,
-     "m30": 3,
-     "lastHuman": "2026-11-18T13:18:41Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-18T13:28:39+00:00",
    "cases": {
@@ -1220,6 +1090,53 @@
      "m60": 1,
      "m30": 1,
      "lastHuman": "2026-11-18T14:43:18Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-18T15:14:14+00:00",
+   "cases": {
+    "485040434": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-18T14:54:56Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "485013416": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-18T13:27:32Z",
+     "status": "Working"
+    },
+    "484960341": {
+     "m60": 10,
+     "m30": 7,
+     "lastHuman": "2026-11-18T15:09:59Z",
+     "status": "Working"
+    },
+    "484740694": {
+     "m60": 3,
+     "m30": 1,
+     "lastHuman": "2026-11-18T14:59:44Z",
+     "status": "Working"
+    },
+    "484669121": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-18T14:58:15Z",
+     "status": "Working"
+    },
+    "482442680": {
+     "m60": 2,
+     "m30": 0,
+     "lastHuman": "2026-11-18T14:43:17Z",
+     "status": "Need More Information"
+    },
+    "480445853": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-18T15:11:30Z",
      "status": "Working"
     }
    }
