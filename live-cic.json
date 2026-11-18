@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-18T14:57:54+00:00",
+  "generated": "2026-11-18T15:04:17+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 8,
@@ -25,8 +25,8 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.02,
-   "biLabel": "API extract of EmailMessage failing with HTTP 500 (BI template not yet filled in)",
+   "ageDays": 0.03,
+   "biLabel": "Daily export job failing with an HTTP error on a large EmailMessage dataset; batching by date filters agreed",
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -35,11 +35,11 @@
     "channelCreated": "2026-11-18T14:24:51Z",
     "cicCommander": "Larry Owens",
     "cicJoinedAt": "2026-11-18T14:25:21Z",
-    "lastHumanTs": null,
-    "lastCicTs": null,
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 0,
+    "lastHumanTs": "2026-11-18T14:54:56Z",
+    "lastCicTs": "2026-11-18T14:54:56Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 1,
     "participants": [
      "Larry Owens",
      "Venkata Ravi Teja Sunkara",
@@ -51,14 +51,20 @@
      "Avinash Varanasi",
      "Shabnum Moomand"
     ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-18T14:54:56Z",
     "customerUpdateGiven": false,
-    "nextStepOrEtaStated": false,
+    "nextStepOrEtaStated": true,
     "csmPresent": true,
     "backlineEngaged": null,
-    "recent": [],
-    "summary": "Channel just created; swarm, CSMs and CIC commander joined, no discussion yet.",
+    "recent": [
+     {
+      "ts": "2026-11-18T14:54:56Z",
+      "author": "Larry Owens",
+      "text": ""
+     }
+    ],
+    "summary": "CIC commander posted a status and next steps after a customer bridge: customer to batch the export by date filters and clean up duplicate records, then rerun the failing job; CIC stays engaged.",
     "error": null
    }
   },
@@ -80,7 +86,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.11,
+   "ageDays": 0.12,
    "biLabel": "Production indexing job still running; customer service marked restored",
    "hasBridge": false,
    "slack": {
@@ -149,14 +155,14 @@
    "sev1Start": "2026-11-18T07:45:39.000+0000",
    "cicFlag": true,
    "cicSubstatus": "Customer - Active Troubleshooting",
-   "lastPublicActivity": "2026-11-18T13:35:38.000+0000",
-   "lastModified": "2026-11-18T14:35:52.000+0000",
+   "lastPublicActivity": "2026-11-18T15:01:43.000+0000",
+   "lastModified": "2026-11-18T15:01:46.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
    "ageDays": 0.3,
-   "biLabel": "Flow execution issue; behaviour reproduced in demo orgs, awaiting customer debug logs",
+   "biLabel": "Flow execution issue; product confirms behaviour is working as designed, recommended flow change shared with customer",
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -165,11 +171,11 @@
     "channelCreated": "2026-11-18T07:45:44Z",
     "cicCommander": "Jess Lane",
     "cicJoinedAt": "2026-11-18T07:47:27Z",
-    "lastHumanTs": "2026-11-18T14:50:40Z",
+    "lastHumanTs": "2026-11-18T15:03:21Z",
     "lastCicTs": "2026-11-18T14:44:23Z",
-    "humanMsgLast30m": 3,
-    "humanMsgLast60m": 6,
-    "humanMsgLast24h": 24,
+    "humanMsgLast30m": 4,
+    "humanMsgLast60m": 7,
+    "humanMsgLast24h": 25,
     "participants": [
      "Vishnu Nambiar",
      "Gaurang Joshi",
@@ -191,6 +197,11 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-18T15:03:21Z",
+      "author": "Gaurang Joshi",
+      "text": ""
+     },
+     {
       "ts": "2026-11-18T14:50:40Z",
       "author": "Rahul Tiwari",
       "text": ""
@@ -199,14 +210,9 @@
       "ts": "2026-11-18T14:44:23Z",
       "author": "Jess Lane",
       "text": ""
-     },
-     {
-      "ts": "2026-11-18T14:36:23Z",
-      "author": "Rahul Tiwari",
-      "text": ""
      }
     ],
-    "summary": "Customer's debug-log contact is only available in PST hours; a warm handover to the AMER TE was requested. New CIC commander in place.",
+    "summary": "Product team responded that the behaviour is working as designed; owner shared a recommended flow change with the customer and debug logs are no longer required.",
     "error": null
    }
   },
@@ -228,7 +234,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 1.06,
+   "ageDays": 1.07,
    "biLabel": "Aura site deployment blocked by a Partner Enablement permission; red account",
    "hasBridge": false,
    "slack": {
@@ -238,11 +244,11 @@
     "channelCreated": "2026-11-17T13:20:54Z",
     "cicCommander": "Myles Slevin",
     "cicJoinedAt": "2026-11-18T09:57:22Z",
-    "lastHumanTs": "2026-11-18T14:24:45Z",
-    "lastCicTs": "2026-11-18T14:24:45Z",
+    "lastHumanTs": "2026-11-18T14:59:44Z",
+    "lastCicTs": "2026-11-18T14:59:44Z",
     "humanMsgLast30m": 1,
     "humanMsgLast60m": 4,
-    "humanMsgLast24h": 30,
+    "humanMsgLast24h": 31,
     "participants": [
      "Pavan Kumar Boya",
      "Myles Slevin",
@@ -261,6 +267,11 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-18T14:59:44Z",
+      "author": "Myles Slevin",
+      "text": ""
+     },
+     {
       "ts": "2026-11-18T14:24:45Z",
       "author": "Myles Slevin",
       "text": ""
@@ -269,14 +280,9 @@
       "ts": "2026-11-18T14:15:31Z",
       "author": "Pavan Kumar Boya",
       "text": ""
-     },
-     {
-      "ts": "2026-11-18T14:08:50Z",
-      "author": "Sai Vikram Kinnera",
-      "text": ""
      }
     ],
-    "summary": "Product investigation open; CIC commander set a wait for the SLO response, with a page planned if no reply from the product team.",
+    "summary": "CIC commander asked a product contact for an update on the open investigation.",
     "error": null
    }
   },
@@ -298,7 +304,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.31,
+   "ageDays": 1.32,
    "biLabel": "SMS spam flagging stops all agents sending renewal consent",
    "hasBridge": false,
    "slack": {
@@ -308,11 +314,11 @@
     "channelCreated": "2026-11-17T18:30:08Z",
     "cicCommander": "Sonia Notani",
     "cicJoinedAt": "2026-11-18T01:07:39Z",
-    "lastHumanTs": "2026-11-18T13:30:21Z",
+    "lastHumanTs": "2026-11-18T14:58:15Z",
     "lastCicTs": "2026-11-18T13:30:21Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 34,
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 35,
     "participants": [
      "Sonia Notani",
      "Kaya Cook",
@@ -321,7 +327,8 @@
      "Faizan Ahmed",
      "Matt Samela",
      "Brad Davis",
-     "Sai Vikram Kinnera"
+     "Sai Vikram Kinnera",
+     "Vasumathi Chalasani"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-17T23:02:00Z",
@@ -331,6 +338,11 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-18T14:58:15Z",
+      "author": "Vasumathi Chalasani",
+      "text": ""
+     },
+     {
       "ts": "2026-11-18T13:30:21Z",
       "author": "Sonia Notani",
       "text": ""
@@ -339,14 +351,9 @@
       "ts": "2026-11-18T12:12:04Z",
       "author": "Ali Arquam Ansari",
       "text": ""
-     },
-     {
-      "ts": "2026-11-18T09:05:56Z",
-      "author": "Sonia Notani",
-      "text": ""
      }
     ],
-    "summary": "Customer confirmed SMS is working again in Production and Sandbox; the issue is mitigated. Next step is explaining why the earlier campaign was suspended, with a question open to the messaging team.",
+    "summary": "Account team asked for help answering the customer's questions on the recent suspension and how to handle similar events with more transparency.",
     "error": null
    }
   },
@@ -381,7 +388,7 @@
     "lastHumanTs": "2026-11-18T14:43:17Z",
     "lastCicTs": "2026-11-18T14:43:17Z",
     "humanMsgLast30m": 1,
-    "humanMsgLast60m": 3,
+    "humanMsgLast60m": 2,
     "humanMsgLast24h": 58,
     "participants": [
      "Vishnu Nambiar",
@@ -440,7 +447,7 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-18T10:21:35.000+0000",
-   "lastModified": "2026-11-18T14:48:26.000+0000",
+   "lastModified": "2026-11-18T14:58:36.000+0000",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
@@ -514,7 +521,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 14.08,
+   "ageDays": 14.09,
    "biLabel": "Emails cannot be triggered in portal user context (external credential access error)",
    "hasBridge": false,
    "slack": {
@@ -569,71 +576,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-18T13:16:12+00:00",
-   "cases": {
-    "485013520": {
-     "m60": 11,
-     "m30": 6,
-     "lastHuman": "2026-11-18T13:05:45Z",
-     "status": "Working"
-    },
-    "485013416": {
-     "m60": 4,
-     "m30": 2,
-     "lastHuman": "2026-11-18T12:57:32Z",
-     "status": "Working"
-    },
-    "484988675": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T13:08:50Z",
-     "status": "Need More Information"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:04:16Z",
-     "status": "Need More Information"
-    },
-    "484960341": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:21:17Z",
-     "status": "Working"
-    },
-    "484669121": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:12:04Z",
-     "status": "Working"
-    },
-    "482442680": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:18:34Z",
-     "status": "Need More Information"
-    },
-    "480445853": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-18T12:23:54Z",
-     "status": "Working"
-    },
-    "480436048": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T11:27:47Z",
-     "status": "Working"
-    },
-    "484740694": {
-     "m60": 3,
-     "m30": 2,
-     "lastHuman": "2026-11-18T12:57:09Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-18T13:24:52+00:00",
    "cases": {
@@ -1211,6 +1153,59 @@
     },
     "482442680": {
      "m60": 3,
+     "m30": 1,
+     "lastHuman": "2026-11-18T14:43:17Z",
+     "status": "Need More Information"
+    },
+    "480445853": {
+     "m60": 2,
+     "m30": 1,
+     "lastHuman": "2026-11-18T14:46:04Z",
+     "status": "Working"
+    },
+    "480436048": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-18T14:43:18Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-18T15:04:17+00:00",
+   "cases": {
+    "485040434": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-18T14:54:56Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "485013416": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-18T13:27:32Z",
+     "status": "Need More Information"
+    },
+    "484960341": {
+     "m60": 7,
+     "m30": 4,
+     "lastHuman": "2026-11-18T15:03:21Z",
+     "status": "Working"
+    },
+    "484740694": {
+     "m60": 4,
+     "m30": 1,
+     "lastHuman": "2026-11-18T14:59:44Z",
+     "status": "Working"
+    },
+    "484669121": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-18T14:58:15Z",
+     "status": "Working"
+    },
+    "482442680": {
+     "m60": 2,
      "m30": 1,
      "lastHuman": "2026-11-18T14:43:17Z",
      "status": "Need More Information"
