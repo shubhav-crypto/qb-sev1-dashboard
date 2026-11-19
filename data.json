@@ -29163,6 +29163,109 @@
           "bridgeNA": false
         }
       ]
+    },
+    {
+      "date": "2026-11-19",
+      "label": "Nov 19",
+      "dayOfWeek": "Thu",
+      "isWeekend": false,
+      "manager": "Shubha",
+      "canvasId": null,
+      "eodDone": false,
+      "callouts": [],
+      "cases": [
+        {
+          "caseNum": "485239266",
+          "account": "Sky Deutschland Fernsehen GmbH & Co. KG (B2B)",
+          "product": "Developer Support",
+          "timeIST": "12:46 PM",
+          "manager": "Shubha",
+          "isRed": false,
+          "ack": null,
+          "resolve": "17s",
+          "channelEngage": null,
+          "bridgeWithin15m": null,
+          "bridgeNA": false
+        },
+        {
+          "caseNum": "485247255",
+          "account": "Latitude Financial Services Australia Holdings Pty Ltd",
+          "product": "Prompt Builder",
+          "timeIST": "1:26 PM",
+          "manager": "Shubha",
+          "isRed": false,
+          "ack": null,
+          "resolve": "40s",
+          "channelEngage": null,
+          "bridgeWithin15m": null,
+          "bridgeNA": false
+        },
+        {
+          "caseNum": "485276459",
+          "account": "Regeneron Healthcare Solutions",
+          "product": "Security & Activations",
+          "timeIST": "3:53 PM",
+          "manager": "Shubha",
+          "isRed": false,
+          "ack": "44s",
+          "resolve": "46s",
+          "channelEngage": "25s",
+          "bridgeWithin15m": true,
+          "bridgeNA": false
+        },
+        {
+          "caseNum": "485299301",
+          "account": "Stellantis Espa\u00f1a S.L.",
+          "product": "Digital Engagement",
+          "timeIST": "5:45 PM",
+          "manager": "Shubha",
+          "isRed": false,
+          "ack": null,
+          "resolve": "38s",
+          "channelEngage": "18s",
+          "bridgeWithin15m": true,
+          "bridgeNA": false
+        },
+        {
+          "caseNum": "485303569",
+          "account": "Eli Lilly Direct",
+          "product": "Developer Support",
+          "timeIST": "6:06 PM",
+          "manager": "Shubha",
+          "isRed": false,
+          "ack": null,
+          "resolve": "1m 14s",
+          "channelEngage": "2m 36s",
+          "bridgeWithin15m": true,
+          "bridgeNA": false
+        },
+        {
+          "caseNum": "485308671",
+          "account": "Vantive US Healthcare, LLC",
+          "product": "Developer Support",
+          "timeIST": "6:32 PM",
+          "manager": "Shubha",
+          "isRed": false,
+          "ack": null,
+          "resolve": "1m 15s",
+          "channelEngage": "22s",
+          "bridgeWithin15m": true,
+          "bridgeNA": false
+        },
+        {
+          "caseNum": "485313228",
+          "account": "Solenis LLC",
+          "product": "Field Service",
+          "timeIST": "6:55 PM",
+          "manager": "Shubha",
+          "isRed": false,
+          "ack": "36s",
+          "resolve": "38s",
+          "channelEngage": "45s",
+          "bridgeWithin15m": true,
+          "bridgeNA": false
+        }
+      ]
     }
   ],
   "generated": "2026-09-14T00:00:00+05:30"
