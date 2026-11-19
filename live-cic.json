@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T09:45:48+00:00",
+  "generated": "2026-11-19T09:53:29+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 4,
@@ -90,7 +90,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.08,
+   "ageDays": 1.09,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -122,7 +122,8 @@
      "Jiwan Prakash Choudhary",
      "Harshvardhan Chauhan",
      "Michael Cartwright",
-     "Reddy Vikas Mallakunta"
+     "Reddy Vikas Mallakunta",
+     "Alisha Dias"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-19T09:36:36Z",
@@ -169,7 +170,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.17,
+   "ageDays": 1.18,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -240,7 +241,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.52,
+   "ageDays": 1.53,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -269,7 +270,8 @@
      "Lokesh Verma",
      "Rohit Kala",
      "Jagadeesh Adaveni",
-     "Ritu Dwivedi"
+     "Ritu Dwivedi",
+     "Shubha Vijayaraghavan"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-19T00:29:12Z",
@@ -300,17 +302,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T07:54:01+00:00",
-   "cases": {
-    "484960341": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T06:21:48Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T08:03:29+00:00",
    "cases": {
@@ -471,6 +462,35 @@
   },
   {
    "ts": "2026-11-19T09:45:48+00:00",
+   "cases": {
+    "485247255": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-19T08:36:55Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T09:38:31Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T07:51:16Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T07:38:43Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T09:53:29+00:00",
    "cases": {
     "485247255": {
      "m60": 3,
