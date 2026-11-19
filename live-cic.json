@@ -1,12 +1,76 @@
 {
  "meta": {
-  "generated": "2026-11-19T14:23:25+00:00",
+  "generated": "2026-11-19T14:33:46+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 7,
+  "totalCic": 8,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "485325777",
+   "subject": "Genesys login fails when logging into Salesforce. All users impacted.",
+   "status": "New",
+   "subStatus": "New",
+   "account": "TIAA",
+   "owner": "Prudhvi Donempudi",
+   "manager": "Rohit",
+   "created": "2026-11-19T14:27:29.000+0000",
+   "sev1Start": "2026-11-19T14:27:31.000+0000",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-19T14:32:49.000+0000",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.0,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CKD4BP8MS",
+    "channelName": "sev1-485325777-tiaa-sig",
+    "channelCreated": "2026-11-19T14:27:36Z",
+    "cicCommander": "Sudha Rayaprolu",
+    "cicJoinedAt": "2026-11-19T14:28:19Z",
+    "lastHumanTs": "2026-11-19T14:30:23Z",
+    "lastCicTs": "2026-11-19T14:30:23Z",
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
+    "humanMsgLast24h": 2,
+    "participants": [
+     "Sudha Rayaprolu",
+     "Shubha Vijayaraghavan",
+     "Prudhvi Donempudi",
+     "Mayara Vilas Boas",
+     "Shreya Loni",
+     "Michael Dexter",
+     "Patrick Drewer",
+     "Deepika Y J"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": false,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-19T14:30:23Z",
+      "author": "Sudha Rayaprolu",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T14:29:50Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     }
+    ],
+    "summary": "A new Sev1 where all users cannot log in through the Genesys integration. The CIC commander asked for an issue summary and the business impact, and support management said an engineer will be aligned shortly.",
+    "error": null
+   }
+  },
   {
    "caseNum": "485299301",
    "subject": "Survey and messaging session association issue",
@@ -25,7 +89,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.09,
+   "ageDays": 0.1,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -594,7 +658,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 2.02,
+   "ageDays": 2.03,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -677,12 +741,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-19T14:21:28.000+0000",
+   "lastModified": "2026-11-19T14:30:52.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.21,
+   "ageDays": 1.22,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -763,53 +827,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T12:33:28+00:00",
-   "cases": {
-    "485299301": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T12:23:41Z",
-     "status": "Working"
-    },
-    "475310697": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T11:54:49Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T11:36:55Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T11:23:46Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T12:32:47Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T12:32:29Z",
-     "status": "Working"
-    },
-    "485276459": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T12:04:05Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T12:43:43+00:00",
    "cases": {
@@ -1349,6 +1366,59 @@
   {
    "ts": "2026-11-19T14:23:25+00:00",
    "cases": {
+    "485299301": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T14:08:51Z",
+     "status": "Working"
+    },
+    "475310697": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T13:42:00Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T14:20:39Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:01:17Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:04:33Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T13:56:30Z",
+     "status": "Working"
+    },
+    "484979598": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:16:51Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T14:33:46+00:00",
+   "cases": {
+    "485325777": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:30:23Z",
+     "status": "New"
+    },
     "485299301": {
      "m60": 1,
      "m30": 1,
