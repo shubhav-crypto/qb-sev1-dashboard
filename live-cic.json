@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T08:23:43+00:00",
+  "generated": "2026-11-19T08:33:28+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 2,
@@ -20,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-19T08:22:31.000+0000",
+   "lastModified": "2026-11-19T08:23:54.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.02,
+   "ageDays": 0.03,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -36,7 +36,7 @@
     "cicJoinedAt": "2026-11-19T07:58:06Z",
     "lastHumanTs": "2026-11-19T08:18:15Z",
     "lastCicTs": "2026-11-19T08:18:15Z",
-    "humanMsgLast30m": 4,
+    "humanMsgLast30m": 2,
     "humanMsgLast60m": 4,
     "humanMsgLast24h": 4,
     "participants": [
@@ -84,7 +84,7 @@
    "cicFlag": true,
    "cicSubstatus": "Customer - Active Troubleshooting",
    "lastPublicActivity": "2026-11-18T07:48:00.000+0000",
-   "lastModified": "2026-11-19T08:07:39.000+0000",
+   "lastModified": "2026-11-19T08:32:44.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -96,13 +96,13 @@
     "channelId": "C0CJLSV75U5",
     "channelName": "sev1-484960341-williams-sonoma-inc-sig",
     "channelCreated": "2026-11-18T07:45:44Z",
-    "cicCommander": "Swetha Maddali",
+    "cicCommander": "Vishnu Nambiar",
     "cicJoinedAt": "2026-11-18T07:47:27Z",
-    "lastHumanTs": "2026-11-19T08:04:36Z",
-    "lastCicTs": "2026-11-19T03:52:56Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 1,
-    "humanMsgLast24h": 31,
+    "lastHumanTs": "2026-11-19T08:31:50Z",
+    "lastCicTs": "2026-11-19T08:31:50Z",
+    "humanMsgLast30m": 4,
+    "humanMsgLast60m": 4,
+    "humanMsgLast24h": 34,
     "participants": [
      "Vishnu Nambiar",
      "Gaurang Joshi",
@@ -131,80 +131,27 @@
     "backlineEngaged": null,
     "recent": [
      {
-      "ts": "2026-11-19T08:04:36Z",
+      "ts": "2026-11-19T08:31:50Z",
+      "author": "Swetha Maddali",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T08:28:09Z",
+      "author": "Swetha Maddali",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T08:26:46Z",
       "author": "Gaurang Joshi",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T06:21:48Z",
-      "author": "Apurva Shruti Makuluri",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T06:20:18Z",
-      "author": "Ravindra Nayak",
       "text": ""
      }
     ],
-    "summary": "CIC coverage is with the APAC commander; the workaround is with the customer awaiting confirmation, and the case owner has just rejoined the channel and looped in a new swarm member.",
+    "summary": "The customer is testing the provided workaround and has asked for a knowledge article; CIC posted an update and handed the commander role to EMEA.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-18T14:57:54+00:00",
-   "cases": {
-    "485040434": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": null,
-     "status": "Call/Meeting Scheduled"
-    },
-    "485013416": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T13:27:32Z",
-     "status": "Need More Information"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 3,
-     "lastHuman": "2026-11-18T14:50:40Z",
-     "status": "Working"
-    },
-    "484740694": {
-     "m60": 4,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:24:45Z",
-     "status": "Working"
-    },
-    "484669121": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T13:30:21Z",
-     "status": "Working"
-    },
-    "482442680": {
-     "m60": 3,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:43:17Z",
-     "status": "Need More Information"
-    },
-    "480445853": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:46:04Z",
-     "status": "Working"
-    },
-    "480436048": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:43:18Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-18T15:04:17+00:00",
    "cases": {
@@ -445,6 +392,23 @@
      "m60": 1,
      "m30": 1,
      "lastHuman": "2026-11-19T08:04:36Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T08:33:28+00:00",
+   "cases": {
+    "485247255": {
+     "m60": 4,
+     "m30": 2,
+     "lastHuman": "2026-11-19T08:18:15Z",
+     "status": "Working"
+    },
+    "484960341": {
+     "m60": 4,
+     "m30": 4,
+     "lastHuman": "2026-11-19T08:31:50Z",
      "status": "Working"
     }
    }
