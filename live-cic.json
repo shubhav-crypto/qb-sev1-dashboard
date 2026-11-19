@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T11:53:47+00:00",
+  "generated": "2026-11-19T12:03:33+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 6,
@@ -13,19 +13,19 @@
    "status": "Solution Provided",
    "subStatus": "Solution Provided",
    "account": "Google LLC",
-   "owner": "Narendra Reddy",
+   "owner": "Amrutha Baratam",
    "manager": "Sai Vikram",
    "created": "2026-10-13T14:28:51.000+0000",
    "sev1Start": "2026-10-27T14:48:44.000+0000",
    "cicFlag": true,
    "cicSubstatus": "Initial Impact Assessment",
    "lastPublicActivity": "2026-11-18T04:25:43.000+0000",
-   "lastModified": "2026-11-19T11:51:05.000+0000",
+   "lastModified": "2026-11-19T11:59:36.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 36.89,
+   "ageDays": 36.9,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -34,11 +34,11 @@
     "channelCreated": "2026-10-13T14:28:58Z",
     "cicCommander": "Dominika Barrett",
     "cicJoinedAt": "2026-11-19T11:48:32Z",
-    "lastHumanTs": "2026-11-19T11:49:55Z",
+    "lastHumanTs": "2026-11-19T11:54:49Z",
     "lastCicTs": "2026-11-19T11:49:55Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
-    "humanMsgLast24h": 2,
+    "humanMsgLast24h": 3,
     "participants": [
      "Dominika Barrett",
      "Rohit Kala",
@@ -48,7 +48,8 @@
      "Shagun Sood",
      "Sai Vikram Kinnera",
      "Shaifali Nagpal",
-     "Meera Nair"
+     "Meera Nair",
+     "Amrutha Baratam"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-19T06:48:18Z",
@@ -57,6 +58,11 @@
     "csmPresent": null,
     "backlineEngaged": null,
     "recent": [
+     {
+      "ts": "2026-11-19T11:54:49Z",
+      "author": "Rohit Kala",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T11:49:55Z",
       "author": "Dominika Barrett",
@@ -68,7 +74,7 @@
       "text": ""
      }
     ],
-    "summary": "CIC re-engaged at 17:18 IST after the manager's request; the commander asked for customer impact, status, next steps and the ask from CIC. The last update said the fix is being rolled out to a subset of pods behind a gater.",
+    "summary": "CIC was re-engaged on standby; the fix is rolled out in the customer's sandbox and being validated, with CCE to be paged on any regression. A new case owner was added.",
     "error": null
    }
   },
@@ -85,12 +91,12 @@
    "cicFlag": true,
    "cicSubstatus": "Customer - Active Troubleshooting",
    "lastPublicActivity": "2026-11-19T11:19:23.000+0000",
-   "lastModified": "2026-11-19T11:47:26.000+0000",
+   "lastModified": "2026-11-19T11:54:18.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.17,
+   "ageDays": 1.18,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -177,7 +183,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.26,
+   "ageDays": 1.27,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -248,7 +254,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.61,
+   "ageDays": 1.62,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -257,7 +263,7 @@
     "channelCreated": "2026-11-18T20:13:05Z",
     "cicCommander": "Sonia Notani Notani",
     "cicJoinedAt": "2026-11-19T10:28:19Z",
-    "lastHumanTs": "2026-11-19T10:36:26Z",
+    "lastHumanTs": "2026-11-19T11:59:14Z",
     "lastCicTs": "2026-11-19T10:36:26Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
@@ -290,6 +296,16 @@
     "backlineEngaged": true,
     "recent": [
      {
+      "ts": "2026-11-19T11:59:14Z",
+      "author": "Lokesh Verma",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T11:56:26Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T10:36:26Z",
       "author": "Sonia Notani Notani",
       "text": ""
@@ -305,7 +321,7 @@
       "text": ""
      }
     ],
-    "summary": "After the call the CIC commander noted engineering has commented on the GUS item and the owner will review the findings; the bridge can be reopened and engineering added if clarification is needed.",
+    "summary": "The owner posted a Conditions/Next-steps update after a manager request: product says extra threads will not fix it, and the root-cause investigation for the slow event is routed to another team.",
     "error": null
    }
   },
@@ -322,7 +338,7 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting for Resolution",
    "lastPublicActivity": "2026-11-19T10:25:32.000+0000",
-   "lastModified": "2026-11-19T11:31:48.000+0000",
+   "lastModified": "2026-11-19T12:00:36.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -384,8 +400,8 @@
   {
    "caseNum": "485276459",
    "subject": "Urgent: Async Apex Limit Extension Request",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
    "account": "Regeneron Healthcare Solutions",
    "owner": "Saurabh Khandagale",
    "manager": "Shubha",
@@ -393,13 +409,13 @@
    "sev1Start": "2026-11-19T10:23:09.000+0000",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-19T11:17:32.000+0000",
-   "lastModified": "2026-11-19T11:22:36.000+0000",
+   "lastPublicActivity": "2026-11-19T12:02:07.000+0000",
+   "lastModified": "2026-11-19T12:02:15.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.06,
+   "ageDays": 0.07,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -459,35 +475,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T10:03:48+00:00",
-   "cases": {
-    "485247255": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-19T08:36:55Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T10:00:36Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T09:56:59Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T09:56:42Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T10:13:49+00:00",
    "cases": {
@@ -906,6 +893,47 @@
      "m30": 1,
      "lastHuman": "2026-11-19T11:50:57Z",
      "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T12:03:33+00:00",
+   "cases": {
+    "475310697": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T11:54:49Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T11:36:55Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T11:23:46Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T11:59:14Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T11:23:02Z",
+     "status": "Working"
+    },
+    "485276459": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T11:50:57Z",
+     "status": "Need More Information"
     }
    }
   }
