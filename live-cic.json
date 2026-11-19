@@ -1,12 +1,78 @@
 {
  "meta": {
-  "generated": "2026-11-19T12:33:28+00:00",
+  "generated": "2026-11-19T12:43:43+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 7,
+  "totalCic": 8,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "485303569",
+   "subject": "Availability during production deployment",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Eli Lilly Direct",
+   "owner": "Manikanta Mullaguru",
+   "manager": "Mirza",
+   "created": "2026-11-19T12:36:40.000+0000",
+   "sev1Start": "2026-11-19T12:36:42.000+0000",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-19T12:42:03.000+0000",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.0,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CK6BURWLE",
+    "channelName": "sev1-485303569-eli-lilly-direct-sig",
+    "channelCreated": "2026-11-19T12:36:48Z",
+    "cicCommander": "Vishnu Nambiar",
+    "cicJoinedAt": "2026-11-19T12:37:19Z",
+    "lastHumanTs": "2026-11-19T12:41:17Z",
+    "lastCicTs": null,
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 2,
+    "participants": [
+     "Vishnu Nambiar",
+     "Shubha Vijayaraghavan",
+     "Shreya Loni",
+     "Ravi Sankar Kota",
+     "Manikanta Mullaguru",
+     "Manikanta Maguluri",
+     "Scott Bub",
+     "Mitali Mukherjee",
+     "Michael Dugena-Malmsbury",
+     "Chad Schaeffer"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": null,
+    "recent": [
+     {
+      "ts": "2026-11-19T12:41:17Z",
+      "author": "Ravi Sankar Kota",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T12:39:21Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     }
+    ],
+    "summary": "A new Sev1 channel with a CIC commander and CSMs joined; support management said an engineer will be aligned, and the case was handed to a new owner. No issue summary or customer update has been posted yet.",
+    "error": null
+   }
+  },
   {
    "caseNum": "485299301",
    "subject": "Survey and messaging session association issue",
@@ -25,7 +91,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.01,
+   "ageDays": 0.02,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -34,11 +100,11 @@
     "channelCreated": "2026-11-19T12:15:48Z",
     "cicCommander": "Srinivas Vully",
     "cicJoinedAt": "2026-11-19T12:16:18Z",
-    "lastHumanTs": "2026-11-19T12:23:41Z",
-    "lastCicTs": "2026-11-19T12:23:41Z",
+    "lastHumanTs": "2026-11-19T12:42:47Z",
+    "lastCicTs": "2026-11-19T12:42:47Z",
     "humanMsgLast30m": 1,
     "humanMsgLast60m": 1,
-    "humanMsgLast24h": 2,
+    "humanMsgLast24h": 3,
     "participants": [
      "Srinivas Vully",
      "Shubha Vijayaraghavan",
@@ -61,6 +127,11 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-19T12:42:47Z",
+      "author": "Srinivas Vully",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T12:23:41Z",
       "author": "Srinivas Vully",
       "text": ""
@@ -71,7 +142,7 @@
       "text": ""
      }
     ],
-    "summary": "The CIC commander introduced himself and asked for bridge details or a detailed business impact (symptom, users affected, workaround, go-live). The owner and a colleague added public case comments.",
+    "summary": "The CIC commander asked the owner to call the customer to check availability; business impact is still not shared.",
     "error": null
    }
   },
@@ -93,7 +164,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 36.92,
+   "ageDays": 36.93,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -164,7 +235,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.2,
+   "ageDays": 1.21,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -173,8 +244,8 @@
     "channelCreated": "2026-11-18T07:45:44Z",
     "cicCommander": "Vishnu Nambiar",
     "cicJoinedAt": "2026-11-18T07:47:27Z",
-    "lastHumanTs": "2026-11-19T11:36:55Z",
-    "lastCicTs": "2026-11-19T11:36:55Z",
+    "lastHumanTs": "2026-11-19T12:36:03Z",
+    "lastCicTs": "2026-11-19T12:36:03Z",
     "humanMsgLast30m": 4,
     "humanMsgLast60m": 6,
     "humanMsgLast24h": 47,
@@ -209,6 +280,11 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-19T12:36:03Z",
+      "author": "Vishnu Nambiar",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T11:36:55Z",
       "author": "Vishnu Nambiar",
       "text": ""
@@ -229,7 +305,7 @@
       "text": ""
      }
     ],
-    "summary": "The CIC commander posted a fresh conditions/actions/needs summary: the product team investigation is raised and the customer's process configuration fixes still need retesting before their Nov 20 go-live.",
+    "summary": "The CIC commander raised an internal escalation request asking for an update from engineering; the product investigation is still open.",
     "error": null
    }
   },
@@ -251,7 +327,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.29,
+   "ageDays": 1.3,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -322,7 +398,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.64,
+   "ageDays": 1.65,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -331,8 +407,8 @@
     "channelCreated": "2026-11-18T20:13:05Z",
     "cicCommander": "Sonia Notani Notani",
     "cicJoinedAt": "2026-11-19T10:28:19Z",
-    "lastHumanTs": "2026-11-19T12:32:47Z",
-    "lastCicTs": "2026-11-19T12:32:47Z",
+    "lastHumanTs": "2026-11-19T12:41:29Z",
+    "lastCicTs": "2026-11-19T12:41:29Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
     "humanMsgLast24h": 47,
@@ -354,15 +430,27 @@
      "Ritu Dwivedi",
      "Shubha Vijayaraghavan",
      "Sonia Notani Notani",
-     "David Ryan"
+     "David Ryan",
+     "Georgina Dorca S\u00e1ez",
+     "Lincoln Blowe Jr"
     ],
     "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-19T12:32:47Z",
+    "lastBridgeTs": "2026-11-19T12:41:29Z",
     "customerUpdateGiven": null,
     "nextStepOrEtaStated": true,
     "csmPresent": null,
     "backlineEngaged": true,
     "recent": [
+     {
+      "ts": "2026-11-19T12:41:29Z",
+      "author": "Sonia Notani Notani",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T12:34:41Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T12:32:47Z",
       "author": "Sonia Notani Notani",
@@ -404,7 +492,7 @@
       "text": ""
      }
     ],
-    "summary": "After the manager's request, the CIC commander shared a bridge and asked the team to join it ahead of the 18:30 IST customer call.",
+    "summary": "The CIC commander asked an engineer on the linked work item to join the internal bridge before the customer call, which is still missing answers on the database CPU cause.",
     "error": null
    }
   },
@@ -426,7 +514,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 1.94,
+   "ageDays": 1.95,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -503,7 +591,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.09,
+   "ageDays": 0.1,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -568,47 +656,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T10:43:32+00:00",
-   "cases": {
-    "485247255": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-19T08:36:55Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T10:00:36Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T09:56:59Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T10:36:26Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T10:27:29Z",
-     "status": "Working"
-    },
-    "485276459": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T10:37:38Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T10:53:32+00:00",
    "cases": {
@@ -1038,6 +1085,59 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-19T12:32:47Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T12:32:29Z",
+     "status": "Working"
+    },
+    "485276459": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T12:04:05Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T12:43:43+00:00",
+   "cases": {
+    "485303569": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-19T12:41:17Z",
+     "status": "Working"
+    },
+    "485299301": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T12:42:47Z",
+     "status": "Working"
+    },
+    "475310697": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T11:54:49Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T12:36:03Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T11:23:46Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T12:41:29Z",
      "status": "Working"
     },
     "484746982": {
