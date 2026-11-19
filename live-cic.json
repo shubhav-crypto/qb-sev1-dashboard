@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-19T12:43:43+00:00",
+  "generated": "2026-11-19T12:53:51+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 8,
+  "totalCic": 9,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -19,13 +19,13 @@
    "sev1Start": "2026-11-19T12:36:42.000+0000",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": null,
+   "lastPublicActivity": "2026-11-19T12:37:38.000+0000",
    "lastModified": "2026-11-19T12:42:03.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.0,
+   "ageDays": 0.01,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -86,12 +86,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-19T12:23:10.000+0000",
-   "lastModified": "2026-11-19T12:23:14.000+0000",
+   "lastModified": "2026-11-19T12:46:17.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.02,
+   "ageDays": 0.03,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -244,8 +244,8 @@
     "channelCreated": "2026-11-18T07:45:44Z",
     "cicCommander": "Vishnu Nambiar",
     "cicJoinedAt": "2026-11-18T07:47:27Z",
-    "lastHumanTs": "2026-11-19T12:36:03Z",
-    "lastCicTs": "2026-11-19T12:36:03Z",
+    "lastHumanTs": "2026-11-19T12:51:34Z",
+    "lastCicTs": "2026-11-19T12:50:47Z",
     "humanMsgLast30m": 4,
     "humanMsgLast60m": 6,
     "humanMsgLast24h": 47,
@@ -280,6 +280,16 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-19T12:51:34Z",
+      "author": "Gaurang Joshi",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T12:50:47Z",
+      "author": "Vishnu Nambiar",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T12:36:03Z",
       "author": "Vishnu Nambiar",
       "text": ""
@@ -305,7 +315,7 @@
       "text": ""
      }
     ],
-    "summary": "The CIC commander raised an internal escalation request asking for an update from engineering; the product investigation is still open.",
+    "summary": "The CIC commander asked when the customer expects an update and whether to raise engineering severity and page the team since go-live is tomorrow. The owner replied that a workaround tried with engineers did not work and they are checking further.",
     "error": null
    }
   },
@@ -514,7 +524,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 1.95,
+   "ageDays": 1.96,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -586,7 +596,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-19T12:02:07.000+0000",
-   "lastModified": "2026-11-19T12:28:58.000+0000",
+   "lastModified": "2026-11-19T12:44:06.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -600,8 +610,8 @@
     "channelCreated": "2026-11-19T10:23:15Z",
     "cicCommander": "Alisha Dias",
     "cicJoinedAt": "2026-11-19T10:23:38Z",
-    "lastHumanTs": "2026-11-19T12:04:05Z",
-    "lastCicTs": "2026-11-19T11:50:57Z",
+    "lastHumanTs": "2026-11-19T12:48:13Z",
+    "lastCicTs": "2026-11-19T12:48:13Z",
     "humanMsgLast30m": 1,
     "humanMsgLast60m": 1,
     "humanMsgLast24h": 5,
@@ -624,6 +634,11 @@
     "csmPresent": true,
     "backlineEngaged": null,
     "recent": [
+     {
+      "ts": "2026-11-19T12:48:13Z",
+      "author": "Alisha Dias",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T12:04:05Z",
       "author": "Saurabh Khandagale",
@@ -650,53 +665,79 @@
       "text": ""
      }
     ],
-    "summary": "The owner posted a status update: the limit-increase request was rejected by product because of a recent increase, the customer was pointed to an alternative option, and the case now waits on the customer.",
+    "summary": "The CIC commander said CIC can do little more at this stage, asked the owner to involve CSMs and act on the engineering feedback, and is transitioning command back to Support.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "484979598",
+   "subject": "Restore Deleted Certificate",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
+   "account": "JEUNE AFRIQUE MEDIA GROUP",
+   "owner": "Sai Sankar Padamata Padamata",
+   "manager": "Shubha",
+   "created": "2026-11-18T09:21:38.000+0000",
+   "sev1Start": "2026-11-18T09:21:40.000+0000",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-19T12:44:16.000+0000",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 1.15,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CJV3C1ANM",
+    "channelName": "sev1-484979598-jeune-afrique-media-group-sig",
+    "channelCreated": "2026-11-18T09:21:44Z",
+    "cicCommander": "Jens Geschwandtner",
+    "cicJoinedAt": "2026-11-19T12:44:21Z",
+    "lastHumanTs": "2026-11-18T14:03:30Z",
+    "lastCicTs": "2026-11-18T14:03:30Z",
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
+    "humanMsgLast24h": 3,
+    "participants": [
+     "Jens Geschwandtner",
+     "Gianlucantonio Mastrogiacomo",
+     "Sai Sankar Padamata Padamata",
+     "Sai Vikram Kinnera",
+     "Adeline Gaudefroy",
+     "Gonoro Poinssot"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-18T10:20:50Z",
+    "customerUpdateGiven": true,
+    "nextStepOrEtaStated": true,
+    "csmPresent": null,
+    "backlineEngaged": null,
+    "recent": [
+     {
+      "ts": "2026-11-18T14:03:30Z",
+      "author": "Gianlucantonio Mastrogiacomo",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-18T14:00:24Z",
+      "author": "Sai Sankar Padamata Padamata",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-18T13:54:09Z",
+      "author": "Gianlucantonio Mastrogiacomo",
+      "text": ""
+     }
+    ],
+    "summary": "CIC was re-engaged at 18:14 IST after being disengaged yesterday; the new commander has joined but has not posted yet. The customer's admin still needs to confirm where the deleted certificate was used, so the case waits on the customer.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T10:53:32+00:00",
-   "cases": {
-    "485247255": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-19T08:36:55Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T10:51:50Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T09:56:59Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T10:36:26Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T10:27:29Z",
-     "status": "Working"
-    },
-    "485276459": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T10:37:38Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T11:03:37+00:00",
    "cases": {
@@ -1150,6 +1191,65 @@
      "m60": 1,
      "m30": 1,
      "lastHuman": "2026-11-19T12:04:05Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T12:53:51+00:00",
+   "cases": {
+    "485303569": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-19T12:41:17Z",
+     "status": "Working"
+    },
+    "485299301": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T12:42:47Z",
+     "status": "Working"
+    },
+    "475310697": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T11:54:49Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T12:51:34Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T11:23:46Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T12:41:29Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T12:32:29Z",
+     "status": "Working"
+    },
+    "485276459": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T12:48:13Z",
+     "status": "Need More Information"
+    },
+    "484979598": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-18T14:03:30Z",
      "status": "Need More Information"
     }
    }
