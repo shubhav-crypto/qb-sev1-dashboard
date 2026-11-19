@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T15:13:29+00:00",
+  "generated": "2026-11-19T15:23:30+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 8,
@@ -25,7 +25,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.03,
+   "ageDays": 0.04,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -34,7 +34,7 @@
     "channelCreated": "2026-11-19T14:27:36Z",
     "cicCommander": "Sudha Rayaprolu",
     "cicJoinedAt": "2026-11-19T14:28:19Z",
-    "lastHumanTs": "2026-11-19T14:30:23Z",
+    "lastHumanTs": "2026-11-19T15:22:52Z",
     "lastCicTs": "2026-11-19T14:30:23Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
@@ -55,8 +55,13 @@
     "customerUpdateGiven": false,
     "nextStepOrEtaStated": false,
     "csmPresent": true,
-    "backlineEngaged": false,
+    "backlineEngaged": true,
     "recent": [
+     {
+      "ts": "2026-11-19T15:22:52Z",
+      "author": "Anjali Agrawal",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T14:30:23Z",
       "author": "Sudha Rayaprolu",
@@ -68,7 +73,7 @@
       "text": ""
      }
     ],
-    "summary": "A new Sev1 where all users cannot log in through the Genesys integration. The CIC commander asked for an issue summary and the business impact, and support management said an engineer will be aligned shortly.",
+    "summary": "The owner said the Genesys team is checking the customer's configuration, as the issue appears to come from the Genesys package. The CIC commander's request for the impact summary is still unanswered.",
     "error": null
    }
   },
@@ -84,13 +89,13 @@
    "sev1Start": "2026-11-19T13:29:35.000+0000",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-19T14:13:44.000+0000",
-   "lastModified": "2026-11-19T14:43:00.000+0000",
+   "lastPublicActivity": "2026-11-19T15:22:37.000+0000",
+   "lastModified": "2026-11-19T15:22:40.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.07,
+   "ageDays": 0.08,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -193,12 +198,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-19T13:46:17.000+0000",
-   "lastModified": "2026-11-19T14:57:51.000+0000",
+   "lastModified": "2026-11-19T15:18:09.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.12,
+   "ageDays": 0.13,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -271,12 +276,12 @@
    "cicFlag": true,
    "cicSubstatus": "Customer - Active Troubleshooting",
    "lastPublicActivity": "2026-11-19T11:19:23.000+0000",
-   "lastModified": "2026-11-19T14:58:27.000+0000",
+   "lastModified": "2026-11-19T15:19:10.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.31,
+   "ageDays": 1.32,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -285,8 +290,8 @@
     "channelCreated": "2026-11-18T07:45:44Z",
     "cicCommander": "Jess Lane",
     "cicJoinedAt": "2026-11-19T15:04:31Z",
-    "lastHumanTs": "2026-11-19T15:04:31Z",
-    "lastCicTs": "2026-11-19T15:04:31Z",
+    "lastHumanTs": "2026-11-19T15:22:27Z",
+    "lastCicTs": "2026-11-19T15:20:13Z",
     "humanMsgLast30m": 4,
     "humanMsgLast60m": 6,
     "humanMsgLast24h": 47,
@@ -321,6 +326,16 @@
     "csmPresent": true,
     "backlineEngaged": true,
     "recent": [
+     {
+      "ts": "2026-11-19T15:22:27Z",
+      "author": "Gaurang Joshi",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T15:20:13Z",
+      "author": "Jess Lane",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T15:04:31Z",
       "author": "Jess Lane",
@@ -417,7 +432,7 @@
       "text": ""
      }
     ],
-    "summary": "A new CIC commander, Jess Lane, picked up the case and joined the active internal bridge. The feature-disable change is merged and an incident was opened to move the changes to the pod; deployment is still pending ahead of tomorrow's go-live.",
+    "summary": "The CIC commander reported the issue now looks to be working and the customer confirmed; the owner had a call with the customer, who is fine for now, and will post a summary comment shortly.",
     "error": null
    }
   },
@@ -434,12 +449,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-19T07:20:45.000+0000",
-   "lastModified": "2026-11-19T14:10:51.000+0000",
+   "lastModified": "2026-11-19T15:17:46.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.4,
+   "ageDays": 1.41,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -516,12 +531,12 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting on Bug Fix",
    "lastPublicActivity": "2026-11-19T13:20:36.000+0000",
-   "lastModified": "2026-11-19T14:18:26.000+0000",
+   "lastModified": "2026-11-19T15:23:05.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.75,
+   "ageDays": 1.76,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -530,8 +545,8 @@
     "channelCreated": "2026-11-18T20:13:05Z",
     "cicCommander": "Sonia Notani Notani",
     "cicJoinedAt": "2026-11-19T10:28:19Z",
-    "lastHumanTs": "2026-11-19T15:13:12Z",
-    "lastCicTs": "2026-11-19T14:04:33Z",
+    "lastHumanTs": "2026-11-19T15:18:19Z",
+    "lastCicTs": "2026-11-19T15:18:19Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
     "humanMsgLast24h": 47,
@@ -555,7 +570,8 @@
      "Sonia Notani Notani",
      "David Ryan",
      "Georgina Dorca S\u00e1ez",
-     "Lincoln Blowe Jr"
+     "Lincoln Blowe Jr",
+     "Akanksh Padmanabha Belchada"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-19T14:04:33Z",
@@ -564,6 +580,16 @@
     "csmPresent": null,
     "backlineEngaged": true,
     "recent": [
+     {
+      "ts": "2026-11-19T15:18:19Z",
+      "author": "Sonia Notani Notani",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T15:17:35Z",
+      "author": "Akanksh Padmanabha Belchada",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T15:13:12Z",
       "author": "Shubha Vijayaraghavan",
@@ -700,7 +726,7 @@
       "text": ""
      }
     ],
-    "summary": "Support management asked the CIC commander to page the database team or engage AMER CIC while the customer bridge is ongoing.",
+    "summary": "The CIC commander posted a bridge summary: an unoptimised custom flow is causing full table scans and high CPU; the customer is seeking approval to roll back their flow. Engineering is finding the right database team to reassign the investigation, and the owner is to raise the business impact and severity on the investigation record.",
     "error": null
    }
   },
@@ -805,12 +831,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-19T14:35:55.000+0000",
+   "lastModified": "2026-11-19T15:17:46.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.24,
+   "ageDays": 1.25,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -897,65 +923,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T13:23:34+00:00",
-   "cases": {
-    "485308671": {
-     "m60": 4,
-     "m30": 4,
-     "lastHuman": "2026-11-19T13:17:22Z",
-     "status": "Need More Information"
-    },
-    "485303569": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-19T13:03:59Z",
-     "status": "Working"
-    },
-    "485299301": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T12:42:47Z",
-     "status": "Working"
-    },
-    "475310697": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T11:54:49Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T13:21:37Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T11:23:46Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:21:05Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T12:32:29Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:13:01Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T13:33:33+00:00",
    "cases": {
@@ -1499,6 +1466,59 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-19T15:13:12Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T13:56:30Z",
+     "status": "Working"
+    },
+    "484979598": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:48:43Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T15:23:30+00:00",
+   "cases": {
+    "485325777": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T15:22:52Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "485314131": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:59:09Z",
+     "status": "Working"
+    },
+    "485299301": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T14:08:51Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T15:22:27Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:01:17Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T15:18:19Z",
      "status": "Working"
     },
     "484746982": {
