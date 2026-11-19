@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T11:03:37+00:00",
+  "generated": "2026-11-19T11:13:34+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 6,
@@ -25,7 +25,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.13,
+   "ageDays": 0.14,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -34,11 +34,11 @@
     "channelCreated": "2026-11-19T07:56:31Z",
     "cicCommander": "Fernanda Granado",
     "cicJoinedAt": "2026-11-19T07:58:06Z",
-    "lastHumanTs": "2026-11-19T08:36:55Z",
-    "lastCicTs": "2026-11-19T08:36:06Z",
+    "lastHumanTs": "2026-11-19T11:09:48Z",
+    "lastCicTs": "2026-11-19T11:09:48Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 3,
-    "humanMsgLast24h": 7,
+    "humanMsgLast24h": 8,
     "participants": [
      "Sindhuja Vanamala",
      "Shubha Vijayaraghavan",
@@ -53,6 +53,11 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-19T11:09:48Z",
+      "author": "Fernanda Granado",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T08:36:55Z",
       "author": "Akhila Kandangath",
       "text": ""
@@ -61,14 +66,9 @@
       "ts": "2026-11-19T08:36:06Z",
       "author": "Fernanda Granado",
       "text": ""
-     },
-     {
-      "ts": "2026-11-19T08:35:24Z",
-      "author": "Shubha Vijayaraghavan",
-      "text": ""
      }
     ],
-    "summary": "Case status moved to Solution Provided while CIC remains engaged; a bridge was requested earlier but none has been started, and the channel has been quiet for over 30 minutes.",
+    "summary": "The CIC commander asked the case owner for current status and next steps after the channel was silent for over two hours; the case remains at Solution Provided with no bridge.",
     "error": null
    }
   },
@@ -172,7 +172,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.23,
+   "ageDays": 1.24,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -322,7 +322,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 1.88,
+   "ageDays": 1.89,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -449,23 +449,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T09:13:21+00:00",
-   "cases": {
-    "485247255": {
-     "m60": 5,
-     "m30": 0,
-     "lastHuman": "2026-11-19T08:36:55Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 5,
-     "m30": 2,
-     "lastHuman": "2026-11-19T08:59:57Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T09:23:23+00:00",
    "cases": {
@@ -787,6 +770,47 @@
      "m60": 3,
      "m30": 0,
      "lastHuman": "2026-11-19T08:36:55Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T10:51:50Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T09:56:59Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T10:36:26Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T10:27:29Z",
+     "status": "Working"
+    },
+    "485276459": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T10:37:38Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T11:13:34+00:00",
+   "cases": {
+    "485247255": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-19T11:09:48Z",
      "status": "Solution Provided"
     },
     "484960341": {
