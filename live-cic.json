@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T09:03:29+00:00",
+  "generated": "2026-11-19T09:13:21+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 2,
@@ -20,7 +20,7 @@
    "cicFlag": true,
    "cicSubstatus": "Initial Impact Assessment",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-19T09:02:23.000+0000",
+   "lastModified": "2026-11-19T09:07:03.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
@@ -36,7 +36,7 @@
     "cicJoinedAt": "2026-11-19T07:58:06Z",
     "lastHumanTs": "2026-11-19T08:36:55Z",
     "lastCicTs": "2026-11-19T08:36:06Z",
-    "humanMsgLast30m": 3,
+    "humanMsgLast30m": 0,
     "humanMsgLast60m": 5,
     "humanMsgLast24h": 7,
     "participants": [
@@ -85,7 +85,7 @@
    "cicFlag": true,
    "cicSubstatus": "Customer - Active Troubleshooting",
    "lastPublicActivity": "2026-11-18T07:48:00.000+0000",
-   "lastModified": "2026-11-19T08:32:44.000+0000",
+   "lastModified": "2026-11-19T09:04:13.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -102,7 +102,7 @@
     "lastHumanTs": "2026-11-19T08:59:57Z",
     "lastCicTs": "2026-11-19T08:31:50Z",
     "humanMsgLast30m": 2,
-    "humanMsgLast60m": 6,
+    "humanMsgLast60m": 5,
     "humanMsgLast24h": 36,
     "participants": [
      "Vishnu Nambiar",
@@ -153,47 +153,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-18T15:39:46+00:00",
-   "cases": {
-    "485040434": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-18T14:54:56Z",
-     "status": "Need More Information"
-    },
-    "484960341": {
-     "m60": 8,
-     "m30": 5,
-     "lastHuman": "2026-11-18T15:09:59Z",
-     "status": "Working"
-    },
-    "484740694": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-18T15:37:55Z",
-     "status": "Working"
-    },
-    "484669121": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-18T14:58:15Z",
-     "status": "Working"
-    },
-    "482442680": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-18T14:43:17Z",
-     "status": "Need More Information"
-    },
-    "480445853": {
-     "m60": 5,
-     "m30": 4,
-     "lastHuman": "2026-11-18T15:32:25Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T07:23:32+00:00",
    "cases": {}
@@ -318,6 +277,23 @@
     },
     "484960341": {
      "m60": 6,
+     "m30": 2,
+     "lastHuman": "2026-11-19T08:59:57Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T09:13:21+00:00",
+   "cases": {
+    "485247255": {
+     "m60": 5,
+     "m30": 0,
+     "lastHuman": "2026-11-19T08:36:55Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 5,
      "m30": 2,
      "lastHuman": "2026-11-19T08:59:57Z",
      "status": "Working"
