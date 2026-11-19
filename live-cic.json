@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T12:03:33+00:00",
+  "generated": "2026-11-19T12:13:20+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 6,
@@ -25,7 +25,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 36.9,
+   "ageDays": 36.91,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -91,12 +91,12 @@
    "cicFlag": true,
    "cicSubstatus": "Customer - Active Troubleshooting",
    "lastPublicActivity": "2026-11-19T11:19:23.000+0000",
-   "lastModified": "2026-11-19T11:54:18.000+0000",
+   "lastModified": "2026-11-19T12:08:21.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.18,
+   "ageDays": 1.19,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -178,12 +178,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-19T07:20:45.000+0000",
-   "lastModified": "2026-11-19T11:47:26.000+0000",
+   "lastModified": "2026-11-19T12:07:54.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.27,
+   "ageDays": 1.28,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -254,7 +254,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.62,
+   "ageDays": 1.63,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -343,7 +343,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 1.92,
+   "ageDays": 1.93,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -410,12 +410,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-19T12:02:07.000+0000",
-   "lastModified": "2026-11-19T12:02:15.000+0000",
+   "lastModified": "2026-11-19T12:05:43.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.07,
+   "ageDays": 0.08,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -424,7 +424,7 @@
     "channelCreated": "2026-11-19T10:23:15Z",
     "cicCommander": "Alisha Dias",
     "cicJoinedAt": "2026-11-19T10:23:38Z",
-    "lastHumanTs": "2026-11-19T11:50:57Z",
+    "lastHumanTs": "2026-11-19T12:04:05Z",
     "lastCicTs": "2026-11-19T11:50:57Z",
     "humanMsgLast30m": 1,
     "humanMsgLast60m": 1,
@@ -443,11 +443,16 @@
     ],
     "bridgeMentioned": false,
     "lastBridgeTs": null,
-    "customerUpdateGiven": null,
+    "customerUpdateGiven": true,
     "nextStepOrEtaStated": true,
     "csmPresent": true,
     "backlineEngaged": null,
     "recent": [
+     {
+      "ts": "2026-11-19T12:04:05Z",
+      "author": "Saurabh Khandagale",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T11:50:57Z",
       "author": "Alisha Dias",
@@ -469,47 +474,12 @@
       "text": ""
      }
     ],
-    "summary": "The CIC commander paged the CCE on-call for this Sev1; no customer-facing update has been posted yet.",
+    "summary": "The owner posted a status update: the limit-increase request was rejected by product because of a recent increase, the customer was pointed to an alternative option, and the case now waits on the customer.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T10:13:49+00:00",
-   "cases": {
-    "485247255": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-19T08:36:55Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T10:00:36Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T09:56:59Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T09:56:42Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T10:12:25Z",
-     "status": "Call/Meeting Scheduled"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T10:23:42+00:00",
    "cases": {
@@ -933,6 +903,47 @@
      "m60": 1,
      "m30": 1,
      "lastHuman": "2026-11-19T11:50:57Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T12:13:20+00:00",
+   "cases": {
+    "475310697": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T11:54:49Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T11:36:55Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T11:23:46Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T11:59:14Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T11:23:02Z",
+     "status": "Working"
+    },
+    "485276459": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T12:04:05Z",
      "status": "Need More Information"
     }
    }
