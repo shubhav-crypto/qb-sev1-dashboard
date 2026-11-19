@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T10:53:32+00:00",
+  "generated": "2026-11-19T11:03:37+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 6,
@@ -25,7 +25,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.12,
+   "ageDays": 0.13,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -90,7 +90,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.13,
+   "ageDays": 1.14,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -124,7 +124,8 @@
      "Michael Cartwright",
      "Reddy Vikas Mallakunta",
      "Alisha Dias",
-     "Karen Nash-Marchand"
+     "Karen Nash-Marchand",
+     "Shradha Kohli"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-19T10:00:36Z",
@@ -171,7 +172,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.22,
+   "ageDays": 1.23,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -242,7 +243,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.57,
+   "ageDays": 1.58,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -393,7 +394,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.02,
+   "ageDays": 0.03,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -448,23 +449,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T09:03:29+00:00",
-   "cases": {
-    "485247255": {
-     "m60": 5,
-     "m30": 3,
-     "lastHuman": "2026-11-19T08:36:55Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 2,
-     "lastHuman": "2026-11-19T08:59:57Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T09:13:21+00:00",
    "cases": {
@@ -757,6 +741,47 @@
   },
   {
    "ts": "2026-11-19T10:53:32+00:00",
+   "cases": {
+    "485247255": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-19T08:36:55Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T10:51:50Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T09:56:59Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T10:36:26Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T10:27:29Z",
+     "status": "Working"
+    },
+    "485276459": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T10:37:38Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T11:03:37+00:00",
    "cases": {
     "485247255": {
      "m60": 3,
