@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T09:13:21+00:00",
+  "generated": "2026-11-19T09:23:23+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 2,
@@ -37,7 +37,7 @@
     "lastHumanTs": "2026-11-19T08:36:55Z",
     "lastCicTs": "2026-11-19T08:36:06Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 5,
+    "humanMsgLast60m": 3,
     "humanMsgLast24h": 7,
     "participants": [
      "Sindhuja Vanamala",
@@ -99,11 +99,11 @@
     "channelCreated": "2026-11-18T07:45:44Z",
     "cicCommander": "Vishnu Nambiar",
     "cicJoinedAt": "2026-11-18T07:47:27Z",
-    "lastHumanTs": "2026-11-19T08:59:57Z",
+    "lastHumanTs": "2026-11-19T09:17:02Z",
     "lastCicTs": "2026-11-19T08:31:50Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 5,
-    "humanMsgLast24h": 36,
+    "humanMsgLast30m": 3,
+    "humanMsgLast60m": 7,
+    "humanMsgLast24h": 38,
     "participants": [
      "Vishnu Nambiar",
      "Gaurang Joshi",
@@ -132,31 +132,27 @@
     "backlineEngaged": null,
     "recent": [
      {
-      "ts": "2026-11-19T08:59:57Z",
-      "author": "Rahul Tiwari",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T08:46:12Z",
+      "ts": "2026-11-19T09:17:02Z",
       "author": "Apurva Shruti Makuluri",
       "text": ""
      },
      {
-      "ts": "2026-11-19T08:31:50Z",
-      "author": "Swetha Maddali",
+      "ts": "2026-11-19T09:15:59Z",
+      "author": "Gaurang Joshi",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T08:59:57Z",
+      "author": "Rahul Tiwari",
       "text": ""
      }
     ],
-    "summary": "The customer is testing the provided workaround and has asked for a knowledge article; CIC posted an update and handed the commander role to EMEA.",
+    "summary": "The customer reported the provided workaround did not work; support is reproducing the behavior in a demo org and has requested debug logs, and the customer team was added to the channel.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T07:23:32+00:00",
-   "cases": {}
-  },
   {
    "ts": "2026-11-19T07:33:20+00:00",
    "cases": {}
@@ -296,6 +292,23 @@
      "m60": 5,
      "m30": 2,
      "lastHuman": "2026-11-19T08:59:57Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T09:23:23+00:00",
+   "cases": {
+    "485247255": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-19T08:36:55Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 7,
+     "m30": 3,
+     "lastHuman": "2026-11-19T09:17:02Z",
      "status": "Working"
     }
    }
