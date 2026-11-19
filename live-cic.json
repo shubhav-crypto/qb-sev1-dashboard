@@ -1,83 +1,12 @@
 {
  "meta": {
-  "generated": "2026-11-19T13:33:33+00:00",
+  "generated": "2026-11-19T13:43:28+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 8,
+  "totalCic": 7,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
-  {
-   "caseNum": "485303569",
-   "subject": "Availability during production deployment",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Eli Lilly Direct",
-   "owner": "Manikanta Mullaguru",
-   "manager": "Mirza",
-   "created": "2026-11-19T12:36:40.000+0000",
-   "sev1Start": "2026-11-19T12:36:42.000+0000",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-19T12:37:38.000+0000",
-   "lastModified": "2026-11-19T13:22:26.000+0000",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.04,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CK6BURWLE",
-    "channelName": "sev1-485303569-eli-lilly-direct-sig",
-    "channelCreated": "2026-11-19T12:36:48Z",
-    "cicCommander": "Vishnu Nambiar",
-    "cicJoinedAt": "2026-11-19T12:37:19Z",
-    "lastHumanTs": "2026-11-19T13:03:59Z",
-    "lastCicTs": "2026-11-19T13:03:59Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 2,
-    "humanMsgLast24h": 3,
-    "participants": [
-     "Vishnu Nambiar",
-     "Shubha Vijayaraghavan",
-     "Shreya Loni",
-     "Ravi Sankar Kota",
-     "Manikanta Mullaguru",
-     "Manikanta Maguluri",
-     "Scott Bub",
-     "Mitali Mukherjee",
-     "Michael Dugena-Malmsbury",
-     "Chad Schaeffer"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": null,
-    "nextStepOrEtaStated": false,
-    "csmPresent": true,
-    "backlineEngaged": null,
-    "recent": [
-     {
-      "ts": "2026-11-19T13:03:59Z",
-      "author": "Vishnu Nambiar",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T12:41:17Z",
-      "author": "Ravi Sankar Kota",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T12:39:21Z",
-      "author": "Shubha Vijayaraghavan",
-      "text": ""
-     }
-    ],
-    "summary": "The CIC commander asked the team for the issue description, business impact, customer temperature, current steps and next steps; the owner has not replied yet.",
-    "error": null
-   }
-  },
   {
    "caseNum": "485299301",
    "subject": "Survey and messaging session association issue",
@@ -96,7 +25,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.05,
+   "ageDays": 0.06,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -169,7 +98,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 36.96,
+   "ageDays": 36.97,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -178,8 +107,8 @@
     "channelCreated": "2026-10-13T14:28:58Z",
     "cicCommander": "Dominika Barrett",
     "cicJoinedAt": "2026-11-19T11:48:32Z",
-    "lastHumanTs": "2026-11-19T13:32:20Z",
-    "lastCicTs": "2026-11-19T13:32:20Z",
+    "lastHumanTs": "2026-11-19T13:42:00Z",
+    "lastCicTs": "2026-11-19T13:42:00Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
     "humanMsgLast24h": 3,
@@ -203,6 +132,11 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-19T13:42:00Z",
+      "author": "Dominika Barrett",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T13:32:20Z",
       "author": "Dominika Barrett",
       "text": ""
@@ -223,7 +157,7 @@
       "text": ""
      }
     ],
-    "summary": "The CIC commander said CIC is disengaging and handing ownership back to Support, and can be re-engaged within a minute if needed.",
+    "summary": "The CIC commander posted a close-out: the fix is approved and rolling out, Support is validating it, and the remaining work sits with Support. CIC can be re-engaged within a minute.",
     "error": null
    }
   },
@@ -245,7 +179,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.24,
+   "ageDays": 1.25,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -357,7 +291,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.33,
+   "ageDays": 1.34,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -433,7 +367,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.68,
+   "ageDays": 1.69,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -584,8 +518,8 @@
   {
    "caseNum": "484746982",
    "subject": "Emails triggered by unverified partner",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
    "account": "Akamai Technologies, Inc.",
    "owner": "Hari Pathak",
    "manager": "Jyothirmayee",
@@ -594,7 +528,7 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting for Resolution",
    "lastPublicActivity": "2026-11-19T10:25:32.000+0000",
-   "lastModified": "2026-11-19T13:18:27.000+0000",
+   "lastModified": "2026-11-19T13:33:55.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -676,7 +610,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.17,
+   "ageDays": 1.18,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -685,7 +619,7 @@
     "channelCreated": "2026-11-18T09:21:44Z",
     "cicCommander": "Jens Geschwandtner",
     "cicJoinedAt": "2026-11-19T12:44:21Z",
-    "lastHumanTs": "2026-11-19T13:13:01Z",
+    "lastHumanTs": "2026-11-19T13:36:30Z",
     "lastCicTs": "2026-11-19T13:08:20Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
@@ -705,6 +639,16 @@
     "csmPresent": null,
     "backlineEngaged": null,
     "recent": [
+     {
+      "ts": "2026-11-19T13:36:30Z",
+      "author": "Sai Sankar Padamata Padamata",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T13:34:43Z",
+      "author": "Adeline Gaudefroy",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T13:13:01Z",
       "author": "Sai Sankar Padamata Padamata",
@@ -736,47 +680,12 @@
       "text": ""
      }
     ],
-    "summary": "The CIC commander introduced himself; the owner thinks the deleted certificate is unrelated, proposes a call with the customer to reproduce the issue, and asked the customer-facing colleague for the error details.",
+    "summary": "A support colleague suggested a screen-share meeting with the customer to find the pain point, since only the invoices are missing; the owner agreed to set it up.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T11:44:23+00:00",
-   "cases": {
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T10:51:50Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T11:23:46Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T10:36:26Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T11:23:02Z",
-     "status": "Working"
-    },
-    "485276459": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T11:24:18Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T11:53:47+00:00",
    "cases": {
@@ -1338,6 +1247,53 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-19T13:13:01Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T13:43:28+00:00",
+   "cases": {
+    "485299301": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T12:42:47Z",
+     "status": "Working"
+    },
+    "475310697": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T13:42:00Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T13:21:37Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T13:23:57Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T13:31:42Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T12:32:29Z",
+     "status": "Need More Information"
+    },
+    "484979598": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T13:36:30Z",
      "status": "Need More Information"
     }
    }
