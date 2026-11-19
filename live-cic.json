@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T08:43:30+00:00",
+  "generated": "2026-11-19T08:53:25+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 2,
@@ -36,7 +36,7 @@
     "cicJoinedAt": "2026-11-19T07:58:06Z",
     "lastHumanTs": "2026-11-19T08:36:55Z",
     "lastCicTs": "2026-11-19T08:36:06Z",
-    "humanMsgLast30m": 5,
+    "humanMsgLast30m": 3,
     "humanMsgLast60m": 7,
     "humanMsgLast24h": 7,
     "participants": [
@@ -99,11 +99,11 @@
     "channelCreated": "2026-11-18T07:45:44Z",
     "cicCommander": "Vishnu Nambiar",
     "cicJoinedAt": "2026-11-18T07:47:27Z",
-    "lastHumanTs": "2026-11-19T08:31:50Z",
+    "lastHumanTs": "2026-11-19T08:46:12Z",
     "lastCicTs": "2026-11-19T08:31:50Z",
-    "humanMsgLast30m": 3,
-    "humanMsgLast60m": 4,
-    "humanMsgLast24h": 34,
+    "humanMsgLast30m": 4,
+    "humanMsgLast60m": 5,
+    "humanMsgLast24h": 35,
     "participants": [
      "Vishnu Nambiar",
      "Gaurang Joshi",
@@ -132,6 +132,11 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-19T08:46:12Z",
+      "author": "Apurva Shruti Makuluri",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T08:31:50Z",
       "author": "Swetha Maddali",
       "text": ""
@@ -139,11 +144,6 @@
      {
       "ts": "2026-11-19T08:28:09Z",
       "author": "Swetha Maddali",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T08:26:46Z",
-      "author": "Gaurang Joshi",
       "text": ""
      }
     ],
@@ -153,53 +153,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-18T15:14:14+00:00",
-   "cases": {
-    "485040434": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:54:56Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "485013416": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T13:27:32Z",
-     "status": "Working"
-    },
-    "484960341": {
-     "m60": 10,
-     "m30": 7,
-     "lastHuman": "2026-11-18T15:09:59Z",
-     "status": "Working"
-    },
-    "484740694": {
-     "m60": 3,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:59:44Z",
-     "status": "Working"
-    },
-    "484669121": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:58:15Z",
-     "status": "Working"
-    },
-    "482442680": {
-     "m60": 2,
-     "m30": 0,
-     "lastHuman": "2026-11-18T14:43:17Z",
-     "status": "Need More Information"
-    },
-    "480445853": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-18T15:11:30Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-18T15:24:10+00:00",
    "cases": {
@@ -374,6 +327,23 @@
      "m60": 4,
      "m30": 3,
      "lastHuman": "2026-11-19T08:31:50Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T08:53:25+00:00",
+   "cases": {
+    "485247255": {
+     "m60": 7,
+     "m30": 3,
+     "lastHuman": "2026-11-19T08:36:55Z",
+     "status": "Working"
+    },
+    "484960341": {
+     "m60": 5,
+     "m30": 4,
+     "lastHuman": "2026-11-19T08:46:12Z",
      "status": "Working"
     }
    }
