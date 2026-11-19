@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-19T15:23:30+00:00",
+  "generated": "2026-11-19T15:34:22+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 8,
+  "totalCic": 7,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -20,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-19T14:46:41.000+0000",
+   "lastModified": "2026-11-19T14:46:41Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.04,
+   "ageDays": 0.05,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -89,13 +89,13 @@
    "sev1Start": "2026-11-19T13:29:35.000+0000",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-19T15:22:37.000+0000",
-   "lastModified": "2026-11-19T15:22:40.000+0000",
+   "lastPublicActivity": "2026-11-19T15:22:37Z",
+   "lastModified": "2026-11-19T15:22:40Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.08,
+   "ageDays": 0.09,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -186,84 +186,6 @@
    }
   },
   {
-   "caseNum": "485299301",
-   "subject": "Survey and messaging session association issue",
-   "status": "Solution Provided",
-   "subStatus": "Solution Provided",
-   "account": "Stellantis Espa\u00f1a S.L.",
-   "owner": "Akhila Kandangath",
-   "manager": "Rohit",
-   "created": "2026-11-19T12:15:42.000+0000",
-   "sev1Start": "2026-11-19T12:15:43.000+0000",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-19T13:46:17.000+0000",
-   "lastModified": "2026-11-19T15:18:09.000+0000",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.13,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CK66QRBT8",
-    "channelName": "sev1-485299301-stellantis-espaa-sl-sig",
-    "channelCreated": "2026-11-19T12:15:48Z",
-    "cicCommander": "Srinivas Vully",
-    "cicJoinedAt": "2026-11-19T12:16:18Z",
-    "lastHumanTs": "2026-11-19T14:08:51Z",
-    "lastCicTs": "2026-11-19T12:42:47Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 1,
-    "humanMsgLast24h": 3,
-    "participants": [
-     "Srinivas Vully",
-     "Shubha Vijayaraghavan",
-     "Akhila Kandangath",
-     "Ravi Sankar Kota",
-     "Shreya Loni",
-     "Allie Miller",
-     "Holly Donadio-Brown",
-     "Jean-Michel Quint",
-     "Sandhya Sharma",
-     "Dave DeSana",
-     "Oscar Lopez",
-     "Tushar Uniyal"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": null,
-    "nextStepOrEtaStated": false,
-    "csmPresent": true,
-    "backlineEngaged": null,
-    "recent": [
-     {
-      "ts": "2026-11-19T14:08:51Z",
-      "author": "Akhila Kandangath",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T12:42:47Z",
-      "author": "Srinivas Vully",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T12:23:41Z",
-      "author": "Srinivas Vully",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T12:18:45Z",
-      "author": "Shubha Vijayaraghavan",
-      "text": ""
-     }
-    ],
-    "summary": "The owner replied to the CIC commander that they are troubleshooting and will share an analysis shortly.",
-    "error": null
-   }
-  },
-  {
    "caseNum": "484960341",
    "subject": "Issue with flow execution",
    "status": "Working",
@@ -275,8 +197,8 @@
    "sev1Start": "2026-11-18T07:45:39.000+0000",
    "cicFlag": true,
    "cicSubstatus": "Customer - Active Troubleshooting",
-   "lastPublicActivity": "2026-11-19T11:19:23.000+0000",
-   "lastModified": "2026-11-19T15:19:10.000+0000",
+   "lastPublicActivity": "2026-11-18T07:48:00Z",
+   "lastModified": "2026-11-19T15:19:10Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -448,13 +370,13 @@
    "sev1Start": "2026-11-19T06:31:28.000+0000",
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
-   "lastPublicActivity": "2026-11-19T07:20:45.000+0000",
-   "lastModified": "2026-11-19T15:17:46.000+0000",
+   "lastPublicActivity": "2026-11-19T06:29:46Z",
+   "lastModified": "2026-11-19T15:17:46Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.41,
+   "ageDays": 1.42,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -530,8 +452,8 @@
    "sev1Start": "2026-11-18T20:13:01.000+0000",
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting on Bug Fix",
-   "lastPublicActivity": "2026-11-19T13:20:36.000+0000",
-   "lastModified": "2026-11-19T15:23:05.000+0000",
+   "lastPublicActivity": "2026-11-19T13:20:36Z",
+   "lastModified": "2026-11-19T15:23:05Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -545,11 +467,11 @@
     "channelCreated": "2026-11-18T20:13:05Z",
     "cicCommander": "Sonia Notani Notani",
     "cicJoinedAt": "2026-11-19T10:28:19Z",
-    "lastHumanTs": "2026-11-19T15:18:19Z",
+    "lastHumanTs": "2026-11-19T15:28:01Z",
     "lastCicTs": "2026-11-19T15:18:19Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 47,
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 3,
+    "humanMsgLast24h": 48,
     "participants": [
      "Sindhuja Vanamala",
      "Sheeldarshi Shakya",
@@ -575,11 +497,16 @@
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-19T14:04:33Z",
-    "customerUpdateGiven": null,
+    "customerUpdateGiven": true,
     "nextStepOrEtaStated": true,
     "csmPresent": null,
     "backlineEngaged": true,
     "recent": [
+     {
+      "ts": "2026-11-19T15:28:01Z",
+      "author": "Rohit Kala",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T15:18:19Z",
       "author": "Sonia Notani Notani",
@@ -743,12 +670,12 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting for Resolution",
    "lastPublicActivity": "2026-11-19T10:25:32.000+0000",
-   "lastModified": "2026-11-19T15:12:49.000+0000",
+   "lastModified": "2026-11-19T15:12:49Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 2.06,
+   "ageDays": 2.07,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -831,12 +758,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-19T15:17:46.000+0000",
+   "lastModified": "2026-11-19T15:17:46Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.25,
+   "ageDays": 1.26,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -923,59 +850,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T13:33:33+00:00",
-   "cases": {
-    "485303569": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-19T13:03:59Z",
-     "status": "Working"
-    },
-    "485299301": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T12:42:47Z",
-     "status": "Working"
-    },
-    "475310697": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:32:20Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T13:21:37Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:23:57Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:31:42Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T12:32:29Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:13:01Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T13:43:28+00:00",
    "cases": {
@@ -1519,6 +1393,53 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-19T15:18:19Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T13:56:30Z",
+     "status": "Working"
+    },
+    "484979598": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:48:43Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T15:34:22+00:00",
+   "cases": {
+    "485325777": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T15:22:52Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "485314131": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:59:09Z",
+     "status": "Working"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T15:22:27Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:01:17Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 3,
+     "m30": 1,
+     "lastHuman": "2026-11-19T15:28:01Z",
      "status": "Working"
     },
     "484746982": {
