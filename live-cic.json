@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-19T14:43:58+00:00",
+  "generated": "2026-11-19T14:53:26+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 9,
+  "totalCic": 8,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -20,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-19T14:37:47.000+0000",
+   "lastModified": "2026-11-19T14:46:41.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.01,
+   "ageDays": 0.02,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -90,7 +90,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.05,
+   "ageDays": 0.06,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -99,8 +99,8 @@
     "channelCreated": "2026-11-19T13:29:40Z",
     "cicCommander": "David Ryan",
     "cicJoinedAt": "2026-11-19T13:30:55Z",
-    "lastHumanTs": "2026-11-19T14:40:00Z",
-    "lastCicTs": "2026-11-19T14:40:00Z",
+    "lastHumanTs": "2026-11-19T14:47:09Z",
+    "lastCicTs": "2026-11-19T14:47:09Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
     "humanMsgLast24h": 13,
@@ -120,6 +120,11 @@
     "csmPresent": false,
     "backlineEngaged": false,
     "recent": [
+     {
+      "ts": "2026-11-19T14:47:09Z",
+      "author": "David Ryan",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T14:40:00Z",
       "author": "David Ryan",
@@ -166,7 +171,7 @@
       "text": ""
      }
     ],
-    "summary": "A record-triggered flow intermittently fails to run when community or portal users are created, affecting roughly 60% of transactions; the CIC commander posted a conditions/actions/needs update asking for comparative debug logs and Service Cloud and Experience Cloud engagement, and the case owner changed twice this evening.",
+    "summary": "The CIC commander asked an automated analysis assistant to review the situation and suggest actions to get the customer out of impact; debug logs and Experience Cloud engagement are still outstanding.",
     "error": null
    }
   },
@@ -188,7 +193,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.1,
+   "ageDays": 0.11,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -249,87 +254,6 @@
    }
   },
   {
-   "caseNum": "475310697",
-   "subject": "Delay in assignment of chat cases",
-   "status": "Solution Provided",
-   "subStatus": "Solution Provided",
-   "account": "Google LLC",
-   "owner": "Amrutha Baratam",
-   "manager": "Sai Vikram",
-   "created": "2026-10-13T14:28:51.000+0000",
-   "sev1Start": "2026-10-27T14:48:44.000+0000",
-   "cicFlag": true,
-   "cicSubstatus": "Initial Impact Assessment",
-   "lastPublicActivity": "2026-11-18T04:25:43.000+0000",
-   "lastModified": "2026-11-19T14:06:09.000+0000",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": true,
-   "serviceRestored": false,
-   "ageDays": 37.01,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0C8VMUG20J",
-    "channelName": "sev1-475310697-google-llc-sig",
-    "channelCreated": "2026-10-13T14:28:58Z",
-    "cicCommander": "Dominika Barrett",
-    "cicJoinedAt": "2026-11-19T11:48:32Z",
-    "lastHumanTs": "2026-11-19T13:42:00Z",
-    "lastCicTs": "2026-11-19T13:42:00Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 3,
-    "participants": [
-     "Dominika Barrett",
-     "Rohit Kala",
-     "Narendra Reddy Guduru",
-     "Ashish Mody",
-     "Meena Devi Sankaran",
-     "Shagun Sood",
-     "Sai Vikram Kinnera",
-     "Shaifali Nagpal",
-     "Meera Nair",
-     "Amrutha Baratam"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-19T06:48:18Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": null,
-    "backlineEngaged": null,
-    "recent": [
-     {
-      "ts": "2026-11-19T13:42:00Z",
-      "author": "Dominika Barrett",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:32:20Z",
-      "author": "Dominika Barrett",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T11:54:49Z",
-      "author": "Rohit Kala",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T11:49:55Z",
-      "author": "Dominika Barrett",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T06:48:18Z",
-      "author": "Rohit Kala",
-      "text": ""
-     }
-    ],
-    "summary": "The CIC commander posted a close-out: the fix is approved and rolling out, Support is validating it, and the remaining work sits with Support. CIC can be re-engaged within a minute.",
-    "error": null
-   }
-  },
-  {
    "caseNum": "484960341",
    "subject": "Issue with flow execution",
    "status": "Working",
@@ -342,22 +266,22 @@
    "cicFlag": true,
    "cicSubstatus": "Customer - Active Troubleshooting",
    "lastPublicActivity": "2026-11-19T11:19:23.000+0000",
-   "lastModified": "2026-11-19T14:13:17.000+0000",
+   "lastModified": "2026-11-19T14:48:10.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.29,
+   "ageDays": 1.3,
    "hasBridge": false,
    "slack": {
     "found": true,
     "channelId": "C0CJLSV75U5",
     "channelName": "sev1-484960341-williams-sonoma-inc-sig",
     "channelCreated": "2026-11-18T07:45:44Z",
-    "cicCommander": "Vishnu Nambiar",
-    "cicJoinedAt": "2026-11-18T07:47:27Z",
-    "lastHumanTs": "2026-11-19T14:42:08Z",
-    "lastCicTs": "2026-11-19T14:37:22Z",
+    "cicCommander": "Madhurima Juyal",
+    "cicJoinedAt": "2026-11-19T14:42:15Z",
+    "lastHumanTs": "2026-11-19T14:45:22Z",
+    "lastCicTs": "2026-11-19T14:45:22Z",
     "humanMsgLast30m": 4,
     "humanMsgLast60m": 6,
     "humanMsgLast24h": 47,
@@ -382,7 +306,8 @@
      "Reddy Vikas Mallakunta",
      "Alisha Dias",
      "Karen Nash-Marchand",
-     "Shradha Kohli"
+     "Shradha Kohli",
+     "Madhurima Juyal"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-19T14:42:08Z",
@@ -391,6 +316,11 @@
     "csmPresent": true,
     "backlineEngaged": true,
     "recent": [
+     {
+      "ts": "2026-11-19T14:45:22Z",
+      "author": "Vishnu Nambiar",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T14:42:08Z",
       "author": "Fernanda Granado",
@@ -472,7 +402,7 @@
       "text": ""
      }
     ],
-    "summary": "The feature-disable change has been merged, and the CIC commander paged the Gater on-call team to speed up deployment ahead of the release moratorium; the Gater team has joined the internal bridge.",
+    "summary": "The CIC commander handed over to Madhurima Juyal for the AMER shift. The feature-disable change is merged and the Gater on-call team was paged to speed up deployment; deployment is still pending ahead of tomorrow's go-live.",
     "error": null
    }
   },
@@ -494,7 +424,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.38,
+   "ageDays": 1.39,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -576,7 +506,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.73,
+   "ageDays": 1.74,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -860,7 +790,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.22,
+   "ageDays": 1.23,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -869,8 +799,8 @@
     "channelCreated": "2026-11-18T09:21:44Z",
     "cicCommander": "Madhurima Juyal",
     "cicJoinedAt": "2026-11-19T14:35:59Z",
-    "lastHumanTs": "2026-11-19T14:16:51Z",
-    "lastCicTs": "2026-11-19T14:16:51Z",
+    "lastHumanTs": "2026-11-19T14:48:43Z",
+    "lastCicTs": "2026-11-19T14:48:43Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
     "humanMsgLast24h": 6,
@@ -890,6 +820,11 @@
     "csmPresent": null,
     "backlineEngaged": null,
     "recent": [
+     {
+      "ts": "2026-11-19T14:48:43Z",
+      "author": "Madhurima Juyal",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T14:16:51Z",
       "author": "Jens Geschwandtner",
@@ -942,65 +877,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T12:53:51+00:00",
-   "cases": {
-    "485303569": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-19T12:41:17Z",
-     "status": "Working"
-    },
-    "485299301": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T12:42:47Z",
-     "status": "Working"
-    },
-    "475310697": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T11:54:49Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T12:51:34Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T11:23:46Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T12:41:29Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T12:32:29Z",
-     "status": "Working"
-    },
-    "485276459": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T12:48:13Z",
-     "status": "Need More Information"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T14:03:30Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T13:03:25+00:00",
    "cases": {
@@ -1580,6 +1456,59 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-19T14:16:51Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T14:53:26+00:00",
+   "cases": {
+    "485325777": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:30:23Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "485314131": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:47:09Z",
+     "status": "Working"
+    },
+    "485299301": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T14:08:51Z",
+     "status": "Working"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T14:45:22Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:01:17Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:04:33Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T13:56:30Z",
+     "status": "Working"
+    },
+    "484979598": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:48:43Z",
      "status": "Need More Information"
     }
    }
