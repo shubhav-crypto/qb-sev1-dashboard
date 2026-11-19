@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T13:43:28+00:00",
+  "generated": "2026-11-19T13:53:28+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 7,
@@ -19,13 +19,13 @@
    "sev1Start": "2026-11-19T12:15:43.000+0000",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-19T13:08:39.000+0000",
-   "lastModified": "2026-11-19T13:13:47.000+0000",
+   "lastPublicActivity": "2026-11-19T13:46:17.000+0000",
+   "lastModified": "2026-11-19T13:46:45.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.06,
+   "ageDays": 0.07,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -98,7 +98,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 36.97,
+   "ageDays": 36.98,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -179,7 +179,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.25,
+   "ageDays": 1.26,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -188,8 +188,8 @@
     "channelCreated": "2026-11-18T07:45:44Z",
     "cicCommander": "Vishnu Nambiar",
     "cicJoinedAt": "2026-11-18T07:47:27Z",
-    "lastHumanTs": "2026-11-19T13:21:37Z",
-    "lastCicTs": "2026-11-19T13:21:37Z",
+    "lastHumanTs": "2026-11-19T13:49:08Z",
+    "lastCicTs": "2026-11-19T13:49:08Z",
     "humanMsgLast30m": 4,
     "humanMsgLast60m": 6,
     "humanMsgLast24h": 47,
@@ -217,12 +217,27 @@
      "Shradha Kohli"
     ],
     "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-19T10:00:36Z",
+    "lastBridgeTs": "2026-11-19T13:49:08Z",
     "customerUpdateGiven": true,
     "nextStepOrEtaStated": true,
     "csmPresent": true,
     "backlineEngaged": null,
     "recent": [
+     {
+      "ts": "2026-11-19T13:49:08Z",
+      "author": "Vishnu Nambiar",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T13:47:33Z",
+      "author": "Gaurang Joshi",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T13:46:53Z",
+      "author": "Vishnu Nambiar",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T13:21:37Z",
       "author": "Vishnu Nambiar",
@@ -269,7 +284,7 @@
       "text": ""
      }
     ],
-    "summary": "A support colleague said the customer expects an update as soon as possible; the workaround tried with engineers did not work and the CIC commander's question about paging the team is still open.",
+    "summary": "The CIC commander asked the owner for an update; the owner asked the swarm to follow the investigation, and the commander opened an internal bridge.",
     "error": null
    }
   },
@@ -286,20 +301,20 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-19T07:20:45.000+0000",
-   "lastModified": "2026-11-19T13:24:06.000+0000",
+   "lastModified": "2026-11-19T13:51:33.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.34,
+   "ageDays": 1.35,
    "hasBridge": false,
    "slack": {
     "found": true,
     "channelId": "C0CK74RUFQ9",
     "channelName": "sev1-484934047-stellantis-financial-services-germany-sig",
     "channelCreated": "2026-11-19T06:31:33Z",
-    "cicCommander": "Vishnu Nambiar",
-    "cicJoinedAt": "2026-11-19T06:36:32Z",
+    "cicCommander": "Sudha Rayaprolu",
+    "cicJoinedAt": "2026-11-19T13:49:35Z",
     "lastHumanTs": "2026-11-19T13:23:57Z",
     "lastCicTs": "2026-11-19T13:23:57Z",
     "humanMsgLast30m": 0,
@@ -315,7 +330,8 @@
      "Jean-Michel Quint",
      "Mallaurie Mulciba",
      "Shubha Vijayaraghavan",
-     "Sai Sankar Padamata Padamata"
+     "Sai Sankar Padamata Padamata",
+     "Sudha Rayaprolu"
     ],
     "bridgeMentioned": false,
     "lastBridgeTs": null,
@@ -518,8 +534,8 @@
   {
    "caseNum": "484746982",
    "subject": "Emails triggered by unverified partner",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
+   "status": "Working",
+   "subStatus": "In Progress",
    "account": "Akamai Technologies, Inc.",
    "owner": "Hari Pathak",
    "manager": "Jyothirmayee",
@@ -528,12 +544,12 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting for Resolution",
    "lastPublicActivity": "2026-11-19T10:25:32.000+0000",
-   "lastModified": "2026-11-19T13:33:55.000+0000",
+   "lastModified": "2026-11-19T13:52:26.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 1.99,
+   "ageDays": 2.0,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -542,8 +558,8 @@
     "channelCreated": "2026-11-17T13:52:37Z",
     "cicCommander": "Gianlucantonio Mastrogiacomo",
     "cicJoinedAt": "2026-11-19T10:18:31Z",
-    "lastHumanTs": "2026-11-19T12:32:29Z",
-    "lastCicTs": "2026-11-19T12:32:29Z",
+    "lastHumanTs": "2026-11-19T13:52:06Z",
+    "lastCicTs": "2026-11-19T13:52:06Z",
     "humanMsgLast30m": 3,
     "humanMsgLast60m": 3,
     "humanMsgLast24h": 9,
@@ -568,6 +584,11 @@
     "backlineEngaged": true,
     "recent": [
      {
+      "ts": "2026-11-19T13:52:06Z",
+      "author": "Gianlucantonio Mastrogiacomo",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T12:32:29Z",
       "author": "Gianlucantonio Mastrogiacomo",
       "text": ""
@@ -588,7 +609,7 @@
       "text": ""
      }
     ],
-    "summary": "The CIC commander asked an engineer for a status update on the open issue; no answer yet.",
+    "summary": "The outgoing CIC manager posted a handover note: the partner email behaviour was confirmed as designed, a customer response was shared, and Support is still completing a workaround with no date set. The next region's CIC manager will take over.",
     "error": null
    }
   },
@@ -605,12 +626,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-19T13:03:56.000+0000",
+   "lastModified": "2026-11-19T13:51:33.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.18,
+   "ageDays": 1.19,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -686,47 +707,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T11:53:47+00:00",
-   "cases": {
-    "475310697": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T11:49:55Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T11:36:55Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T11:23:46Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T10:36:26Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T11:23:02Z",
-     "status": "Working"
-    },
-    "485276459": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T11:50:57Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T12:03:33+00:00",
    "cases": {
@@ -1289,6 +1269,53 @@
      "m30": 3,
      "lastHuman": "2026-11-19T12:32:29Z",
      "status": "Need More Information"
+    },
+    "484979598": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T13:36:30Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T13:53:28+00:00",
+   "cases": {
+    "485299301": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T12:42:47Z",
+     "status": "Working"
+    },
+    "475310697": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T13:42:00Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T13:49:08Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T13:23:57Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T13:31:42Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T13:52:06Z",
+     "status": "Working"
     },
     "484979598": {
      "m60": 0,
