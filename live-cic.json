@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T15:34:22+00:00",
+  "generated": "2026-11-19T15:43:20+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 7,
@@ -198,12 +198,12 @@
    "cicFlag": true,
    "cicSubstatus": "Customer - Active Troubleshooting",
    "lastPublicActivity": "2026-11-18T07:48:00Z",
-   "lastModified": "2026-11-19T15:19:10Z",
+   "lastModified": "2026-11-19T15:42:07Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.32,
+   "ageDays": 1.33,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -458,7 +458,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.76,
+   "ageDays": 1.77,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -675,7 +675,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 2.07,
+   "ageDays": 2.08,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -850,53 +850,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T13:43:28+00:00",
-   "cases": {
-    "485299301": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T12:42:47Z",
-     "status": "Working"
-    },
-    "475310697": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:42:00Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T13:21:37Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:23:57Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:31:42Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T12:32:29Z",
-     "status": "Need More Information"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:36:30Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T13:53:28+00:00",
    "cases": {
@@ -1411,6 +1364,53 @@
   },
   {
    "ts": "2026-11-19T15:34:22+00:00",
+   "cases": {
+    "485325777": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T15:22:52Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "485314131": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:59:09Z",
+     "status": "Working"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T15:22:27Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:01:17Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 3,
+     "m30": 1,
+     "lastHuman": "2026-11-19T15:28:01Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T13:56:30Z",
+     "status": "Working"
+    },
+    "484979598": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:48:43Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T15:43:20+00:00",
    "cases": {
     "485325777": {
      "m60": 0,
