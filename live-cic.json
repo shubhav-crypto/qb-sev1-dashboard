@@ -1,85 +1,12 @@
 {
  "meta": {
-  "generated": "2026-11-19T13:23:34+00:00",
+  "generated": "2026-11-19T13:33:33+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 9,
+  "totalCic": 8,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
-  {
-   "caseNum": "485308671",
-   "subject": "Organization Administration Locked",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
-   "account": "Vantive US Healthcare, LLC",
-   "owner": "Vinay Pratap Singh",
-   "manager": "Mirza",
-   "created": "2026-11-19T13:02:03.000+0000",
-   "sev1Start": "2026-11-19T13:02:04.000+0000",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-19T13:09:32.000+0000",
-   "lastModified": "2026-11-19T13:20:45.000+0000",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.01,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CK6JBH8UW",
-    "channelName": "sev1-485308671-vantive-us-healthcare-llc-sig",
-    "channelCreated": "2026-11-19T13:02:09Z",
-    "cicCommander": "Alisha Dias",
-    "cicJoinedAt": "2026-11-19T13:02:36Z",
-    "lastHumanTs": "2026-11-19T13:17:22Z",
-    "lastCicTs": "2026-11-19T13:17:22Z",
-    "humanMsgLast30m": 4,
-    "humanMsgLast60m": 4,
-    "humanMsgLast24h": 5,
-    "participants": [
-     "Alisha Dias",
-     "Shubha Vijayaraghavan",
-     "Vinay Pratap Singh",
-     "Ravi Sankar Kota",
-     "Shreya Loni",
-     "Jamie Karoff",
-     "Matt Taflinger"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-19T13:09:59Z",
-    "customerUpdateGiven": null,
-    "nextStepOrEtaStated": false,
-    "csmPresent": true,
-    "backlineEngaged": null,
-    "recent": [
-     {
-      "ts": "2026-11-19T13:17:22Z",
-      "author": "Alisha Dias",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:11:09Z",
-      "author": "Vinay Pratap Singh",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:10:07Z",
-      "author": "Alisha Dias",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:09:59Z",
-      "author": "Vinay Pratap Singh",
-      "text": ""
-     }
-    ],
-    "summary": "The CIC commander asked the owner to gather the business impact details and confirm whether CIC is needed; no reply yet.",
-    "error": null
-   }
-  },
   {
    "caseNum": "485303569",
    "subject": "Availability during production deployment",
@@ -98,7 +25,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.03,
+   "ageDays": 0.04,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -242,7 +169,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 36.95,
+   "ageDays": 36.96,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -251,8 +178,8 @@
     "channelCreated": "2026-10-13T14:28:58Z",
     "cicCommander": "Dominika Barrett",
     "cicJoinedAt": "2026-11-19T11:48:32Z",
-    "lastHumanTs": "2026-11-19T11:54:49Z",
-    "lastCicTs": "2026-11-19T11:49:55Z",
+    "lastHumanTs": "2026-11-19T13:32:20Z",
+    "lastCicTs": "2026-11-19T13:32:20Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
     "humanMsgLast24h": 3,
@@ -276,6 +203,11 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-19T13:32:20Z",
+      "author": "Dominika Barrett",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T11:54:49Z",
       "author": "Rohit Kala",
       "text": ""
@@ -291,7 +223,7 @@
       "text": ""
      }
     ],
-    "summary": "CIC was re-engaged on standby; the fix is rolled out in the customer's sandbox and being validated, with CCE to be paged on any regression. A new case owner was added.",
+    "summary": "The CIC commander said CIC is disengaging and handing ownership back to Support, and can be re-engaged within a minute if needed.",
     "error": null
    }
   },
@@ -313,7 +245,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.23,
+   "ageDays": 1.24,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -420,7 +352,7 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-19T07:20:45.000+0000",
-   "lastModified": "2026-11-19T13:03:56.000+0000",
+   "lastModified": "2026-11-19T13:24:06.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -434,8 +366,8 @@
     "channelCreated": "2026-11-19T06:31:33Z",
     "cicCommander": "Vishnu Nambiar",
     "cicJoinedAt": "2026-11-19T06:36:32Z",
-    "lastHumanTs": "2026-11-19T11:23:46Z",
-    "lastCicTs": "2026-11-19T11:15:28Z",
+    "lastHumanTs": "2026-11-19T13:23:57Z",
+    "lastCicTs": "2026-11-19T13:23:57Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
     "humanMsgLast24h": 7,
@@ -458,6 +390,11 @@
     "csmPresent": true,
     "backlineEngaged": null,
     "recent": [
+     {
+      "ts": "2026-11-19T13:23:57Z",
+      "author": "Vishnu Nambiar",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T11:23:46Z",
       "author": "Sai Sankar Padamata Padamata",
@@ -490,13 +427,13 @@
    "sev1Start": "2026-11-18T20:13:01.000+0000",
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting on Bug Fix",
-   "lastPublicActivity": "2026-11-19T13:20:34.000+0000",
-   "lastModified": "2026-11-19T13:20:38.000+0000",
+   "lastPublicActivity": "2026-11-19T13:20:36.000+0000",
+   "lastModified": "2026-11-19T13:31:03.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.67,
+   "ageDays": 1.68,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -505,8 +442,8 @@
     "channelCreated": "2026-11-18T20:13:05Z",
     "cicCommander": "Sonia Notani Notani",
     "cicJoinedAt": "2026-11-19T10:28:19Z",
-    "lastHumanTs": "2026-11-19T13:21:05Z",
-    "lastCicTs": "2026-11-19T13:21:05Z",
+    "lastHumanTs": "2026-11-19T13:31:42Z",
+    "lastCicTs": "2026-11-19T13:31:42Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
     "humanMsgLast24h": 47,
@@ -533,12 +470,22 @@
      "Lincoln Blowe Jr"
     ],
     "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-19T13:21:05Z",
+    "lastBridgeTs": "2026-11-19T13:31:42Z",
     "customerUpdateGiven": null,
     "nextStepOrEtaStated": true,
     "csmPresent": null,
     "backlineEngaged": true,
     "recent": [
+     {
+      "ts": "2026-11-19T13:31:42Z",
+      "author": "Sonia Notani Notani",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T13:25:00Z",
+      "author": "Sonia Notani Notani",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T13:21:05Z",
       "author": "Sonia Notani Notani",
@@ -630,7 +577,7 @@
       "text": ""
      }
     ],
-    "summary": "Support management told the CIC commander to page the engineering team on the voice call component update, and both joined a call to do the paging after the customer call; the customer's peak is early morning US Central time.",
+    "summary": "The CIC commander paged the Voice Platform team and asked them to confirm they can help; support and CIC are on an internal bridge, and the customer's peak is early morning US Central time.",
     "error": null
    }
   },
@@ -652,7 +599,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 1.98,
+   "ageDays": 1.99,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -795,41 +742,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T11:33:30+00:00",
-   "cases": {
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T10:51:50Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T11:23:46Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T10:36:26Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T11:23:02Z",
-     "status": "Working"
-    },
-    "485276459": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T11:24:18Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T11:44:23+00:00",
    "cases": {
@@ -1361,6 +1273,59 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-19T13:21:05Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T12:32:29Z",
+     "status": "Working"
+    },
+    "484979598": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T13:13:01Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T13:33:33+00:00",
+   "cases": {
+    "485303569": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-19T13:03:59Z",
+     "status": "Working"
+    },
+    "485299301": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T12:42:47Z",
+     "status": "Working"
+    },
+    "475310697": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T13:32:20Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T13:21:37Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T13:23:57Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T13:31:42Z",
      "status": "Working"
     },
     "484746982": {
