@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T15:03:28+00:00",
+  "generated": "2026-11-19T15:13:29+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 8,
@@ -25,7 +25,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.02,
+   "ageDays": 0.03,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -276,17 +276,17 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.3,
+   "ageDays": 1.31,
    "hasBridge": false,
    "slack": {
     "found": true,
     "channelId": "C0CJLSV75U5",
     "channelName": "sev1-484960341-williams-sonoma-inc-sig",
     "channelCreated": "2026-11-18T07:45:44Z",
-    "cicCommander": "Madhurima Juyal",
-    "cicJoinedAt": "2026-11-19T14:42:15Z",
-    "lastHumanTs": "2026-11-19T14:57:56Z",
-    "lastCicTs": "2026-11-19T14:45:22Z",
+    "cicCommander": "Jess Lane",
+    "cicJoinedAt": "2026-11-19T15:04:31Z",
+    "lastHumanTs": "2026-11-19T15:04:31Z",
+    "lastCicTs": "2026-11-19T15:04:31Z",
     "humanMsgLast30m": 4,
     "humanMsgLast60m": 6,
     "humanMsgLast24h": 47,
@@ -321,6 +321,11 @@
     "csmPresent": true,
     "backlineEngaged": true,
     "recent": [
+     {
+      "ts": "2026-11-19T15:04:31Z",
+      "author": "Jess Lane",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T14:57:56Z",
       "author": "Gaurang Joshi",
@@ -412,7 +417,7 @@
       "text": ""
      }
     ],
-    "summary": "The owner opened an incident to move the changes to the pod. The feature-disable change is merged and the Gater on-call team was paged; deployment is still pending ahead of tomorrow's go-live.",
+    "summary": "A new CIC commander, Jess Lane, picked up the case and joined the active internal bridge. The feature-disable change is merged and an incident was opened to move the changes to the pod; deployment is still pending ahead of tomorrow's go-live.",
     "error": null
    }
   },
@@ -516,7 +521,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.74,
+   "ageDays": 1.75,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -525,7 +530,7 @@
     "channelCreated": "2026-11-18T20:13:05Z",
     "cicCommander": "Sonia Notani Notani",
     "cicJoinedAt": "2026-11-19T10:28:19Z",
-    "lastHumanTs": "2026-11-19T14:04:33Z",
+    "lastHumanTs": "2026-11-19T15:13:12Z",
     "lastCicTs": "2026-11-19T14:04:33Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
@@ -559,6 +564,11 @@
     "csmPresent": null,
     "backlineEngaged": true,
     "recent": [
+     {
+      "ts": "2026-11-19T15:13:12Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T14:04:33Z",
       "author": "Sonia Notani Notani",
@@ -690,7 +700,7 @@
       "text": ""
      }
     ],
-    "summary": "The CIC commander shared the bridge and explained that this is a Sev 2 investigation tied to an active Sev1 case; the Voice Platform responder asked for an investigation update.",
+    "summary": "Support management asked the CIC commander to page the database team or engage AMER CIC while the customer bridge is ongoing.",
     "error": null
    }
   },
@@ -707,12 +717,12 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting for Resolution",
    "lastPublicActivity": "2026-11-19T10:25:32.000+0000",
-   "lastModified": "2026-11-19T14:54:19.000+0000",
+   "lastModified": "2026-11-19T15:12:49.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 2.05,
+   "ageDays": 2.06,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -887,71 +897,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T13:13:52+00:00",
-   "cases": {
-    "485308671": {
-     "m60": 4,
-     "m30": 4,
-     "lastHuman": "2026-11-19T13:11:09Z",
-     "status": "Need More Information"
-    },
-    "485303569": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-19T13:03:59Z",
-     "status": "Working"
-    },
-    "485299301": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T12:42:47Z",
-     "status": "Working"
-    },
-    "475310697": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T11:54:49Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T12:56:50Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T11:23:46Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:08:06Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T12:32:29Z",
-     "status": "Working"
-    },
-    "485276459": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T13:10:19Z",
-     "status": "Need More Information"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:13:01Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T13:23:34+00:00",
    "cases": {
@@ -1501,6 +1446,59 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-19T14:04:33Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T13:56:30Z",
+     "status": "Working"
+    },
+    "484979598": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:48:43Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T15:13:29+00:00",
+   "cases": {
+    "485325777": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:30:23Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "485314131": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:59:09Z",
+     "status": "Working"
+    },
+    "485299301": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T14:08:51Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T15:04:31Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:01:17Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T15:13:12Z",
      "status": "Working"
     },
     "484746982": {
