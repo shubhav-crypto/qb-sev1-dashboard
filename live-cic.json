@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T10:13:49+00:00",
+  "generated": "2026-11-19T10:23:42+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 5,
@@ -25,7 +25,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.09,
+   "ageDays": 0.1,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -90,7 +90,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.1,
+   "ageDays": 1.11,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -171,7 +171,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.19,
+   "ageDays": 1.2,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -242,20 +242,20 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.54,
+   "ageDays": 1.55,
    "hasBridge": false,
    "slack": {
     "found": true,
     "channelId": "C0CK0FUD134",
     "channelName": "sev1-484833065-health-care-service-corporation-sig",
     "channelCreated": "2026-11-18T20:13:05Z",
-    "cicCommander": "Fernanda Granado",
-    "cicJoinedAt": "2026-11-19T08:34:00Z",
-    "lastHumanTs": "2026-11-19T09:56:42Z",
-    "lastCicTs": "2026-11-19T07:38:43Z",
+    "cicCommander": "Sonia Notani Notani",
+    "cicJoinedAt": "2026-11-19T10:19:21Z",
+    "lastHumanTs": "2026-11-19T10:20:30Z",
+    "lastCicTs": "2026-11-19T10:20:30Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
-    "humanMsgLast24h": 41,
+    "humanMsgLast24h": 43,
     "participants": [
      "Sindhuja Vanamala",
      "Sheeldarshi Shakya",
@@ -272,7 +272,9 @@
      "Rohit Kala",
      "Jagadeesh Adaveni",
      "Ritu Dwivedi",
-     "Shubha Vijayaraghavan"
+     "Shubha Vijayaraghavan",
+     "Sonia Notani Notani",
+     "David Ryan"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-19T00:29:12Z",
@@ -282,22 +284,22 @@
     "backlineEngaged": true,
     "recent": [
      {
+      "ts": "2026-11-19T10:20:30Z",
+      "author": "Sonia Notani Notani",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T10:20:21Z",
+      "author": "Sonia Notani Notani",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T09:56:42Z",
       "author": "Shubha Vijayaraghavan",
       "text": ""
-     },
-     {
-      "ts": "2026-11-19T07:38:43Z",
-      "author": "Sindhuja Vanamala",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T02:44:19Z",
-      "author": "Sheeldarshi Shakya",
-      "text": ""
      }
     ],
-    "summary": "Customer still impacted; a request was made to page the product team because the GUS work item has had no update for a couple of hours, and the CIC has not posted since taking over.",
+    "summary": "A new CIC commander took over from the previous one after the request to page the product team, and is asking for an active bridge; the customer is still impacted.",
     "error": null
    }
   },
@@ -314,7 +316,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-19T10:11:21.000+0000",
+   "lastModified": "2026-11-19T10:18:34.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -326,13 +328,13 @@
     "channelId": "C0CJB7NPQE9",
     "channelName": "sev1-484746982-akamai-technologies-inc-sig",
     "channelCreated": "2026-11-17T13:52:37Z",
-    "cicCommander": null,
-    "cicJoinedAt": null,
-    "lastHumanTs": "2026-11-19T10:12:25Z",
-    "lastCicTs": null,
+    "cicCommander": "Gianlucantonio Mastrogiacomo",
+    "cicJoinedAt": "2026-11-19T10:18:31Z",
+    "lastHumanTs": "2026-11-19T10:20:38Z",
+    "lastCicTs": "2026-11-19T10:20:38Z",
     "humanMsgLast30m": 3,
     "humanMsgLast60m": 3,
-    "humanMsgLast24h": 3,
+    "humanMsgLast24h": 6,
     "participants": [
      "Hari Pathak",
      "Rohit Kala",
@@ -341,54 +343,38 @@
      "Kranti Bharath Tadipatri",
      "Lakshmana Rao Chintala",
      "Shaifali Nagpal",
-     "Sinet Chowdhury"
+     "Sinet Chowdhury",
+     "Gianlucantonio Mastrogiacomo"
     ],
     "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-17T15:14:12Z",
+    "lastBridgeTs": "2026-11-19T10:21:59Z",
     "customerUpdateGiven": null,
     "nextStepOrEtaStated": true,
     "csmPresent": null,
     "backlineEngaged": true,
     "recent": [
      {
+      "ts": "2026-11-19T10:20:38Z",
+      "author": "Gianlucantonio Mastrogiacomo",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T10:20:12Z",
+      "author": "Kumar Raja Addepalli",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T10:12:25Z",
-      "author": "Hari Pathak",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T10:12:09Z",
-      "author": "Rohit Kala",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T09:55:37Z",
       "author": "Hari Pathak",
       "text": ""
      }
     ],
-    "summary": "Service was restored earlier and CIC had disengaged; a re-engagement request was submitted at 15:41 IST after a new internal investigation was raised, and a CIC commander has not yet joined.",
+    "summary": "A CIC commander joined after the re-engagement request, a call was started, and the team is asking to page the product side because the issue is described as business stopping.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T08:23:43+00:00",
-   "cases": {
-    "485247255": {
-     "m60": 4,
-     "m30": 4,
-     "lastHuman": "2026-11-19T08:18:15Z",
-     "status": "Working"
-    },
-    "484960341": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T08:04:36Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T08:33:28+00:00",
    "cases": {
@@ -626,6 +612,41 @@
      "m60": 3,
      "m30": 3,
      "lastHuman": "2026-11-19T10:12:25Z",
+     "status": "Call/Meeting Scheduled"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T10:23:42+00:00",
+   "cases": {
+    "485247255": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-19T08:36:55Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T10:00:36Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T09:56:59Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T10:20:30Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T10:20:38Z",
      "status": "Call/Meeting Scheduled"
     }
    }
