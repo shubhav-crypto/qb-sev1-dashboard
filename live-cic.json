@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T08:03:29+00:00",
+  "generated": "2026-11-19T08:13:20+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 1,
@@ -20,7 +20,7 @@
    "cicFlag": true,
    "cicSubstatus": "Customer - Active Troubleshooting",
    "lastPublicActivity": "2026-11-18T07:48:00.000+0000",
-   "lastModified": "2026-11-19T07:53:12.000+0000",
+   "lastModified": "2026-11-19T08:07:39.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -34,11 +34,11 @@
     "channelCreated": "2026-11-18T07:45:44Z",
     "cicCommander": "Swetha Maddali",
     "cicJoinedAt": "2026-11-18T07:47:27Z",
-    "lastHumanTs": "2026-11-19T06:21:48Z",
+    "lastHumanTs": "2026-11-19T08:04:36Z",
     "lastCicTs": "2026-11-19T03:52:56Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 30,
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 31,
     "participants": [
      "Vishnu Nambiar",
      "Gaurang Joshi",
@@ -67,6 +67,11 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-19T08:04:36Z",
+      "author": "Gaurang Joshi",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T06:21:48Z",
       "author": "Apurva Shruti Makuluri",
       "text": ""
@@ -75,72 +80,14 @@
       "ts": "2026-11-19T06:20:18Z",
       "author": "Ravindra Nayak",
       "text": ""
-     },
-     {
-      "ts": "2026-11-19T03:52:56Z",
-      "author": "Swetha Maddali",
-      "text": ""
      }
     ],
-    "summary": "CIC coverage moved to the APAC commander; the workaround is with the customer awaiting confirmation, the case was handed back to its owner, and the channel has been quiet for over an hour.",
+    "summary": "CIC coverage is with the APAC commander; the workaround is with the customer awaiting confirmation, and the case owner has just rejoined the channel and looped in a new swarm member.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-18T14:49:44+00:00",
-   "cases": {
-    "485040434": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": null,
-     "status": "Call/Meeting Scheduled"
-    },
-    "485013416": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T13:27:32Z",
-     "status": "Need More Information"
-    },
-    "484960341": {
-     "m60": 5,
-     "m30": 3,
-     "lastHuman": "2026-11-18T14:44:23Z",
-     "status": "Working"
-    },
-    "484740694": {
-     "m60": 4,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:24:45Z",
-     "status": "Working"
-    },
-    "484669121": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T13:30:21Z",
-     "status": "Working"
-    },
-    "482442680": {
-     "m60": 4,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:43:17Z",
-     "status": "Need More Information"
-    },
-    "480445853": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:46:04Z",
-     "status": "Working"
-    },
-    "480436048": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:43:18Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-18T14:54:09+00:00",
    "cases": {
@@ -459,6 +406,17 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-19T06:21:48Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T08:13:20+00:00",
+   "cases": {
+    "484960341": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T08:04:36Z",
      "status": "Working"
     }
    }
