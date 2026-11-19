@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T08:53:25+00:00",
+  "generated": "2026-11-19T09:03:29+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 2,
@@ -10,8 +10,8 @@
   {
    "caseNum": "485247255",
    "subject": "Clarification Required on Prompt Model Deprecation and Notification Process",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Solution Provided",
+   "subStatus": "Solution Provided",
    "account": "Latitude Financial Services Australia Holdings Pty Ltd",
    "owner": "Akhila Kandangath",
    "manager": "Rohit",
@@ -20,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": "Initial Impact Assessment",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-19T08:35:36.000+0000",
+   "lastModified": "2026-11-19T09:02:23.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.03,
+   "ageDays": 0.05,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -37,7 +37,7 @@
     "lastHumanTs": "2026-11-19T08:36:55Z",
     "lastCicTs": "2026-11-19T08:36:06Z",
     "humanMsgLast30m": 3,
-    "humanMsgLast60m": 7,
+    "humanMsgLast60m": 5,
     "humanMsgLast24h": 7,
     "participants": [
      "Sindhuja Vanamala",
@@ -68,7 +68,7 @@
       "text": ""
      }
     ],
-    "summary": "Initial impact assessment is under way; the case owner is drafting the first customer comment, a bridge has been requested but not yet started, and CIC coverage passed to an EMEA commander.",
+    "summary": "Case status moved to Solution Provided while CIC remains engaged; a bridge was requested earlier but none has been started, and the channel has been quiet for over 30 minutes.",
     "error": null
    }
   },
@@ -99,11 +99,11 @@
     "channelCreated": "2026-11-18T07:45:44Z",
     "cicCommander": "Vishnu Nambiar",
     "cicJoinedAt": "2026-11-18T07:47:27Z",
-    "lastHumanTs": "2026-11-19T08:46:12Z",
+    "lastHumanTs": "2026-11-19T08:59:57Z",
     "lastCicTs": "2026-11-19T08:31:50Z",
-    "humanMsgLast30m": 4,
-    "humanMsgLast60m": 5,
-    "humanMsgLast24h": 35,
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 6,
+    "humanMsgLast24h": 36,
     "participants": [
      "Vishnu Nambiar",
      "Gaurang Joshi",
@@ -132,17 +132,17 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-19T08:59:57Z",
+      "author": "Rahul Tiwari",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T08:46:12Z",
       "author": "Apurva Shruti Makuluri",
       "text": ""
      },
      {
       "ts": "2026-11-19T08:31:50Z",
-      "author": "Swetha Maddali",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T08:28:09Z",
       "author": "Swetha Maddali",
       "text": ""
      }
@@ -153,47 +153,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-18T15:24:10+00:00",
-   "cases": {
-    "485040434": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:54:56Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "484960341": {
-     "m60": 8,
-     "m30": 5,
-     "lastHuman": "2026-11-18T15:09:59Z",
-     "status": "Working"
-    },
-    "484740694": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:59:44Z",
-     "status": "Working"
-    },
-    "484669121": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:58:15Z",
-     "status": "Working"
-    },
-    "482442680": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-18T14:43:17Z",
-     "status": "Need More Information"
-    },
-    "480445853": {
-     "m60": 3,
-     "m30": 2,
-     "lastHuman": "2026-11-18T15:22:15Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-18T15:39:46+00:00",
    "cases": {
@@ -344,6 +303,23 @@
      "m60": 5,
      "m30": 4,
      "lastHuman": "2026-11-19T08:46:12Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T09:03:29+00:00",
+   "cases": {
+    "485247255": {
+     "m60": 5,
+     "m30": 3,
+     "lastHuman": "2026-11-19T08:36:55Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 2,
+     "lastHuman": "2026-11-19T08:59:57Z",
      "status": "Working"
     }
    }
