@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-19T15:43:20+00:00",
+  "generated": "2026-11-19T15:53:26+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 7,
+  "totalCic": 6,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -25,7 +25,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.05,
+   "ageDays": 0.06,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -90,12 +90,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-19T15:22:37Z",
-   "lastModified": "2026-11-19T15:22:40Z",
+   "lastModified": "2026-11-19T15:49:25Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.09,
+   "ageDays": 0.1,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -104,11 +104,11 @@
     "channelCreated": "2026-11-19T13:29:40Z",
     "cicCommander": "David Ryan",
     "cicJoinedAt": "2026-11-19T13:30:55Z",
-    "lastHumanTs": "2026-11-19T14:59:09Z",
-    "lastCicTs": "2026-11-19T14:59:09Z",
+    "lastHumanTs": "2026-11-19T15:52:11Z",
+    "lastCicTs": "2026-11-19T15:52:11Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
-    "humanMsgLast24h": 13,
+    "humanMsgLast24h": 15,
     "participants": [
      "David Ryan",
      "Pooja Bante",
@@ -125,6 +125,16 @@
     "csmPresent": false,
     "backlineEngaged": false,
     "recent": [
+     {
+      "ts": "2026-11-19T15:52:11Z",
+      "author": "David Ryan",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T15:51:54Z",
+      "author": "David Ryan",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T14:59:09Z",
       "author": "David Ryan",
@@ -203,7 +213,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.33,
+   "ageDays": 1.34,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -212,11 +222,11 @@
     "channelCreated": "2026-11-18T07:45:44Z",
     "cicCommander": "Jess Lane",
     "cicJoinedAt": "2026-11-19T15:04:31Z",
-    "lastHumanTs": "2026-11-19T15:22:27Z",
-    "lastCicTs": "2026-11-19T15:20:13Z",
+    "lastHumanTs": "2026-11-19T15:50:05Z",
+    "lastCicTs": "2026-11-19T15:50:05Z",
     "humanMsgLast30m": 4,
     "humanMsgLast60m": 6,
-    "humanMsgLast24h": 47,
+    "humanMsgLast24h": 49,
     "participants": [
      "Vishnu Nambiar",
      "Gaurang Joshi",
@@ -248,6 +258,16 @@
     "csmPresent": true,
     "backlineEngaged": true,
     "recent": [
+     {
+      "ts": "2026-11-19T15:50:05Z",
+      "author": "Jess Lane",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T15:44:39Z",
+      "author": "Gaurang Joshi",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T15:22:27Z",
       "author": "Gaurang Joshi",
@@ -359,88 +379,6 @@
    }
   },
   {
-   "caseNum": "484934047",
-   "subject": "DE NICE (CXONE-1870): Agent Console opens CXone automatically in multiple tabs",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
-   "account": "Stellantis Financial Services Germany",
-   "owner": "Sai Sankar Padamata Padamata",
-   "manager": "Shubha",
-   "created": "2026-11-18T05:34:10.000+0000",
-   "sev1Start": "2026-11-19T06:31:28.000+0000",
-   "cicFlag": true,
-   "cicSubstatus": "Support - Internal Troubleshooting",
-   "lastPublicActivity": "2026-11-19T06:29:46Z",
-   "lastModified": "2026-11-19T15:17:46Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 1.42,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CK74RUFQ9",
-    "channelName": "sev1-484934047-stellantis-financial-services-germany-sig",
-    "channelCreated": "2026-11-19T06:31:33Z",
-    "cicCommander": "Sudha Rayaprolu",
-    "cicJoinedAt": "2026-11-19T13:49:35Z",
-    "lastHumanTs": "2026-11-19T14:01:17Z",
-    "lastCicTs": "2026-11-19T14:01:17Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 7,
-    "participants": [
-     "Naveen Salutagi",
-     "Vishnu Nambiar",
-     "Jagadeesh Adaveni",
-     "Vivek Sharma",
-     "Oscar Lopez",
-     "Ga\u00ebtan Burgaud",
-     "Jean-Michel Quint",
-     "Mallaurie Mulciba",
-     "Shubha Vijayaraghavan",
-     "Sai Sankar Padamata Padamata",
-     "Sudha Rayaprolu"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": null,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": null,
-    "recent": [
-     {
-      "ts": "2026-11-19T14:01:17Z",
-      "author": "Sudha Rayaprolu",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:23:57Z",
-      "author": "Vishnu Nambiar",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T11:23:46Z",
-      "author": "Sai Sankar Padamata Padamata",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T11:15:28Z",
-      "author": "Vishnu Nambiar",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T09:56:59Z",
-      "author": "Sai Sankar Padamata Padamata",
-      "text": ""
-     }
-    ],
-    "summary": "The owner replied that the customer is arranging the affected user for a troubleshooting call, wants the NICE connector support team on it, and suspects the third-party connector after its upgrade.",
-    "error": null
-   }
-  },
-  {
    "caseNum": "484833065",
    "subject": "Bulk jobs are taking longer than usual and data is not sent to data lake in AceProd",
    "status": "Working",
@@ -452,13 +390,13 @@
    "sev1Start": "2026-11-18T20:13:01.000+0000",
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting on Bug Fix",
-   "lastPublicActivity": "2026-11-19T13:20:36Z",
-   "lastModified": "2026-11-19T15:23:05Z",
+   "lastPublicActivity": "2026-11-19T15:51:28Z",
+   "lastModified": "2026-11-19T15:51:30Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.77,
+   "ageDays": 1.78,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -763,7 +701,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.26,
+   "ageDays": 1.27,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -772,11 +710,11 @@
     "channelCreated": "2026-11-18T09:21:44Z",
     "cicCommander": "Madhurima Juyal",
     "cicJoinedAt": "2026-11-19T14:35:59Z",
-    "lastHumanTs": "2026-11-19T14:48:43Z",
+    "lastHumanTs": "2026-11-19T15:44:46Z",
     "lastCicTs": "2026-11-19T14:48:43Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
-    "humanMsgLast24h": 6,
+    "humanMsgLast24h": 7,
     "participants": [
      "Jens Geschwandtner",
      "Gianlucantonio Mastrogiacomo",
@@ -793,6 +731,11 @@
     "csmPresent": null,
     "backlineEngaged": null,
     "recent": [
+     {
+      "ts": "2026-11-19T15:44:46Z",
+      "author": "Sai Sankar Padamata Padamata",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T14:48:43Z",
       "author": "Madhurima Juyal",
@@ -850,53 +793,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T13:53:28+00:00",
-   "cases": {
-    "485299301": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T12:42:47Z",
-     "status": "Working"
-    },
-    "475310697": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:42:00Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T13:49:08Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:23:57Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:31:42Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T13:52:06Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:36:30Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T14:03:23+00:00",
    "cases": {
@@ -1452,6 +1348,47 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-19T14:48:43Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T15:53:26+00:00",
+   "cases": {
+    "485325777": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T15:22:52Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "485314131": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T15:52:11Z",
+     "status": "Working"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T15:50:05Z",
+     "status": "Working"
+    },
+    "484833065": {
+     "m60": 3,
+     "m30": 1,
+     "lastHuman": "2026-11-19T15:28:01Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T13:56:30Z",
+     "status": "Working"
+    },
+    "484979598": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T15:44:46Z",
      "status": "Need More Information"
     }
    }
