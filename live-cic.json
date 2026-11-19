@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T14:53:26+00:00",
+  "generated": "2026-11-19T15:03:28+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 8,
@@ -90,7 +90,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.06,
+   "ageDays": 0.07,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -99,8 +99,8 @@
     "channelCreated": "2026-11-19T13:29:40Z",
     "cicCommander": "David Ryan",
     "cicJoinedAt": "2026-11-19T13:30:55Z",
-    "lastHumanTs": "2026-11-19T14:47:09Z",
-    "lastCicTs": "2026-11-19T14:47:09Z",
+    "lastHumanTs": "2026-11-19T14:59:09Z",
+    "lastCicTs": "2026-11-19T14:59:09Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
     "humanMsgLast24h": 13,
@@ -120,6 +120,11 @@
     "csmPresent": false,
     "backlineEngaged": false,
     "recent": [
+     {
+      "ts": "2026-11-19T14:59:09Z",
+      "author": "David Ryan",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T14:47:09Z",
       "author": "David Ryan",
@@ -171,15 +176,15 @@
       "text": ""
      }
     ],
-    "summary": "The CIC commander asked an automated analysis assistant to review the situation and suggest actions to get the customer out of impact; debug logs and Experience Cloud engagement are still outstanding.",
+    "summary": "The case was handed to the new owner, who joined the call and is comparing server logs for successful and failed records. The CIC commander dropped off for another call and asked to be told if CIC is needed.",
     "error": null
    }
   },
   {
    "caseNum": "485299301",
    "subject": "Survey and messaging session association issue",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Solution Provided",
+   "subStatus": "Solution Provided",
    "account": "Stellantis Espa\u00f1a S.L.",
    "owner": "Akhila Kandangath",
    "manager": "Rohit",
@@ -188,12 +193,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-19T13:46:17.000+0000",
-   "lastModified": "2026-11-19T14:15:12.000+0000",
+   "lastModified": "2026-11-19T14:57:51.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.11,
+   "ageDays": 0.12,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -266,7 +271,7 @@
    "cicFlag": true,
    "cicSubstatus": "Customer - Active Troubleshooting",
    "lastPublicActivity": "2026-11-19T11:19:23.000+0000",
-   "lastModified": "2026-11-19T14:48:10.000+0000",
+   "lastModified": "2026-11-19T14:58:27.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -280,7 +285,7 @@
     "channelCreated": "2026-11-18T07:45:44Z",
     "cicCommander": "Madhurima Juyal",
     "cicJoinedAt": "2026-11-19T14:42:15Z",
-    "lastHumanTs": "2026-11-19T14:45:22Z",
+    "lastHumanTs": "2026-11-19T14:57:56Z",
     "lastCicTs": "2026-11-19T14:45:22Z",
     "humanMsgLast30m": 4,
     "humanMsgLast60m": 6,
@@ -316,6 +321,11 @@
     "csmPresent": true,
     "backlineEngaged": true,
     "recent": [
+     {
+      "ts": "2026-11-19T14:57:56Z",
+      "author": "Gaurang Joshi",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T14:45:22Z",
       "author": "Vishnu Nambiar",
@@ -402,7 +412,7 @@
       "text": ""
      }
     ],
-    "summary": "The CIC commander handed over to Madhurima Juyal for the AMER shift. The feature-disable change is merged and the Gater on-call team was paged to speed up deployment; deployment is still pending ahead of tomorrow's go-live.",
+    "summary": "The owner opened an incident to move the changes to the pod. The feature-disable change is merged and the Gater on-call team was paged; deployment is still pending ahead of tomorrow's go-live.",
     "error": null
    }
   },
@@ -424,7 +434,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.39,
+   "ageDays": 1.4,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -697,12 +707,12 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting for Resolution",
    "lastPublicActivity": "2026-11-19T10:25:32.000+0000",
-   "lastModified": "2026-11-19T14:03:02.000+0000",
+   "lastModified": "2026-11-19T14:54:19.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 2.04,
+   "ageDays": 2.05,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -790,7 +800,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.23,
+   "ageDays": 1.24,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -877,65 +887,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T13:03:25+00:00",
-   "cases": {
-    "485303569": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-19T12:41:17Z",
-     "status": "Working"
-    },
-    "485299301": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T12:42:47Z",
-     "status": "Working"
-    },
-    "475310697": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T11:54:49Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T12:56:50Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T11:23:46Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T12:54:58Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T12:32:29Z",
-     "status": "Working"
-    },
-    "485276459": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T12:48:13Z",
-     "status": "Need More Information"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T14:03:30Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T13:13:52+00:00",
    "cases": {
@@ -1485,6 +1436,59 @@
      "m60": 6,
      "m30": 4,
      "lastHuman": "2026-11-19T14:45:22Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:01:17Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:04:33Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T13:56:30Z",
+     "status": "Working"
+    },
+    "484979598": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:48:43Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T15:03:28+00:00",
+   "cases": {
+    "485325777": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:30:23Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "485314131": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T14:59:09Z",
+     "status": "Working"
+    },
+    "485299301": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T14:08:51Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T14:57:56Z",
      "status": "Working"
     },
     "484934047": {
