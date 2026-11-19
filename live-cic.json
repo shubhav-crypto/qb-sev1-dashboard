@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T10:33:54+00:00",
+  "generated": "2026-11-19T10:43:32+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 6,
@@ -25,7 +25,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.11,
+   "ageDays": 0.12,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -166,7 +166,7 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-19T07:20:45.000+0000",
-   "lastModified": "2026-11-19T10:07:18.000+0000",
+   "lastModified": "2026-11-19T10:42:17.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -251,11 +251,11 @@
     "channelCreated": "2026-11-18T20:13:05Z",
     "cicCommander": "Sonia Notani Notani",
     "cicJoinedAt": "2026-11-19T10:28:19Z",
-    "lastHumanTs": "2026-11-19T10:30:07Z",
-    "lastCicTs": "2026-11-19T10:29:27Z",
+    "lastHumanTs": "2026-11-19T10:36:26Z",
+    "lastCicTs": "2026-11-19T10:36:26Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
-    "humanMsgLast24h": 46,
+    "humanMsgLast24h": 47,
     "participants": [
      "Sindhuja Vanamala",
      "Sheeldarshi Shakya",
@@ -284,6 +284,11 @@
     "backlineEngaged": true,
     "recent": [
      {
+      "ts": "2026-11-19T10:36:26Z",
+      "author": "Sonia Notani Notani",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T10:30:07Z",
       "author": "Shubha Vijayaraghavan",
       "text": ""
@@ -292,14 +297,9 @@
       "ts": "2026-11-19T10:29:27Z",
       "author": "Sonia Notani Notani",
       "text": ""
-     },
-     {
-      "ts": "2026-11-19T10:23:47Z",
-      "author": "Lokesh Verma",
-      "text": ""
      }
     ],
-    "summary": "A handover from the APAC owner was posted, the new CIC commander started a call and asked the owner to join, and the open product request still has no update.",
+    "summary": "After the call the CIC commander noted engineering has commented on the GUS item and the owner will review the findings; the bridge can be reopened and engineering added if clarification is needed.",
     "error": null
    }
   },
@@ -321,7 +321,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 1.86,
+   "ageDays": 1.87,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -388,7 +388,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-19T10:29:22.000+0000",
+   "lastModified": "2026-11-19T10:39:04.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -402,11 +402,11 @@
     "channelCreated": "2026-11-19T10:23:15Z",
     "cicCommander": "Alisha Dias",
     "cicJoinedAt": "2026-11-19T10:23:38Z",
-    "lastHumanTs": "2026-11-19T10:26:38Z",
+    "lastHumanTs": "2026-11-19T10:37:38Z",
     "lastCicTs": null,
     "humanMsgLast30m": 1,
     "humanMsgLast60m": 1,
-    "humanMsgLast24h": 1,
+    "humanMsgLast24h": 3,
     "participants": [
      "Shubha Vijayaraghavan",
      "Saurabh Khandagale",
@@ -422,39 +422,32 @@
     "bridgeMentioned": false,
     "lastBridgeTs": null,
     "customerUpdateGiven": null,
-    "nextStepOrEtaStated": false,
+    "nextStepOrEtaStated": true,
     "csmPresent": true,
     "backlineEngaged": null,
     "recent": [
+     {
+      "ts": "2026-11-19T10:37:38Z",
+      "author": "Saurabh Khandagale",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T10:36:09Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     },
      {
       "ts": "2026-11-19T10:26:38Z",
       "author": "Shubha Vijayaraghavan",
       "text": ""
      }
     ],
-    "summary": "A new Sev1 channel was opened 10 minutes ago, the swarm and a CIC commander have joined, and support management has assigned the case owner to investigate.",
+    "summary": "The case owner contacted the customer by phone and posted current status and a next step to raise the limit; support management asked for bridge details.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T08:43:30+00:00",
-   "cases": {
-    "485247255": {
-     "m60": 7,
-     "m30": 5,
-     "lastHuman": "2026-11-19T08:36:55Z",
-     "status": "Working"
-    },
-    "484960341": {
-     "m60": 4,
-     "m30": 3,
-     "lastHuman": "2026-11-19T08:31:50Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T08:53:25+00:00",
    "cases": {
@@ -734,6 +727,47 @@
      "m60": 1,
      "m30": 1,
      "lastHuman": "2026-11-19T10:26:38Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T10:43:32+00:00",
+   "cases": {
+    "485247255": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-19T08:36:55Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T10:00:36Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T09:56:59Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T10:36:26Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T10:27:29Z",
+     "status": "Working"
+    },
+    "485276459": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T10:37:38Z",
      "status": "Working"
     }
    }
