@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T11:23:44+00:00",
+  "generated": "2026-11-19T11:33:30+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 5,
@@ -25,7 +25,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.15,
+   "ageDays": 1.16,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -102,12 +102,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-19T07:20:45.000+0000",
-   "lastModified": "2026-11-19T11:20:40.000+0000",
+   "lastModified": "2026-11-19T11:23:17.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.24,
+   "ageDays": 1.25,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -116,11 +116,11 @@
     "channelCreated": "2026-11-19T06:31:33Z",
     "cicCommander": "Vishnu Nambiar",
     "cicJoinedAt": "2026-11-19T06:36:32Z",
-    "lastHumanTs": "2026-11-19T11:15:28Z",
+    "lastHumanTs": "2026-11-19T11:23:46Z",
     "lastCicTs": "2026-11-19T11:15:28Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
-    "humanMsgLast24h": 6,
+    "humanMsgLast24h": 7,
     "participants": [
      "Naveen Salutagi",
      "Vishnu Nambiar",
@@ -141,6 +141,11 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-19T11:23:46Z",
+      "author": "Sai Sankar Padamata Padamata",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T11:15:28Z",
       "author": "Vishnu Nambiar",
       "text": ""
@@ -149,14 +154,9 @@
       "ts": "2026-11-19T09:56:59Z",
       "author": "Sai Sankar Padamata Padamata",
       "text": ""
-     },
-     {
-      "ts": "2026-11-19T09:53:48Z",
-      "author": "Vishnu Nambiar",
-      "text": ""
      }
     ],
-    "summary": "The CIC commander asked whether the customer has a workaround, why an affected user cannot join a call, and whether support is acting in parallel; the owner has not yet replied.",
+    "summary": "The owner replied that the customer is arranging the affected user for a troubleshooting call, wants the NICE connector support team on it, and suspects the third-party connector after its upgrade.",
     "error": null
    }
   },
@@ -178,7 +178,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.59,
+   "ageDays": 1.6,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -252,7 +252,7 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting for Resolution",
    "lastPublicActivity": "2026-11-19T10:25:32.000+0000",
-   "lastModified": "2026-11-19T11:19:54.000+0000",
+   "lastModified": "2026-11-19T11:31:48.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -329,7 +329,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.04,
+   "ageDays": 0.05,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -338,11 +338,11 @@
     "channelCreated": "2026-11-19T10:23:15Z",
     "cicCommander": "Alisha Dias",
     "cicJoinedAt": "2026-11-19T10:23:38Z",
-    "lastHumanTs": "2026-11-19T11:13:58Z",
+    "lastHumanTs": "2026-11-19T11:24:18Z",
     "lastCicTs": "2026-11-19T11:13:58Z",
     "humanMsgLast30m": 1,
     "humanMsgLast60m": 1,
-    "humanMsgLast24h": 4,
+    "humanMsgLast24h": 5,
     "participants": [
      "Shubha Vijayaraghavan",
      "Saurabh Khandagale",
@@ -363,6 +363,11 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-19T11:24:18Z",
+      "author": "Saurabh Khandagale",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T11:13:58Z",
       "author": "Alisha Dias",
       "text": ""
@@ -371,36 +376,14 @@
       "ts": "2026-11-19T10:37:38Z",
       "author": "Saurabh Khandagale",
       "text": ""
-     },
-     {
-      "ts": "2026-11-19T10:36:09Z",
-      "author": "Shubha Vijayaraghavan",
-      "text": ""
      }
     ],
-    "summary": "The CIC commander asked the case owner whether CIC engagement is still required; the owner is working on increasing the limit and has posted a case comment.",
+    "summary": "Support submitted the limit-increase request for review and is waiting for product approval.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T09:33:29+00:00",
-   "cases": {
-    "485247255": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-19T08:36:55Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T09:31:50Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T09:45:48+00:00",
    "cases": {
@@ -794,6 +777,41 @@
      "m60": 1,
      "m30": 1,
      "lastHuman": "2026-11-19T11:13:58Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T11:33:30+00:00",
+   "cases": {
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T10:51:50Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T11:23:46Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T10:36:26Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T11:23:02Z",
+     "status": "Working"
+    },
+    "485276459": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T11:24:18Z",
      "status": "Working"
     }
    }
