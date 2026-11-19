@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-19T09:33:29+00:00",
+  "generated": "2026-11-19T09:45:48+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 2,
+  "totalCic": 4,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -25,7 +25,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.05,
+   "ageDays": 0.08,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -90,7 +90,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.01,
+   "ageDays": 1.08,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -99,11 +99,11 @@
     "channelCreated": "2026-11-18T07:45:44Z",
     "cicCommander": "Vishnu Nambiar",
     "cicJoinedAt": "2026-11-18T07:47:27Z",
-    "lastHumanTs": "2026-11-19T09:31:50Z",
-    "lastCicTs": "2026-11-19T08:31:50Z",
+    "lastHumanTs": "2026-11-19T09:38:31Z",
+    "lastCicTs": "2026-11-19T09:36:36Z",
     "humanMsgLast30m": 4,
     "humanMsgLast60m": 6,
-    "humanMsgLast24h": 40,
+    "humanMsgLast24h": 45,
     "participants": [
      "Vishnu Nambiar",
      "Gaurang Joshi",
@@ -125,38 +125,181 @@
      "Reddy Vikas Mallakunta"
     ],
     "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-18T08:21:36Z",
+    "lastBridgeTs": "2026-11-19T09:36:36Z",
     "customerUpdateGiven": true,
     "nextStepOrEtaStated": true,
     "csmPresent": true,
     "backlineEngaged": null,
     "recent": [
      {
-      "ts": "2026-11-19T09:31:50Z",
+      "ts": "2026-11-19T09:38:31Z",
+      "author": "Gaurang Joshi",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T09:38:18Z",
       "author": "Rahul Tiwari",
       "text": ""
      },
      {
-      "ts": "2026-11-19T09:27:57Z",
-      "author": "Rahul Tiwari",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T09:17:02Z",
-      "author": "Apurva Shruti Makuluri",
+      "ts": "2026-11-19T09:36:36Z",
+      "author": "Vishnu Nambiar",
       "text": ""
      }
     ],
-    "summary": "The provided workaround did not resolve the issue; support is reproducing it, the customer cannot join the Slack channel because of external-user limits, and support is asking the product side for next steps.",
+    "summary": "An internal bridge was opened and management is asking for clear owners and next steps; the case owner stepped away for lunch while the workaround remains unresolved.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "484934047",
+   "subject": "DE NICE (CXONE-1870): Agent Console opens CXone automatically in multiple tabs",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
+   "account": "Stellantis Financial Services Germany",
+   "owner": "Sai Sankar Padamata Padamata",
+   "manager": "Shubha",
+   "created": "2026-11-18T05:34:10.000+0000",
+   "sev1Start": "2026-11-19T06:31:28.000+0000",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": "2026-11-19T06:29:46.000+0000",
+   "lastModified": "2026-11-19T09:38:57.000+0000",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 1.17,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CK74RUFQ9",
+    "channelName": "sev1-484934047-stellantis-financial-services-germany-sig",
+    "channelCreated": "2026-11-19T06:31:33Z",
+    "cicCommander": "Vishnu Nambiar",
+    "cicJoinedAt": "2026-11-19T06:36:32Z",
+    "lastHumanTs": "2026-11-19T07:51:16Z",
+    "lastCicTs": "2026-11-19T07:02:35Z",
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
+    "humanMsgLast24h": 3,
+    "participants": [
+     "Naveen Salutagi",
+     "Vishnu Nambiar",
+     "Jagadeesh Adaveni",
+     "Vivek Sharma",
+     "Oscar Lopez",
+     "Ga\u00ebtan Burgaud",
+     "Jean-Michel Quint",
+     "Mallaurie Mulciba",
+     "Shubha Vijayaraghavan",
+     "Sai Sankar Padamata Padamata"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": null,
+    "recent": [
+     {
+      "ts": "2026-11-19T07:51:16Z",
+      "author": "Naveen Salutagi",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T07:02:35Z",
+      "author": "Vishnu Nambiar",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T06:52:12Z",
+      "author": "Jagadeesh Adaveni",
+      "text": ""
+     }
+    ],
+    "summary": "Customer raised the severity; owner changed hands this afternoon and a call with the NICE package team is pending, while the channel has been quiet for over 90 minutes with no bridge.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "484833065",
+   "subject": "Bulk jobs are taking longer than usual and data is not sent to data lake in AceProd",
+   "status": "Working",
+   "subStatus": "Manually Scheduled",
+   "account": "Health Care Service Corporation",
+   "owner": "Lokesh Verma",
+   "manager": "Rohit",
+   "created": "2026-11-17T21:12:30.000+0000",
+   "sev1Start": "2026-11-18T20:13:01.000+0000",
+   "cicFlag": true,
+   "cicSubstatus": "Customer - Testing Bug Fix",
+   "lastPublicActivity": "2026-11-18T22:54:16.000+0000",
+   "lastModified": "2026-11-19T09:37:45.000+0000",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 1.52,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CK0FUD134",
+    "channelName": "sev1-484833065-health-care-service-corporation-sig",
+    "channelCreated": "2026-11-18T20:13:05Z",
+    "cicCommander": "Fernanda Granado",
+    "cicJoinedAt": "2026-11-19T08:34:00Z",
+    "lastHumanTs": "2026-11-19T07:38:43Z",
+    "lastCicTs": "2026-11-19T07:38:43Z",
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
+    "humanMsgLast24h": 40,
+    "participants": [
+     "Sindhuja Vanamala",
+     "Sheeldarshi Shakya",
+     "Fernanda Granado",
+     "Kunal Khulbe",
+     "Sai Venkata Sathyavarapu",
+     "Priyam Dutta",
+     "Arvind Kumar Attri",
+     "Usha Kiran Surapaneni",
+     "Animesh Singh",
+     "Varun Khanna",
+     "Harshvardhan Chauhan",
+     "Lokesh Verma",
+     "Rohit Kala",
+     "Jagadeesh Adaveni",
+     "Ritu Dwivedi"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-19T00:29:12Z",
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": true,
+    "csmPresent": null,
+    "backlineEngaged": true,
+    "recent": [
+     {
+      "ts": "2026-11-19T07:38:43Z",
+      "author": "Sindhuja Vanamala",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T02:44:19Z",
+      "author": "Sheeldarshi Shakya",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T01:10:37Z",
+      "author": "Sindhuja Vanamala",
+      "text": ""
+     }
+    ],
+    "summary": "Slow bulk-job and voice-call update processing in the message queue; CIC command moved to EMEA and the new case owner joined, but the question on added resources and the earlier slowness has had no answer for over 2 hours.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T07:43:11+00:00",
-   "cases": {}
-  },
   {
    "ts": "2026-11-19T07:54:01+00:00",
    "cases": {
@@ -322,6 +465,35 @@
      "m60": 6,
      "m30": 4,
      "lastHuman": "2026-11-19T09:31:50Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T09:45:48+00:00",
+   "cases": {
+    "485247255": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-19T08:36:55Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T09:38:31Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T07:51:16Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T07:38:43Z",
      "status": "Working"
     }
    }
