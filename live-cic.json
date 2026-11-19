@@ -1,12 +1,76 @@
 {
  "meta": {
-  "generated": "2026-11-19T08:13:20+00:00",
+  "generated": "2026-11-19T08:23:43+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 1,
+  "totalCic": 2,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "485247255",
+   "subject": "Clarification Required on Prompt Model Deprecation and Notification Process",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Latitude Financial Services Australia Holdings Pty Ltd",
+   "owner": "Akhila Kandangath",
+   "manager": "Rohit",
+   "created": "2026-11-19T07:56:25.000+0000",
+   "sev1Start": "2026-11-19T07:56:27.000+0000",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-19T08:22:31.000+0000",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": true,
+   "serviceRestored": false,
+   "ageDays": 0.02,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CK9JD0Q76",
+    "channelName": "sev1-485247255-latitude-financial-services-australia-holdings-pty-ltd-sig",
+    "channelCreated": "2026-11-19T07:56:31Z",
+    "cicCommander": "Sindhuja Vanamala",
+    "cicJoinedAt": "2026-11-19T07:58:06Z",
+    "lastHumanTs": "2026-11-19T08:18:15Z",
+    "lastCicTs": "2026-11-19T08:18:15Z",
+    "humanMsgLast30m": 4,
+    "humanMsgLast60m": 4,
+    "humanMsgLast24h": 4,
+    "participants": [
+     "Sindhuja Vanamala",
+     "Shubha Vijayaraghavan",
+     "Akhila Kandangath"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": null,
+    "recent": [
+     {
+      "ts": "2026-11-19T08:18:15Z",
+      "author": "Sindhuja Vanamala",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T08:17:36Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T07:59:36Z",
+      "author": "Sindhuja Vanamala",
+      "text": ""
+     }
+    ],
+    "summary": "CIC commander joined within two minutes of case creation; early review suggests this may be a request rather than an incident, and support ownership was only just assigned while business impact is assessed.",
+    "error": null
+   }
+  },
   {
    "caseNum": "484960341",
    "subject": "Issue with flow execution",
@@ -88,59 +152,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-18T14:54:09+00:00",
-   "cases": {
-    "485040434": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": null,
-     "status": "Call/Meeting Scheduled"
-    },
-    "485013416": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T13:27:32Z",
-     "status": "Need More Information"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 3,
-     "lastHuman": "2026-11-18T14:50:40Z",
-     "status": "Working"
-    },
-    "484740694": {
-     "m60": 4,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:24:45Z",
-     "status": "Working"
-    },
-    "484669121": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T13:30:21Z",
-     "status": "Working"
-    },
-    "482442680": {
-     "m60": 3,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:43:17Z",
-     "status": "Need More Information"
-    },
-    "480445853": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:46:04Z",
-     "status": "Working"
-    },
-    "480436048": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:43:18Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-18T14:57:54+00:00",
    "cases": {
@@ -413,6 +424,23 @@
   {
    "ts": "2026-11-19T08:13:20+00:00",
    "cases": {
+    "484960341": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T08:04:36Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T08:23:43+00:00",
+   "cases": {
+    "485247255": {
+     "m60": 4,
+     "m30": 4,
+     "lastHuman": "2026-11-19T08:18:15Z",
+     "status": "Working"
+    },
     "484960341": {
      "m60": 1,
      "m30": 1,
