@@ -1,12 +1,75 @@
 {
  "meta": {
-  "generated": "2026-11-19T12:13:20+00:00",
+  "generated": "2026-11-19T12:23:38+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 6,
+  "totalCic": 7,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "485299301",
+   "subject": "Survey and messaging session association issue",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Stellantis Espa\u00f1a S.L.",
+   "owner": "Akhila Kandangath",
+   "manager": "Rohit",
+   "created": "2026-11-19T12:15:42.000+0000",
+   "sev1Start": "2026-11-19T12:15:43.000+0000",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-19T12:21:32.000+0000",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.01,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CK66QRBT8",
+    "channelName": "sev1-485299301-stellantis-espaa-sl-sig",
+    "channelCreated": "2026-11-19T12:15:48Z",
+    "cicCommander": "Srinivas Vully",
+    "cicJoinedAt": "2026-11-19T12:16:18Z",
+    "lastHumanTs": "2026-11-19T12:18:45Z",
+    "lastCicTs": null,
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 1,
+    "participants": [
+     "Srinivas Vully",
+     "Shubha Vijayaraghavan",
+     "Akhila Kandangath",
+     "Ravi Sankar Kota",
+     "Shreya Loni",
+     "Allie Miller",
+     "Holly Donadio-Brown",
+     "Jean-Michel Quint",
+     "Sandhya Sharma",
+     "Dave DeSana",
+     "Oscar Lopez",
+     "Tushar Uniyal"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": null,
+    "recent": [
+     {
+      "ts": "2026-11-19T12:18:45Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     }
+    ],
+    "summary": "A new Sev1 channel with a CIC commander, CSMs and the swarm joined; support management said an engineer will be aligned shortly. No issue summary or customer update has been posted yet.",
+    "error": null
+   }
+  },
   {
    "caseNum": "475310697",
    "subject": "Delay in assignment of chat cases",
@@ -20,7 +83,7 @@
    "cicFlag": true,
    "cicSubstatus": "Initial Impact Assessment",
    "lastPublicActivity": "2026-11-18T04:25:43.000+0000",
-   "lastModified": "2026-11-19T11:59:36.000+0000",
+   "lastModified": "2026-11-19T12:18:24.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
@@ -249,7 +312,7 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting on Bug Fix",
    "lastPublicActivity": "2026-11-19T10:04:52.000+0000",
-   "lastModified": "2026-11-19T10:43:35.000+0000",
+   "lastModified": "2026-11-19T12:15:32.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -263,8 +326,8 @@
     "channelCreated": "2026-11-18T20:13:05Z",
     "cicCommander": "Sonia Notani Notani",
     "cicJoinedAt": "2026-11-19T10:28:19Z",
-    "lastHumanTs": "2026-11-19T11:59:14Z",
-    "lastCicTs": "2026-11-19T10:36:26Z",
+    "lastHumanTs": "2026-11-19T12:18:57Z",
+    "lastCicTs": "2026-11-19T12:18:07Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
     "humanMsgLast24h": 47,
@@ -296,6 +359,16 @@
     "backlineEngaged": true,
     "recent": [
      {
+      "ts": "2026-11-19T12:18:57Z",
+      "author": "Rohit Kala",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T12:18:07Z",
+      "author": "Sonia Notani Notani",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T11:59:14Z",
       "author": "Lokesh Verma",
       "text": ""
@@ -321,7 +394,7 @@
       "text": ""
      }
     ],
-    "summary": "The owner posted a Conditions/Next-steps update after a manager request: product says extra threads will not fix it, and the root-cause investigation for the slow event is routed to another team.",
+    "summary": "The CIC commander asked how the update will reach the customer and whether engineering is needed on the call, and the manager asked her to page the team because the customer call at 18:30 IST has no answer yet on the high database CPU cause.",
     "error": null
    }
   },
@@ -410,7 +483,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-19T12:02:07.000+0000",
-   "lastModified": "2026-11-19T12:05:43.000+0000",
+   "lastModified": "2026-11-19T12:16:27.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -480,41 +553,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T10:23:42+00:00",
-   "cases": {
-    "485247255": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-19T08:36:55Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T10:00:36Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T09:56:59Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T10:20:30Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T10:20:38Z",
-     "status": "Call/Meeting Scheduled"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T10:33:54+00:00",
    "cases": {
@@ -932,6 +970,53 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-19T11:59:14Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T11:23:02Z",
+     "status": "Working"
+    },
+    "485276459": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T12:04:05Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T12:23:38+00:00",
+   "cases": {
+    "485299301": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T12:18:45Z",
+     "status": "Working"
+    },
+    "475310697": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T11:54:49Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T11:36:55Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T11:23:46Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T12:18:57Z",
      "status": "Working"
     },
     "484746982": {
