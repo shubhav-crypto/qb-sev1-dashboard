@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T08:33:28+00:00",
+  "generated": "2026-11-19T08:43:30+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 2,
@@ -18,9 +18,9 @@
    "created": "2026-11-19T07:56:25.000+0000",
    "sev1Start": "2026-11-19T07:56:27.000+0000",
    "cicFlag": true,
-   "cicSubstatus": null,
+   "cicSubstatus": "Initial Impact Assessment",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-19T08:23:54.000+0000",
+   "lastModified": "2026-11-19T08:35:36.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
@@ -32,17 +32,18 @@
     "channelId": "C0CK9JD0Q76",
     "channelName": "sev1-485247255-latitude-financial-services-australia-holdings-pty-ltd-sig",
     "channelCreated": "2026-11-19T07:56:31Z",
-    "cicCommander": "Sindhuja Vanamala",
+    "cicCommander": "Fernanda Granado",
     "cicJoinedAt": "2026-11-19T07:58:06Z",
-    "lastHumanTs": "2026-11-19T08:18:15Z",
-    "lastCicTs": "2026-11-19T08:18:15Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 4,
-    "humanMsgLast24h": 4,
+    "lastHumanTs": "2026-11-19T08:36:55Z",
+    "lastCicTs": "2026-11-19T08:36:06Z",
+    "humanMsgLast30m": 5,
+    "humanMsgLast60m": 7,
+    "humanMsgLast24h": 7,
     "participants": [
      "Sindhuja Vanamala",
      "Shubha Vijayaraghavan",
-     "Akhila Kandangath"
+     "Akhila Kandangath",
+     "Fernanda Granado"
     ],
     "bridgeMentioned": false,
     "lastBridgeTs": null,
@@ -52,22 +53,22 @@
     "backlineEngaged": null,
     "recent": [
      {
-      "ts": "2026-11-19T08:18:15Z",
-      "author": "Sindhuja Vanamala",
+      "ts": "2026-11-19T08:36:55Z",
+      "author": "Akhila Kandangath",
       "text": ""
      },
      {
-      "ts": "2026-11-19T08:17:36Z",
+      "ts": "2026-11-19T08:36:06Z",
+      "author": "Fernanda Granado",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T08:35:24Z",
       "author": "Shubha Vijayaraghavan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T07:59:36Z",
-      "author": "Sindhuja Vanamala",
       "text": ""
      }
     ],
-    "summary": "CIC commander joined within two minutes of case creation; early review suggests this may be a request rather than an incident, and support ownership was only just assigned while business impact is assessed.",
+    "summary": "Initial impact assessment is under way; the case owner is drafting the first customer comment, a bridge has been requested but not yet started, and CIC coverage passed to an EMEA commander.",
     "error": null
    }
   },
@@ -100,7 +101,7 @@
     "cicJoinedAt": "2026-11-18T07:47:27Z",
     "lastHumanTs": "2026-11-19T08:31:50Z",
     "lastCicTs": "2026-11-19T08:31:50Z",
-    "humanMsgLast30m": 4,
+    "humanMsgLast30m": 3,
     "humanMsgLast60m": 4,
     "humanMsgLast24h": 34,
     "participants": [
@@ -152,59 +153,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-18T15:04:17+00:00",
-   "cases": {
-    "485040434": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:54:56Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "485013416": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-18T13:27:32Z",
-     "status": "Need More Information"
-    },
-    "484960341": {
-     "m60": 7,
-     "m30": 4,
-     "lastHuman": "2026-11-18T15:03:21Z",
-     "status": "Working"
-    },
-    "484740694": {
-     "m60": 4,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:59:44Z",
-     "status": "Working"
-    },
-    "484669121": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:58:15Z",
-     "status": "Working"
-    },
-    "482442680": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:43:17Z",
-     "status": "Need More Information"
-    },
-    "480445853": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:46:04Z",
-     "status": "Working"
-    },
-    "480436048": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-18T14:43:18Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-18T15:14:14+00:00",
    "cases": {
@@ -408,6 +356,23 @@
     "484960341": {
      "m60": 4,
      "m30": 4,
+     "lastHuman": "2026-11-19T08:31:50Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T08:43:30+00:00",
+   "cases": {
+    "485247255": {
+     "m60": 7,
+     "m30": 5,
+     "lastHuman": "2026-11-19T08:36:55Z",
+     "status": "Working"
+    },
+    "484960341": {
+     "m60": 4,
+     "m30": 3,
      "lastHuman": "2026-11-19T08:31:50Z",
      "status": "Working"
     }
