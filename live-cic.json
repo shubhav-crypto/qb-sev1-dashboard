@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T09:23:23+00:00",
+  "generated": "2026-11-19T09:33:29+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 2,
@@ -99,11 +99,11 @@
     "channelCreated": "2026-11-18T07:45:44Z",
     "cicCommander": "Vishnu Nambiar",
     "cicJoinedAt": "2026-11-18T07:47:27Z",
-    "lastHumanTs": "2026-11-19T09:17:02Z",
+    "lastHumanTs": "2026-11-19T09:31:50Z",
     "lastCicTs": "2026-11-19T08:31:50Z",
-    "humanMsgLast30m": 3,
-    "humanMsgLast60m": 7,
-    "humanMsgLast24h": 38,
+    "humanMsgLast30m": 4,
+    "humanMsgLast60m": 6,
+    "humanMsgLast24h": 40,
     "participants": [
      "Vishnu Nambiar",
      "Gaurang Joshi",
@@ -132,31 +132,27 @@
     "backlineEngaged": null,
     "recent": [
      {
+      "ts": "2026-11-19T09:31:50Z",
+      "author": "Rahul Tiwari",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T09:27:57Z",
+      "author": "Rahul Tiwari",
+      "text": ""
+     },
+     {
       "ts": "2026-11-19T09:17:02Z",
       "author": "Apurva Shruti Makuluri",
       "text": ""
-     },
-     {
-      "ts": "2026-11-19T09:15:59Z",
-      "author": "Gaurang Joshi",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T08:59:57Z",
-      "author": "Rahul Tiwari",
-      "text": ""
      }
     ],
-    "summary": "The customer reported the provided workaround did not work; support is reproducing the behavior in a demo org and has requested debug logs, and the customer team was added to the channel.",
+    "summary": "The provided workaround did not resolve the issue; support is reproducing it, the customer cannot join the Slack channel because of external-user limits, and support is asking the product side for next steps.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T07:33:20+00:00",
-   "cases": {}
-  },
   {
    "ts": "2026-11-19T07:43:11+00:00",
    "cases": {}
@@ -309,6 +305,23 @@
      "m60": 7,
      "m30": 3,
      "lastHuman": "2026-11-19T09:17:02Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T09:33:29+00:00",
+   "cases": {
+    "485247255": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-19T08:36:55Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T09:31:50Z",
      "status": "Working"
     }
    }
