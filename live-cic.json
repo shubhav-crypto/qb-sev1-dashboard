@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-19T10:23:42+00:00",
+  "generated": "2026-11-19T10:33:54+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 5,
+  "totalCic": 6,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -20,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": "Initial Impact Assessment",
    "lastPublicActivity": "2026-11-19T09:01:22.000+0000",
-   "lastModified": "2026-11-19T10:13:07.000+0000",
+   "lastModified": "2026-11-19T10:27:15.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.1,
+   "ageDays": 0.11,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -90,7 +90,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.11,
+   "ageDays": 1.12,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -171,7 +171,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.2,
+   "ageDays": 1.21,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -237,12 +237,12 @@
    "cicFlag": true,
    "cicSubstatus": "Customer - Testing Bug Fix",
    "lastPublicActivity": "2026-11-19T10:04:52.000+0000",
-   "lastModified": "2026-11-19T10:04:55.000+0000",
+   "lastModified": "2026-11-19T10:28:15.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.55,
+   "ageDays": 1.56,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -250,12 +250,12 @@
     "channelName": "sev1-484833065-health-care-service-corporation-sig",
     "channelCreated": "2026-11-18T20:13:05Z",
     "cicCommander": "Sonia Notani Notani",
-    "cicJoinedAt": "2026-11-19T10:19:21Z",
-    "lastHumanTs": "2026-11-19T10:20:30Z",
-    "lastCicTs": "2026-11-19T10:20:30Z",
+    "cicJoinedAt": "2026-11-19T10:28:19Z",
+    "lastHumanTs": "2026-11-19T10:30:07Z",
+    "lastCicTs": "2026-11-19T10:29:27Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
-    "humanMsgLast24h": 43,
+    "humanMsgLast24h": 46,
     "participants": [
      "Sindhuja Vanamala",
      "Sheeldarshi Shakya",
@@ -277,37 +277,37 @@
      "David Ryan"
     ],
     "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-19T00:29:12Z",
+    "lastBridgeTs": "2026-11-19T10:29:22Z",
     "customerUpdateGiven": null,
     "nextStepOrEtaStated": true,
     "csmPresent": null,
     "backlineEngaged": true,
     "recent": [
      {
-      "ts": "2026-11-19T10:20:30Z",
-      "author": "Sonia Notani Notani",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T10:20:21Z",
-      "author": "Sonia Notani Notani",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T09:56:42Z",
+      "ts": "2026-11-19T10:30:07Z",
       "author": "Shubha Vijayaraghavan",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T10:29:27Z",
+      "author": "Sonia Notani Notani",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-19T10:23:47Z",
+      "author": "Lokesh Verma",
       "text": ""
      }
     ],
-    "summary": "A new CIC commander took over from the previous one after the request to page the product team, and is asking for an active bridge; the customer is still impacted.",
+    "summary": "A handover from the APAC owner was posted, the new CIC commander started a call and asked the owner to join, and the open product request still has no update.",
     "error": null
    }
   },
   {
    "caseNum": "484746982",
    "subject": "Emails triggered by unverified partner",
-   "status": "Call/Meeting Scheduled",
-   "subStatus": "Manually Scheduled",
+   "status": "Working",
+   "subStatus": "In Progress",
    "account": "Akamai Technologies, Inc.",
    "owner": "Hari Pathak",
    "manager": "Jyothirmayee",
@@ -315,13 +315,13 @@
    "sev1Start": "2026-11-18T15:59:32.000+0000",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-19T10:18:34.000+0000",
+   "lastPublicActivity": "2026-11-19T10:25:32.000+0000",
+   "lastModified": "2026-11-19T10:25:41.000+0000",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 1.85,
+   "ageDays": 1.86,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -330,11 +330,11 @@
     "channelCreated": "2026-11-17T13:52:37Z",
     "cicCommander": "Gianlucantonio Mastrogiacomo",
     "cicJoinedAt": "2026-11-19T10:18:31Z",
-    "lastHumanTs": "2026-11-19T10:20:38Z",
-    "lastCicTs": "2026-11-19T10:20:38Z",
+    "lastHumanTs": "2026-11-19T10:27:29Z",
+    "lastCicTs": "2026-11-19T10:27:29Z",
     "humanMsgLast30m": 3,
     "humanMsgLast60m": 3,
-    "humanMsgLast24h": 6,
+    "humanMsgLast24h": 8,
     "participants": [
      "Hari Pathak",
      "Rohit Kala",
@@ -344,7 +344,9 @@
      "Lakshmana Rao Chintala",
      "Shaifali Nagpal",
      "Sinet Chowdhury",
-     "Gianlucantonio Mastrogiacomo"
+     "Gianlucantonio Mastrogiacomo",
+     "Udaya Kumar Reddy Kona",
+     "Shubha Vijayaraghavan"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-19T10:21:59Z",
@@ -354,44 +356,88 @@
     "backlineEngaged": true,
     "recent": [
      {
-      "ts": "2026-11-19T10:20:38Z",
+      "ts": "2026-11-19T10:27:29Z",
       "author": "Gianlucantonio Mastrogiacomo",
       "text": ""
      },
      {
-      "ts": "2026-11-19T10:20:12Z",
-      "author": "Kumar Raja Addepalli",
+      "ts": "2026-11-19T10:25:17Z",
+      "author": "Gianlucantonio Mastrogiacomo",
       "text": ""
      },
      {
-      "ts": "2026-11-19T10:12:25Z",
-      "author": "Hari Pathak",
+      "ts": "2026-11-19T10:20:38Z",
+      "author": "Gianlucantonio Mastrogiacomo",
       "text": ""
      }
     ],
-    "summary": "A CIC commander joined after the re-engagement request, a call was started, and the team is asking to page the product side because the issue is described as business stopping.",
+    "summary": "The CIC commander joined the call and paged the email infrastructure team; the case owner posted a case comment and the issue is still being worked.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "485276459",
+   "subject": "Urgent: Async Apex Limit Extension Request",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Regeneron Healthcare Solutions",
+   "owner": "Saurabh Khandagale",
+   "manager": "Shubha",
+   "created": "2026-11-19T10:23:08.000+0000",
+   "sev1Start": "2026-11-19T10:23:09.000+0000",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-19T10:29:22.000+0000",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.01,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CK58QHTLN",
+    "channelName": "sev1-485276459-regeneron-healthcare-solutions-sig",
+    "channelCreated": "2026-11-19T10:23:15Z",
+    "cicCommander": "Alisha Dias",
+    "cicJoinedAt": "2026-11-19T10:23:38Z",
+    "lastHumanTs": "2026-11-19T10:26:38Z",
+    "lastCicTs": null,
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 1,
+    "participants": [
+     "Shubha Vijayaraghavan",
+     "Saurabh Khandagale",
+     "Alisha Dias",
+     "Shreya Loni",
+     "Ravi Sankar Kota",
+     "Abhijit Rachuri",
+     "Toni Eardley",
+     "Bhuvan Kumar B",
+     "Gowrishankar Suresh Kumar",
+     "Adam Cucurull"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": null,
+    "recent": [
+     {
+      "ts": "2026-11-19T10:26:38Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     }
+    ],
+    "summary": "A new Sev1 channel was opened 10 minutes ago, the swarm and a CIC commander have joined, and support management has assigned the case owner to investigate.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T08:33:28+00:00",
-   "cases": {
-    "485247255": {
-     "m60": 4,
-     "m30": 2,
-     "lastHuman": "2026-11-19T08:18:15Z",
-     "status": "Working"
-    },
-    "484960341": {
-     "m60": 4,
-     "m30": 4,
-     "lastHuman": "2026-11-19T08:31:50Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T08:43:30+00:00",
    "cases": {
@@ -648,6 +694,47 @@
      "m30": 3,
      "lastHuman": "2026-11-19T10:20:38Z",
      "status": "Call/Meeting Scheduled"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19T10:33:54+00:00",
+   "cases": {
+    "485247255": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-19T08:36:55Z",
+     "status": "Solution Provided"
+    },
+    "484960341": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-19T10:00:36Z",
+     "status": "Working"
+    },
+    "484934047": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T09:56:59Z",
+     "status": "Need More Information"
+    },
+    "484833065": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-19T10:30:07Z",
+     "status": "Working"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-19T10:27:29Z",
+     "status": "Working"
+    },
+    "485276459": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-19T10:26:38Z",
+     "status": "Working"
     }
    }
   }
