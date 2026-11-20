@@ -1,685 +1,77 @@
 {
  "meta": {
-  "generated": "2026-11-19T15:53:26+00:00",
+  "generated": "2026-11-20T09:36:36+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 6,
+  "totalCic": 3,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
   {
-   "caseNum": "485325777",
-   "subject": "Genesys login fails when logging into Salesforce. All users impacted.",
-   "status": "Call/Meeting Scheduled",
-   "subStatus": "Manually Scheduled",
-   "account": "TIAA",
-   "owner": "Anjali Agrawal",
-   "manager": "Mirza",
-   "created": "2026-11-19T14:27:29.000+0000",
-   "sev1Start": "2026-11-19T14:27:31.000+0000",
+   "caseNum": "485559211",
+   "subject": "Partner Community Site SubTab site open issue",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Cornerstone OnDemand, Inc.",
+   "owner": "Sai Sankar Padamata Padamata",
+   "manager": "Jyothirmayee",
+   "created": "2026-11-20T08:51:44Z",
+   "sev1Start": "2026-11-20T08:51:46Z",
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-19T14:46:41Z",
+   "lastModified": "2026-11-20T09:25:16Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.06,
+   "ageDays": 0.03,
    "hasBridge": false,
    "slack": {
     "found": true,
-    "channelId": "C0CKD4BP8MS",
-    "channelName": "sev1-485325777-tiaa-sig",
-    "channelCreated": "2026-11-19T14:27:36Z",
-    "cicCommander": "Sudha Rayaprolu",
-    "cicJoinedAt": "2026-11-19T14:28:19Z",
-    "lastHumanTs": "2026-11-19T15:22:52Z",
-    "lastCicTs": "2026-11-19T14:30:23Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 2,
+    "channelId": "C0CK3C9C555",
+    "channelName": "sev1-485559211-cornerstone-ondemand-inc-sig",
+    "channelCreated": "2026-11-20T08:51:51Z",
+    "cicCommander": "Srinivas Vully",
+    "cicJoinedAt": "2026-11-20T08:52:10Z",
+    "lastHumanTs": "2026-11-20T09:11:01Z",
+    "lastCicTs": "2026-11-20T08:52:10Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 4,
+    "humanMsgLast24h": 5,
     "participants": [
-     "Sudha Rayaprolu",
-     "Shubha Vijayaraghavan",
-     "Prudhvi Donempudi",
-     "Mayara Vilas Boas",
+     "Jyothirmayee Ramineni",
+     "Srinivas Vully",
+     "Sai Sankar Padamata Padamata",
      "Shreya Loni",
-     "Michael Dexter",
-     "Patrick Drewer",
-     "Deepika Y J",
-     "Anjali Agrawal"
+     "Sarah Parise",
+     "Francisco Jesus Gardu\u00f1o",
+     "David Do"
     ],
     "bridgeMentioned": false,
     "lastBridgeTs": null,
-    "customerUpdateGiven": false,
+    "customerUpdateGiven": null,
     "nextStepOrEtaStated": false,
     "csmPresent": true,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-19T15:22:52Z",
-      "author": "Anjali Agrawal",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:30:23Z",
-      "author": "Sudha Rayaprolu",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:29:50Z",
-      "author": "Shubha Vijayaraghavan",
-      "text": ""
-     }
-    ],
-    "summary": "The owner said the Genesys team is checking the customer's configuration, as the issue appears to come from the Genesys package. The CIC commander's request for the impact summary is still unanswered.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "485314131",
-   "subject": "Record Triggered Flow is not working everytime",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Trans Union LLC",
-   "owner": "Saurabh Khandagale",
-   "manager": "Shubha",
-   "created": "2026-11-19T13:29:34.000+0000",
-   "sev1Start": "2026-11-19T13:29:35.000+0000",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-19T15:22:37Z",
-   "lastModified": "2026-11-19T15:49:25Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.1,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CJTDLTP6K",
-    "channelName": "sev1-485314131-trans-union-llc-sig",
-    "channelCreated": "2026-11-19T13:29:40Z",
-    "cicCommander": "David Ryan",
-    "cicJoinedAt": "2026-11-19T13:30:55Z",
-    "lastHumanTs": "2026-11-19T15:52:11Z",
-    "lastCicTs": "2026-11-19T15:52:11Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 15,
-    "participants": [
-     "David Ryan",
-     "Pooja Bante",
-     "Mohamed Javith K",
-     "Saurabh Khandagale",
-     "Donempudi Prudhvi",
-     "Mahender Bachali",
-     "Shubha Vijayaraghavan"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-19T14:39:42Z",
-    "customerUpdateGiven": false,
-    "nextStepOrEtaStated": true,
-    "csmPresent": false,
     "backlineEngaged": false,
     "recent": [
      {
-      "ts": "2026-11-19T15:52:11Z",
-      "author": "David Ryan",
+      "ts": "2026-11-20T09:11:01Z",
+      "author": "Sai Sankar Padamata Padamata",
       "text": ""
      },
      {
-      "ts": "2026-11-19T15:51:54Z",
-      "author": "David Ryan",
+      "ts": "2026-11-20T08:55:20Z",
+      "author": "Jyothirmayee Ramineni",
       "text": ""
      },
      {
-      "ts": "2026-11-19T14:59:09Z",
-      "author": "David Ryan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:47:09Z",
-      "author": "David Ryan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:40:00Z",
-      "author": "David Ryan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:39:42Z",
-      "author": "Pooja Bante",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:34:13Z",
-      "author": "Mohamed Javith K",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:31:54Z",
-      "author": "David Ryan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:21:08Z",
-      "author": "David Ryan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:20:20Z",
-      "author": "David Ryan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:20:01Z",
-      "author": "Pooja Bante",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:18:52Z",
-      "author": "David Ryan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:16:50Z",
-      "author": "Pooja Bante",
+      "ts": "2026-11-20T08:52:10Z",
+      "author": "Srinivas Vully",
       "text": ""
      }
     ],
-    "summary": "The case was handed to the new owner, who joined the call and is comparing server logs for successful and failed records. The CIC commander dropped off for another call and asked to be told if CIC is needed.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "484960341",
-   "subject": "Issue with flow execution",
-   "status": "Working",
-   "subStatus": "Waiting for TMP",
-   "account": "Williams-Sonoma, Inc.",
-   "owner": "Gaurang Joshi",
-   "manager": "Sai Vikram",
-   "created": "2026-11-18T07:45:37.000+0000",
-   "sev1Start": "2026-11-18T07:45:39.000+0000",
-   "cicFlag": true,
-   "cicSubstatus": "Customer - Active Troubleshooting",
-   "lastPublicActivity": "2026-11-18T07:48:00Z",
-   "lastModified": "2026-11-19T15:42:07Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 1.34,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CJLSV75U5",
-    "channelName": "sev1-484960341-williams-sonoma-inc-sig",
-    "channelCreated": "2026-11-18T07:45:44Z",
-    "cicCommander": "Jess Lane",
-    "cicJoinedAt": "2026-11-19T15:04:31Z",
-    "lastHumanTs": "2026-11-19T15:50:05Z",
-    "lastCicTs": "2026-11-19T15:50:05Z",
-    "humanMsgLast30m": 4,
-    "humanMsgLast60m": 6,
-    "humanMsgLast24h": 49,
-    "participants": [
-     "Vishnu Nambiar",
-     "Gaurang Joshi",
-     "Rahul Tiwari",
-     "Sai Vikram Kinnera",
-     "Vamsi Krishna Settipalli",
-     "Fernanda Granado",
-     "David Ryan",
-     "Gowrisankar Shanmugasundaram",
-     "Tara Peyerl",
-     "Rick Gyan",
-     "Jess Lane",
-     "Swetha Maddali",
-     "Apurva Shruti Makuluri",
-     "Ravindra Nayak",
-     "Jiwan Prakash Choudhary",
-     "Harshvardhan Chauhan",
-     "Michael Cartwright",
-     "Reddy Vikas Mallakunta",
-     "Alisha Dias",
-     "Karen Nash-Marchand",
-     "Shradha Kohli",
-     "Madhurima Juyal"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-19T14:42:08Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-19T15:50:05Z",
-      "author": "Jess Lane",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T15:44:39Z",
-      "author": "Gaurang Joshi",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T15:22:27Z",
-      "author": "Gaurang Joshi",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T15:20:13Z",
-      "author": "Jess Lane",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T15:04:31Z",
-      "author": "Jess Lane",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:57:56Z",
-      "author": "Gaurang Joshi",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:45:22Z",
-      "author": "Vishnu Nambiar",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:42:08Z",
-      "author": "Fernanda Granado",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:37:22Z",
-      "author": "Vishnu Nambiar",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:37:19Z",
-      "author": "Vishnu Nambiar",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:20:39Z",
-      "author": "Fernanda Granado",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:49:08Z",
-      "author": "Vishnu Nambiar",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:47:33Z",
-      "author": "Gaurang Joshi",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:46:53Z",
-      "author": "Vishnu Nambiar",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:21:37Z",
-      "author": "Vishnu Nambiar",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T12:56:50Z",
-      "author": "Rahul Tiwari",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T12:51:34Z",
-      "author": "Gaurang Joshi",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T12:50:47Z",
-      "author": "Vishnu Nambiar",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T12:36:03Z",
-      "author": "Vishnu Nambiar",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T11:36:55Z",
-      "author": "Vishnu Nambiar",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T10:51:50Z",
-      "author": "Gaurang Joshi",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T10:00:36Z",
-      "author": "Gaurang Joshi",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T09:38:31Z",
-      "author": "Gaurang Joshi",
-      "text": ""
-     }
-    ],
-    "summary": "The CIC commander reported the issue now looks to be working and the customer confirmed; the owner had a call with the customer, who is fine for now, and will post a summary comment shortly.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "484833065",
-   "subject": "Bulk jobs are taking longer than usual and data is not sent to data lake in AceProd",
-   "status": "Working",
-   "subStatus": "Manually Scheduled",
-   "account": "Health Care Service Corporation",
-   "owner": "Lokesh Verma",
-   "manager": "Rohit",
-   "created": "2026-11-17T21:12:30.000+0000",
-   "sev1Start": "2026-11-18T20:13:01.000+0000",
-   "cicFlag": true,
-   "cicSubstatus": "T&P - Waiting on Bug Fix",
-   "lastPublicActivity": "2026-11-19T15:51:28Z",
-   "lastModified": "2026-11-19T15:51:30Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 1.78,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CK0FUD134",
-    "channelName": "sev1-484833065-health-care-service-corporation-sig",
-    "channelCreated": "2026-11-18T20:13:05Z",
-    "cicCommander": "Sonia Notani Notani",
-    "cicJoinedAt": "2026-11-19T10:28:19Z",
-    "lastHumanTs": "2026-11-19T15:28:01Z",
-    "lastCicTs": "2026-11-19T15:18:19Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 3,
-    "humanMsgLast24h": 48,
-    "participants": [
-     "Sindhuja Vanamala",
-     "Sheeldarshi Shakya",
-     "Fernanda Granado",
-     "Kunal Khulbe",
-     "Sai Venkata Sathyavarapu",
-     "Priyam Dutta",
-     "Arvind Kumar Attri",
-     "Usha Kiran Surapaneni",
-     "Animesh Singh",
-     "Varun Khanna",
-     "Harshvardhan Chauhan",
-     "Lokesh Verma",
-     "Rohit Kala",
-     "Jagadeesh Adaveni",
-     "Ritu Dwivedi",
-     "Shubha Vijayaraghavan",
-     "Sonia Notani Notani",
-     "David Ryan",
-     "Georgina Dorca S\u00e1ez",
-     "Lincoln Blowe Jr",
-     "Akanksh Padmanabha Belchada"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-19T14:04:33Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": null,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-19T15:28:01Z",
-      "author": "Rohit Kala",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T15:18:19Z",
-      "author": "Sonia Notani Notani",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T15:17:35Z",
-      "author": "Akanksh Padmanabha Belchada",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T15:13:12Z",
-      "author": "Shubha Vijayaraghavan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:04:33Z",
-      "author": "Sonia Notani Notani",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:04:02Z",
-      "author": "Georgina Dorca S\u00e1ez",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:03:30Z",
-      "author": "Georgina Dorca S\u00e1ez",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:01:23Z",
-      "author": "Georgina Dorca S\u00e1ez",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:01:12Z",
-      "author": "Georgina Dorca S\u00e1ez",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T14:01:01Z",
-      "author": "Georgina Dorca S\u00e1ez",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:31:42Z",
-      "author": "Sonia Notani Notani",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:25:00Z",
-      "author": "Sonia Notani Notani",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:21:05Z",
-      "author": "Sonia Notani Notani",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:21:04Z",
-      "author": "Shubha Vijayaraghavan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:20:27Z",
-      "author": "Shubha Vijayaraghavan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:15:23Z",
-      "author": "Sonia Notani Notani",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:14:01Z",
-      "author": "Shubha Vijayaraghavan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:08:06Z",
-      "author": "Shubha Vijayaraghavan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:08:00Z",
-      "author": "Lokesh Verma",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T12:54:58Z",
-      "author": "Sonia Notani Notani",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T12:41:29Z",
-      "author": "Sonia Notani Notani",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T12:34:41Z",
-      "author": "Shubha Vijayaraghavan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T12:32:47Z",
-      "author": "Sonia Notani Notani",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T12:18:57Z",
-      "author": "Rohit Kala",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T12:18:07Z",
-      "author": "Sonia Notani Notani",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T11:59:14Z",
-      "author": "Lokesh Verma",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T11:56:26Z",
-      "author": "Shubha Vijayaraghavan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T10:36:26Z",
-      "author": "Sonia Notani Notani",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T10:30:07Z",
-      "author": "Shubha Vijayaraghavan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T10:29:27Z",
-      "author": "Sonia Notani Notani",
-      "text": ""
-     }
-    ],
-    "summary": "The CIC commander posted a bridge summary: an unoptimised custom flow is causing full table scans and high CPU; the customer is seeking approval to roll back their flow. Engineering is finding the right database team to reassign the investigation, and the owner is to raise the business impact and severity on the investigation record.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "484746982",
-   "subject": "Emails triggered by unverified partner",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Akamai Technologies, Inc.",
-   "owner": "Hari Pathak",
-   "manager": "Jyothirmayee",
-   "created": "2026-11-17T13:52:30.000+0000",
-   "sev1Start": "2026-11-18T15:59:32.000+0000",
-   "cicFlag": true,
-   "cicSubstatus": "T&P - Waiting for Resolution",
-   "lastPublicActivity": "2026-11-19T10:25:32.000+0000",
-   "lastModified": "2026-11-19T15:12:49Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": true,
-   "ageDays": 2.08,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CJB7NPQE9",
-    "channelName": "sev1-484746982-akamai-technologies-inc-sig",
-    "channelCreated": "2026-11-17T13:52:37Z",
-    "cicCommander": "Bharat Karira",
-    "cicJoinedAt": "2026-11-19T13:57:05Z",
-    "lastHumanTs": "2026-11-19T13:56:30Z",
-    "lastCicTs": "2026-11-19T13:56:30Z",
-    "humanMsgLast30m": 3,
-    "humanMsgLast60m": 3,
-    "humanMsgLast24h": 9,
-    "participants": [
-     "Hari Pathak",
-     "Rohit Kala",
-     "Ravi Sankar Kota",
-     "Kumar Raja Addepalli",
-     "Kranti Bharath Tadipatri",
-     "Lakshmana Rao Chintala",
-     "Shaifali Nagpal",
-     "Sinet Chowdhury",
-     "Gianlucantonio Mastrogiacomo",
-     "Udaya Kumar Reddy Kona",
-     "Shubha Vijayaraghavan",
-     "Bharat Karira"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-19T10:21:59Z",
-    "customerUpdateGiven": null,
-    "nextStepOrEtaStated": true,
-    "csmPresent": null,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-19T13:56:30Z",
-      "author": "Bharat Karira",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:52:06Z",
-      "author": "Gianlucantonio Mastrogiacomo",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T12:32:29Z",
-      "author": "Gianlucantonio Mastrogiacomo",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T11:23:02Z",
-      "author": "Gianlucantonio Mastrogiacomo",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T10:27:29Z",
-      "author": "Gianlucantonio Mastrogiacomo",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T10:25:17Z",
-      "author": "Gianlucantonio Mastrogiacomo",
-      "text": ""
-     }
-    ],
-    "summary": "Bharat Karira took over from the outgoing CIC manager as the AMER point of contact. Support is still completing the partner email workaround, with no date set.",
+    "summary": "New case: Partner Community site sub-tab issue. Owner initiated a bridge; customer didn't join. Waiting for customer to share availability.",
     "error": null
    }
   },
@@ -691,155 +83,148 @@
    "account": "JEUNE AFRIQUE MEDIA GROUP",
    "owner": "Sai Sankar Padamata Padamata",
    "manager": "Shubha",
-   "created": "2026-11-18T09:21:38.000+0000",
-   "sev1Start": "2026-11-18T09:21:40.000+0000",
+   "created": "2026-11-18T09:21:38Z",
+   "sev1Start": "2026-11-18T09:21:40Z",
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-19T15:17:46Z",
+   "lastModified": "2026-11-20T09:16:51Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.27,
+   "ageDays": 2.01,
    "hasBridge": false,
    "slack": {
     "found": true,
     "channelId": "C0CJV3C1ANM",
     "channelName": "sev1-484979598-jeune-afrique-media-group-sig",
-    "channelCreated": "2026-11-18T09:21:44Z",
-    "cicCommander": "Madhurima Juyal",
-    "cicJoinedAt": "2026-11-19T14:35:59Z",
-    "lastHumanTs": "2026-11-19T15:44:46Z",
-    "lastCicTs": "2026-11-19T14:48:43Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 7,
+    "channelCreated": "2026-11-19T03:47:05Z",
+    "cicCommander": "Jens Geschwandtner",
+    "cicJoinedAt": "2026-11-20T07:08:31Z",
+    "lastHumanTs": "2026-11-20T08:52:08Z",
+    "lastCicTs": "2026-11-20T07:08:31Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 16,
     "participants": [
-     "Jens Geschwandtner",
-     "Gianlucantonio Mastrogiacomo",
      "Sai Sankar Padamata Padamata",
-     "Sai Vikram Kinnera",
-     "Adeline Gaudefroy",
-     "Gonoro Poinssot",
-     "Madhurima Juyal"
+     "Jyothirmayee Ramineni",
+     "Jens Geschwandtner",
+     "Laura Taylor (APAC)",
+     "Madhurima Juyal",
+     "Adeline Gaudefroy"
     ],
     "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-18T10:20:50Z",
-    "customerUpdateGiven": true,
+    "lastBridgeTs": "2026-11-20T07:25:00Z",
+    "customerUpdateGiven": null,
     "nextStepOrEtaStated": true,
-    "csmPresent": null,
-    "backlineEngaged": null,
+    "csmPresent": true,
+    "backlineEngaged": false,
     "recent": [
      {
-      "ts": "2026-11-19T15:44:46Z",
+      "ts": "2026-11-20T08:52:08Z",
       "author": "Sai Sankar Padamata Padamata",
       "text": ""
      },
      {
-      "ts": "2026-11-19T14:48:43Z",
-      "author": "Madhurima Juyal",
+      "ts": "2026-11-20T08:52:26Z",
+      "author": "Jyothirmayee Ramineni",
       "text": ""
      },
      {
-      "ts": "2026-11-19T14:16:51Z",
+      "ts": "2026-11-20T07:08:31Z",
       "author": "Jens Geschwandtner",
       "text": ""
      },
      {
-      "ts": "2026-11-19T13:36:30Z",
-      "author": "Sai Sankar Padamata Padamata",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:34:43Z",
-      "author": "Adeline Gaudefroy",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:13:01Z",
-      "author": "Sai Sankar Padamata Padamata",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:08:20Z",
-      "author": "Jens Geschwandtner",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-19T13:03:26Z",
-      "author": "Sai Sankar Padamata Padamata",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-18T14:03:30Z",
-      "author": "Gianlucantonio Mastrogiacomo",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-18T14:00:24Z",
-      "author": "Sai Sankar Padamata Padamata",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-18T13:54:09Z",
-      "author": "Gianlucantonio Mastrogiacomo",
+      "ts": "2026-11-20T05:45:00Z",
+      "author": "Laura Taylor (APAC)",
       "text": ""
      }
     ],
-    "summary": "The CIC commander posted a case summary: invoicing is blocked because invoices are not showing through the integration, customer temperature is warm, and no deadline has been stated.",
+    "summary": "Deleted certificate case \u2014 third party confirmed no Salesforce cert used. Meeting with customer scheduled for 4:30 PM Paris time today. Waiting for that troubleshooting session.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "480445853",
+   "subject": "Slack & Salesforce Swarming Integration: Action buttons unresponsive in Slack Sandbox",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Hewlett Packard Enterprise Company",
+   "owner": "Neha Mishra",
+   "manager": "Jyothirmayee",
+   "created": "2026-11-04T13:19:11Z",
+   "sev1Start": "2026-11-04T13:19:12Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": "2026-11-17T15:41:14Z",
+   "lastModified": "2026-11-20T09:27:23Z",
+   "activeSwarm": true,
+   "isEscalated": true,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 15.84,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CECUKUBGF",
+    "channelName": "sev1-480445853-hewlett-packard-enterprise-company-sig",
+    "channelCreated": "2026-11-04T07:49:12Z",
+    "cicCommander": "Raj Lakshman",
+    "cicJoinedAt": "2026-11-20T08:53:26Z",
+    "lastHumanTs": "2026-11-20T09:31:26Z",
+    "lastCicTs": "2026-11-20T08:53:26Z",
+    "humanMsgLast30m": 3,
+    "humanMsgLast60m": 8,
+    "humanMsgLast24h": 28,
+    "participants": [
+     "Neha Mishra",
+     "Raj Lakshman",
+     "Maninder Singh Mistry",
+     "Sai Vikram Kinnera",
+     "Jyothirmayee Ramineni",
+     "Arvind Kumar Attri",
+     "Poorna Chander Chiliveri",
+     "Syamala Mokrala",
+     "RAJASHREE DAS",
+     "Hanain Hafeez"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-20T07:02:45Z",
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": true,
+    "recent": [
+     {
+      "ts": "2026-11-20T09:31:26Z",
+      "author": "Neha Mishra",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T08:48:34Z",
+      "author": "Sai Vikram Kinnera",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T08:27:23Z",
+      "author": "Neha Mishra",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T08:53:26Z",
+      "author": "Raj Lakshman",
+      "text": ""
+     }
+    ],
+    "summary": "HPE Slack/Salesforce swarming integration broken \u2014 go-live is tomorrow (Nov 21). T&P team paged; fix requires EVP approval from AMER leadership (Chelsea Beerse). Customer requesting call. Waiting on AMER hour approvals.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T14:03:23+00:00",
-   "cases": {
-    "485299301": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T12:42:47Z",
-     "status": "Working"
-    },
-    "475310697": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:42:00Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T13:49:08Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:01:17Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:01:23Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T13:56:30Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:36:30Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T14:13:25+00:00",
    "cases": {
@@ -1390,6 +775,29 @@
      "m30": 0,
      "lastHuman": "2026-11-19T15:44:46Z",
      "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-20T09:36:36+00:00",
+   "cases": {
+    "485559211": {
+     "m60": 4,
+     "m30": 1,
+     "lastHuman": "2026-11-20T09:11:01Z",
+     "status": "Working"
+    },
+    "484979598": {
+     "m60": 2,
+     "m30": 1,
+     "lastHuman": "2026-11-20T08:52:08Z",
+     "status": "Need More Information"
+    },
+    "480445853": {
+     "m60": 8,
+     "m30": 3,
+     "lastHuman": "2026-11-20T09:31:26Z",
+     "status": "Working"
     }
    }
   }
