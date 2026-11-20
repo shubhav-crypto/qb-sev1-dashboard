@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-20T10:22:20+00:00",
+  "generated": "2026-11-20T10:56:08+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 4,
+  "totalCic": 6,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -247,7 +247,7 @@
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 15.88,
+   "ageDays": 15.89,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -304,168 +304,151 @@
     "summary": "HPE Slack/Salesforce swarming integration broken \u2014 go-live is tomorrow (Nov 21). T&P team paged; fix requires EVP approval from AMER leadership (Chelsea Beerse). Customer requesting call. Waiting on AMER hour approvals.",
     "error": null
    }
+  },
+  {
+   "caseNum": "485539348",
+   "subject": "Facing error while setting agentforce Voice setup in production org and also not able to create a data library",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Trimble Illuminate",
+   "owner": "Gaurang Joshi",
+   "manager": "Sai Vikram",
+   "created": "2026-11-20T07:18:27Z",
+   "sev1Start": "2026-11-20T07:18:27Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-20T10:31:37Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.13,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CKG31809L",
+    "channelName": "sev1-485539348-trimble-illuminate-sig",
+    "channelCreated": "2026-11-20T07:18:27Z",
+    "cicCommander": "Tanu Agarwal",
+    "cicJoinedAt": "2026-11-20T07:18:49Z",
+    "lastHumanTs": "2026-11-20T10:31:10Z",
+    "lastCicTs": "2026-11-20T07:18:49Z",
+    "humanMsgLast30m": 7,
+    "humanMsgLast60m": 7,
+    "humanMsgLast24h": 15,
+    "participants": [
+     "Tanu Agarwal",
+     "Gaurang Joshi",
+     "Rohit Kala",
+     "Jyothirmayee Ramineni",
+     "Nagapavan Kumar Mulinti",
+     "Pranav Prasun",
+     "Subhasree Kasibhotla",
+     "David Ryan",
+     "Gopi Krishna Bejawada",
+     "Nagesh Vagele",
+     "Akhil John"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-20T10:14:36Z",
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": true,
+    "recent": [
+     {
+      "ts": "2026-11-20T10:31:10Z",
+      "author": "Tanu Agarwal",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T10:15:10Z",
+      "author": "Subhasree Kasibhotla",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T10:14:36Z",
+      "author": "Gaurang Joshi",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T10:14:19Z",
+      "author": "Tanu Agarwal",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T10:12:51Z",
+      "author": "Nagapavan Kumar Mulinti",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T10:11:06Z",
+      "author": "Gaurang Joshi",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T10:08:50Z",
+      "author": "Rohit Kala",
+      "text": ""
+     }
+    ],
+    "summary": "Trimble Illuminate: Agentforce Voice setup error and data library creation blocked. Active EMEA CIC (Tanu Agarwal). Backline team (Gopi, David, Nagesh, Akhil) engaged. Google Meet bridge shared. Customer call at 4:10 PM IST. Voice lease entitlement issue identified.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "484691943",
+   "subject": "Recurring Delays in Voice Call Einstein Conversation Insights Generation",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Air India Limited",
+   "owner": "Nagapavan Kumar Mulinti",
+   "manager": "Nikhil",
+   "created": "2026-11-17T09:19:36Z",
+   "sev1Start": "2026-11-20T10:30:38Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-20T10:31:33Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 3.05,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CKMFKV67K",
+    "channelName": "sev1-484691943-air-india-limited-sig",
+    "channelCreated": "2026-11-20T10:30:45Z",
+    "cicCommander": null,
+    "cicJoinedAt": null,
+    "lastHumanTs": null,
+    "lastCicTs": null,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
+    "humanMsgLast24h": 0,
+    "participants": [
+     "Shreya Loni",
+     "Prateek Sharma",
+     "Sanigdha Bhutani",
+     "Akhil Mehra",
+     "Nagapavan Kumar Mulinti"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [],
+    "summary": "Fresh channel created at 16:00 IST. Air India Einstein Conversation Insights delay \u2014 newly escalated to Sev1/CIC this hour. No CIC commander assigned yet. No human conversation started.",
+    "error": null
+   }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T15:03:28+00:00",
-   "cases": {
-    "485325777": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:30:23Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "485314131": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:59:09Z",
-     "status": "Working"
-    },
-    "485299301": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T14:08:51Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T14:57:56Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:01:17Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:04:33Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T13:56:30Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:48:43Z",
-     "status": "Need More Information"
-    }
-   }
-  },
-  {
-   "ts": "2026-11-19T15:13:29+00:00",
-   "cases": {
-    "485325777": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:30:23Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "485314131": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:59:09Z",
-     "status": "Working"
-    },
-    "485299301": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T14:08:51Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T15:04:31Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:01:17Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T15:13:12Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T13:56:30Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:48:43Z",
-     "status": "Need More Information"
-    }
-   }
-  },
-  {
-   "ts": "2026-11-19T15:23:30+00:00",
-   "cases": {
-    "485325777": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T15:22:52Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "485314131": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:59:09Z",
-     "status": "Working"
-    },
-    "485299301": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T14:08:51Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T15:22:27Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:01:17Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T15:18:19Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T13:56:30Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:48:43Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T15:34:22+00:00",
    "cases": {
@@ -753,6 +736,105 @@
      "m60": 8,
      "m30": 3,
      "lastHuman": "2026-11-20T09:31:26Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-20T10:54:39+00:00",
+   "cases": {
+    "485571535": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-20T09:53:26Z",
+     "status": "Need More Information"
+    },
+    "485559211": {
+     "m60": 4,
+     "m30": 1,
+     "lastHuman": "2026-11-20T09:11:01Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "484979598": {
+     "m60": 3,
+     "m30": 2,
+     "lastHuman": "2026-11-20T10:04:46Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "480445853": {
+     "m60": 8,
+     "m30": 3,
+     "lastHuman": "2026-11-20T09:31:26Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-20T10:54:50+00:00",
+   "cases": {
+    "485571535": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-20T09:53:26Z",
+     "status": "Need More Information"
+    },
+    "485559211": {
+     "m60": 4,
+     "m30": 1,
+     "lastHuman": "2026-11-20T09:11:01Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "484979598": {
+     "m60": 3,
+     "m30": 2,
+     "lastHuman": "2026-11-20T10:04:46Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "480445853": {
+     "m60": 8,
+     "m30": 3,
+     "lastHuman": "2026-11-20T09:31:26Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-20T10:56:08+00:00",
+   "cases": {
+    "485571535": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-20T09:53:26Z",
+     "status": "Need More Information"
+    },
+    "485559211": {
+     "m60": 4,
+     "m30": 1,
+     "lastHuman": "2026-11-20T09:11:01Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "484979598": {
+     "m60": 3,
+     "m30": 2,
+     "lastHuman": "2026-11-20T10:04:46Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "480445853": {
+     "m60": 8,
+     "m30": 3,
+     "lastHuman": "2026-11-20T09:31:26Z",
+     "status": "Working"
+    },
+    "485539348": {
+     "m60": 7,
+     "m30": 7,
+     "lastHuman": "2026-11-20T10:31:10Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": null,
      "status": "Working"
     }
    }
