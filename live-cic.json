@@ -1,17 +1,87 @@
 {
  "meta": {
-  "generated": "2026-11-20T12:40:25+00:00",
+  "generated": "2026-11-20T13:52:18+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 8,
+  "totalCic": 9,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
   {
+   "caseNum": "485606161",
+   "subject": "QA Refresh looks Stuck and not showing progress",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
+   "account": "Integrated Decisions and Systems, Inc.",
+   "owner": "Saurabh Khandagale",
+   "manager": "Jyothirmayee",
+   "created": "2026-11-20T12:38:17Z",
+   "sev1Start": "2026-11-20T12:51:08Z",
+   "cicFlag": true,
+   "cicSubstatus": "Support - Internal Troubleshooting",
+   "lastPublicActivity": "2026-11-20T12:56:45Z",
+   "lastModified": "2026-11-20T13:24:03Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": true,
+   "serviceRestored": false,
+   "ageDays": 0.04,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CLF1HQ2CQ",
+    "channelName": "sev1-485606161-integrated-decisions-and-systems-inc-sig",
+    "channelCreated": "2026-11-20T12:51:13Z",
+    "cicCommander": "Jens Geschwandtner",
+    "cicJoinedAt": "2026-11-20T12:51:42Z",
+    "lastHumanTs": "2026-11-20T13:21:43Z",
+    "lastCicTs": "2026-11-20T13:15:51Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 5,
+    "humanMsgLast24h": 8,
+    "participants": [
+     "Jens Geschwandtner",
+     "Saurabh Khandagale",
+     "Jyothirmayee Ramineni",
+     "Ravi Sankar Kota",
+     "David Ryan",
+     "Casey Carpenter",
+     "Parag Vyas",
+     "Kelly Victor",
+     "Sajal Shrivastava"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-20T13:04:10Z",
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-20T13:21:43Z",
+      "author": "Jens Geschwandtner",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T13:15:36Z",
+      "author": "Saurabh Khandagale",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T13:15:51Z",
+      "author": "Jens Geschwandtner",
+      "text": ""
+     }
+    ],
+    "summary": "New Red Account (IDSI): QA Refresh stuck 6+ hours, 20\u201330 users blocked. CIC Jens Geschwandtner EMEA. Customer bridge open (Saurabh). CIC summary posted: Saurabh reviewing backend logs, next step update via case comments.",
+    "error": null
+   }
+  },
+  {
    "caseNum": "485601827",
    "subject": "Messaging session not Ending Promptly when human agent ends the chat",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Call/Meeting Scheduled",
+   "subStatus": "Manually Scheduled",
    "account": "L'Oreal USA S/D, Inc.",
    "owner": "Prateek Pannala",
    "manager": "Jyothirmayee",
@@ -20,12 +90,12 @@
    "cicFlag": true,
    "cicSubstatus": "Initial Impact Assessment",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-20T12:22:56Z",
+   "lastModified": "2026-11-20T12:50:20Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.01,
+   "ageDays": 0.05,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -36,8 +106,8 @@
     "cicJoinedAt": "2026-11-20T12:16:53Z",
     "lastHumanTs": "2026-11-20T12:21:41Z",
     "lastCicTs": "2026-11-20T12:17:40Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 2,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 4,
     "participants": [
      "Dorin Fazli",
@@ -71,15 +141,15 @@
       "text": ""
      }
     ],
-    "summary": "New Red Account (L'Oreal): Messaging session not ending on agent hangup. CIC Dorin Fazli EMEA joined. Owner reassigned Akhila Kandangath\u2192Prateek Pannala. No customer bridge yet \u2014 initial impact assessment underway.",
+    "summary": "L'Oreal Red Account: Messaging session not ending. Status moved to Call/Meeting Scheduled. Owner Prateek Pannala. CIC Dorin Fazli EMEA. No bridge yet \u2014 quiet ~25 min.",
     "error": null
    }
   },
   {
    "caseNum": "485571535",
    "subject": "Multiple interface reporting slowness & timeout error",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Solution Provided",
+   "subStatus": "Solution Provided",
    "account": "GE Precision Healthcare LLC",
    "owner": "Lokesh Verma",
    "manager": "Jyothirmayee",
@@ -88,12 +158,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-20T11:46:55Z",
+   "lastModified": "2026-11-20T13:28:45Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.11,
+   "ageDays": 0.15,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -105,7 +175,7 @@
     "lastHumanTs": "2026-11-20T12:10:10Z",
     "lastCicTs": "2026-11-20T11:27:49Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 2,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 15,
     "participants": [
      "Lokesh Verma",
@@ -140,7 +210,7 @@
       "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare: Integration timeout \u2014 unoptimised query root cause identified. Customer escalated to CSMs at 17:40 (no resolution yet). Active Google Meet bridge. CIC summary posted 16:27 IST. Customer updating case with BI details.",
+    "summary": "GE Precision Healthcare: Status now Solution Provided \u2014 query optimization solution delivered. Customer escalated to CSMs at 17:40. Active bridge. Customer to confirm solution acceptance.",
     "error": null
    }
   },
@@ -157,12 +227,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-20T11:55:45Z",
+   "lastModified": "2026-11-20T13:30:15Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.15,
+   "ageDays": 0.19,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -208,7 +278,7 @@
       "text": ""
      }
     ],
-    "summary": "Cornerstone: Partner Community sub-tab issue. Srinivas Vully (CIC EMEA) posted BI \u2014 deployment deadline next Thursday. Customer didn't join initial bridge; Sai Sankar waiting for customer availability. Quiet for ~3h.",
+    "summary": "Cornerstone: Partner Community sub-tab issue. Deployment deadline next Thursday. Customer hasn't rejoined bridge. Waiting on customer availability. Quiet ~4.5h.",
     "error": null
    }
   },
@@ -223,14 +293,14 @@
    "created": "2026-11-20T07:18:27Z",
    "sev1Start": "2026-11-20T07:18:28Z",
    "cicFlag": true,
-   "cicSubstatus": null,
+   "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-20T12:16:25Z",
+   "lastModified": "2026-11-20T13:04:20Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.22,
+   "ageDays": 0.26,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -283,7 +353,7 @@
       "text": ""
      }
     ],
-    "summary": "Trimble: Agentforce Voice setup errors. Pranav routed to SCV queue; EMEA SCV engineer being sourced (Gopi, David Ryan, Nagesh, Akhil engaged). Customer available for call. Tanu Agarwal (CIC EMEA) driving. New owner Subhasree Kasibhotla.",
+    "summary": "Trimble: Agentforce Voice setup errors. cicSubstatus moved to Support-Internal Troubleshooting. EMEA SCV engineer being sourced. Customer available for call. Quiet ~4.5h.",
     "error": null
    }
   },
@@ -300,12 +370,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-20T11:55:45Z",
+   "lastModified": "2026-11-20T13:30:15Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 2.13,
+   "ageDays": 2.17,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -314,11 +384,11 @@
     "channelCreated": "2026-11-19T03:47:05Z",
     "cicCommander": "Jens Geschwandtner",
     "cicJoinedAt": "2026-11-20T07:08:31Z",
-    "lastHumanTs": "2026-11-20T09:45:49Z",
+    "lastHumanTs": "2026-11-20T13:29:41Z",
     "lastCicTs": "2026-11-20T07:08:31Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 12,
+    "humanMsgLast30m": 4,
+    "humanMsgLast60m": 6,
+    "humanMsgLast24h": 18,
     "participants": [
      "Sai Sankar Padamata Padamata",
      "Jyothirmayee Ramineni",
@@ -334,22 +404,27 @@
     "backlineEngaged": false,
     "recent": [
      {
-      "ts": "2026-11-20T09:45:49Z",
+      "ts": "2026-11-20T13:29:41Z",
       "author": "Sai Sankar Padamata Padamata",
       "text": ""
      },
      {
-      "ts": "2026-11-20T09:18:58Z",
+      "ts": "2026-11-20T13:26:38Z",
       "author": "Adeline Gaudefroy",
       "text": ""
      },
      {
-      "ts": "2026-11-20T07:08:31Z",
-      "author": "Jens Geschwandtner",
+      "ts": "2026-11-20T13:20:32Z",
+      "author": "Sai Sankar Padamata Padamata",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T13:15:02Z",
+      "author": "Sai Sankar Padamata Padamata",
       "text": ""
      }
     ],
-    "summary": "Jeune Afrique: Deleted certificate. CSM Adeline Gaudefroy requested API call investigation (Sage\u2194SalesCloud). Meet bridge scheduled 9\u20139:30 PM IST tonight for troubleshooting. Quiet until then.",
+    "summary": "Jeune Afrique: Certificate issue mostly resolved. Active discussion to close this Sev1 and open new case (485612440) for Sage API integration issue. Customer declined meeting invite. Adeline created clone case. Awaiting Jyothirmayee decision on closure.",
     "error": null
    }
   },
@@ -366,12 +441,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-20T12:31:46Z",
+   "lastModified": "2026-11-20T13:25:37Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 2.94,
+   "ageDays": 2.98,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -382,8 +457,8 @@
     "cicJoinedAt": "2026-11-20T11:09:11Z",
     "lastHumanTs": "2026-11-20T12:06:02Z",
     "lastCicTs": "2026-11-20T12:06:02Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 3,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 10,
     "participants": [
      "Myles Slevin",
@@ -415,7 +490,7 @@
       "text": ""
      }
     ],
-    "summary": "Akamai: Option 3 chosen \u2014 use verified OWEA instead of unverified community users. Waiting Ron Kimble (AMER) approval. Myles Slevin (CIC EMEA) driving. Email Infra team awaited. Do not share approval/timing with customer yet.",
+    "summary": "Akamai: Option 3 (use verified OWEA) chosen. Waiting Ron Kimble (AMER) approval. Myles Slevin CIC EMEA. Email Infra team awaited. Do not share approval/timing with customer yet. Quiet ~1h.",
     "error": null
    }
   },
@@ -430,14 +505,14 @@
    "created": "2026-11-17T09:19:36Z",
    "sev1Start": "2026-11-20T10:30:38Z",
    "cicFlag": true,
-   "cicSubstatus": null,
+   "cicSubstatus": "T&P - Waiting on Bug Fix",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-20T11:58:48Z",
+   "lastModified": "2026-11-20T12:39:03Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 3.13,
+   "ageDays": 3.17,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -448,8 +523,8 @@
     "cicJoinedAt": "2026-11-20T10:34:46Z",
     "lastHumanTs": "2026-11-20T11:45:52Z",
     "lastCicTs": "2026-11-20T10:35:43Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 2,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 20,
     "participants": [
      "Alisha Dias",
@@ -486,7 +561,7 @@
       "text": ""
      }
     ],
-    "summary": "Air India: ECI generation delays impacting live dashboard (hot customer). GUS W-24942856 raised. Product team (ECI/Ofek stack maintenance mode) investigating. No ETA from product. Alisha adding stakeholders (Asal Elleuch, Rachna Singh, Dima Statz). Awaiting ECI team response.",
+    "summary": "Air India: ECI delay \u2014 cicSubstatus now T&P-Waiting on Bug Fix. GUS W-24942856. Ofek stack maintenance mode; ECI team must act. No ETA. Alisha expanded stakeholders. Quiet ~1.5h.",
     "error": null
    }
   },
@@ -503,12 +578,12 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting for Resolution",
    "lastPublicActivity": "2026-11-20T11:37:38Z",
-   "lastModified": "2026-11-20T12:00:40Z",
+   "lastModified": "2026-11-20T13:09:27Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 15.97,
+   "ageDays": 16.01,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -555,53 +630,12 @@
       "text": ""
      }
     ],
-    "summary": "HPE: Go-live tomorrow Nov 21 (9am IST). T&P paged (Chelsea Beerse assigned). Fix requires EVP approval (Kristin Foss or Tyson Lutz). Neha asking about EMEA T&P engagement. CIC summary posted 13:41. Waiting AMER approvals \u2014 quiet ~4h.",
+    "summary": "HPE: Go-live tomorrow Nov 21 (9am IST). T&P paged (Chelsea Beerse). Fix requires EVP approval (Kristin Foss/Tyson Lutz) in AMER hours. Neha asking about EMEA T&P engagement. Quiet ~5h \u2014 now in AMER window.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-20T10:56:08+00:00",
-   "cases": {
-    "485571535": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-20T09:53:26Z",
-     "status": "Need More Information"
-    },
-    "485559211": {
-     "m60": 4,
-     "m30": 1,
-     "lastHuman": "2026-11-20T09:11:01Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "484979598": {
-     "m60": 3,
-     "m30": 2,
-     "lastHuman": "2026-11-20T10:04:46Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "480445853": {
-     "m60": 8,
-     "m30": 3,
-     "lastHuman": "2026-11-20T09:31:26Z",
-     "status": "Working"
-    },
-    "485539348": {
-     "m60": 7,
-     "m30": 7,
-     "lastHuman": "2026-11-20T10:31:10Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": null,
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-20T10:59:36+00:00",
    "cases": {
@@ -1168,6 +1202,65 @@
     "484691943": {
      "m60": 2,
      "m30": 1,
+     "lastHuman": "2026-11-20T11:45:52Z",
+     "status": "Working"
+    },
+    "480445853": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T08:27:25Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-20T13:52:18+00:00",
+   "cases": {
+    "485606161": {
+     "m60": 5,
+     "m30": 2,
+     "lastHuman": "2026-11-20T13:21:43Z",
+     "status": "Need More Information"
+    },
+    "485601827": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T12:21:41Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "485571535": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T12:10:10Z",
+     "status": "Solution Provided"
+    },
+    "485559211": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T10:39:56Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "485539348": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T09:51:23Z",
+     "status": "Working"
+    },
+    "484979598": {
+     "m60": 6,
+     "m30": 4,
+     "lastHuman": "2026-11-20T13:29:41Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "484746982": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T12:06:02Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
      "lastHuman": "2026-11-20T11:45:52Z",
      "status": "Working"
     },
