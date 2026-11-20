@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-20T09:42:18+00:00",
+  "generated": "2026-11-20T09:52:19+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 3,
@@ -10,8 +10,8 @@
   {
    "caseNum": "485559211",
    "subject": "Partner Community Site SubTab site open issue",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Call/Meeting Scheduled",
+   "subStatus": "Manually Scheduled",
    "account": "Cornerstone OnDemand, Inc.",
    "owner": "Sai Sankar Padamata Padamata",
    "manager": "Jyothirmayee",
@@ -20,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-20T09:41:06Z",
+   "lastModified": "2026-11-20T09:42:43Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.03,
+   "ageDays": 0.04,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -78,8 +78,8 @@
   {
    "caseNum": "484979598",
    "subject": "Restore Deleted Certificate",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
+   "status": "Call/Meeting Scheduled",
+   "subStatus": "Manually Scheduled",
    "account": "JEUNE AFRIQUE MEDIA GROUP",
    "owner": "Sai Sankar Padamata Padamata",
    "manager": "Shubha",
@@ -88,12 +88,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-20T09:16:51Z",
+   "lastModified": "2026-11-20T09:47:55Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 2.01,
+   "ageDays": 2.02,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -165,7 +165,7 @@
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 15.85,
+   "ageDays": 15.86,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -225,53 +225,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T14:23:25+00:00",
-   "cases": {
-    "485299301": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T14:08:51Z",
-     "status": "Working"
-    },
-    "475310697": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:42:00Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T14:20:39Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:01:17Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:04:33Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T13:56:30Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:16:51Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T14:33:46+00:00",
    "cases": {
@@ -768,6 +721,29 @@
      "m30": 1,
      "lastHuman": "2026-11-20T08:52:08Z",
      "status": "Need More Information"
+    },
+    "480445853": {
+     "m60": 8,
+     "m30": 3,
+     "lastHuman": "2026-11-20T09:31:26Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-20T09:52:19+00:00",
+   "cases": {
+    "485559211": {
+     "m60": 4,
+     "m30": 1,
+     "lastHuman": "2026-11-20T09:11:01Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "484979598": {
+     "m60": 2,
+     "m30": 1,
+     "lastHuman": "2026-11-20T08:52:08Z",
+     "status": "Call/Meeting Scheduled"
     },
     "480445853": {
      "m60": 8,
