@@ -1,12 +1,79 @@
 {
  "meta": {
-  "generated": "2026-11-20T09:52:19+00:00",
+  "generated": "2026-11-20T10:02:46+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 3,
+  "totalCic": 4,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "485571535",
+   "subject": "Multiple interface reporting slowness & timeout error",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "GE Precision Healthcare LLC",
+   "owner": "Lokesh Verma",
+   "manager": "Jyothirmayee",
+   "created": "2026-11-20T09:49:25Z",
+   "sev1Start": "2026-11-20T09:49:26Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-20T10:02:07Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.01,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CKM5FT7A5",
+    "channelName": "sev1-485571535-ge-precision-healthcare-llc-sig",
+    "channelCreated": "2026-11-20T09:49:32Z",
+    "cicCommander": "DhanShyam Prasad Girimalla",
+    "cicJoinedAt": "2026-11-20T09:50:00Z",
+    "lastHumanTs": "2026-11-20T09:53:26Z",
+    "lastCicTs": "2026-11-20T09:53:26Z",
+    "humanMsgLast30m": 3,
+    "humanMsgLast60m": 3,
+    "humanMsgLast24h": 3,
+    "participants": [
+     "Lokesh Verma",
+     "Jyothirmayee Ramineni",
+     "DhanShyam Prasad Girimalla",
+     "Shreya Loni",
+     "Cheryl Troxel",
+     "Poonam Pahil Jatasra"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-20T09:53:26Z",
+      "author": "DhanShyam Prasad Girimalla",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T09:52:49Z",
+      "author": "Lokesh Verma",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T09:52:24Z",
+      "author": "Jyothirmayee Ramineni",
+      "text": ""
+     }
+    ],
+    "summary": "New case: GE Precision Healthcare reporting multiple interface slowness and timeout errors. Lokesh Verma assigned as owner. CIC commander DhanShyam Girimalla asking for BI and issue details. No customer bridge yet.",
+    "error": null
+   }
+  },
   {
    "caseNum": "485559211",
    "subject": "Partner Community Site SubTab site open issue",
@@ -25,7 +92,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.04,
+   "ageDays": 0.05,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -93,7 +160,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 2.02,
+   "ageDays": 2.03,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -225,59 +292,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-19T14:33:46+00:00",
-   "cases": {
-    "485325777": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:30:23Z",
-     "status": "New"
-    },
-    "485299301": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-19T14:08:51Z",
-     "status": "Working"
-    },
-    "475310697": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T13:42:00Z",
-     "status": "Solution Provided"
-    },
-    "484960341": {
-     "m60": 6,
-     "m30": 4,
-     "lastHuman": "2026-11-19T14:20:39Z",
-     "status": "Working"
-    },
-    "484934047": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:01:17Z",
-     "status": "Need More Information"
-    },
-    "484833065": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:04:33Z",
-     "status": "Working"
-    },
-    "484746982": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-19T13:56:30Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-19T14:16:51Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-19T14:43:58+00:00",
    "cases": {
@@ -733,6 +747,35 @@
   {
    "ts": "2026-11-20T09:52:19+00:00",
    "cases": {
+    "485559211": {
+     "m60": 4,
+     "m30": 1,
+     "lastHuman": "2026-11-20T09:11:01Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "484979598": {
+     "m60": 2,
+     "m30": 1,
+     "lastHuman": "2026-11-20T08:52:08Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "480445853": {
+     "m60": 8,
+     "m30": 3,
+     "lastHuman": "2026-11-20T09:31:26Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-20T10:02:46+00:00",
+   "cases": {
+    "485571535": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-20T09:53:26Z",
+     "status": "Working"
+    },
     "485559211": {
      "m60": 4,
      "m30": 1,
