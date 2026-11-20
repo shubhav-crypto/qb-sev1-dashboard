@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-20T11:43:25+00:00",
+  "generated": "2026-11-20T11:54:54+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 8,
@@ -20,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-20T11:19:42Z",
+   "lastModified": "2026-11-20T11:46:55Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.08,
+   "ageDays": 0.09,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -82,7 +82,7 @@
       "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare: data sync failures since Nov 17 \u2014 27 GB work order table, unoptimised query. CIC update posted 16:27 IST; customer to update case with BI. Lokesh investigating query optimisation. Customer bridge active. Quiet ~13m.",
+    "summary": "GE Precision Healthcare: data sync failures since Nov 17 \u2014 27 GB work order table, unoptimised query. CIC update posted 16:27 IST; customer to update case with BI. Lokesh investigating query optimisation. Customer bridge active. Quiet ~24m.",
     "error": null
    }
   },
@@ -104,7 +104,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.12,
+   "ageDays": 0.13,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -155,7 +155,7 @@
       "text": ""
      }
     ],
-    "summary": "Cornerstone: Partner Community sub-tab issue. CIC Srinivas Vully posted BI update 16:09 IST \u2014 production deployment next Thursday, UAT needed by Monday. Customer missed bridge; availability awaited. Quiet ~92m.",
+    "summary": "Cornerstone: Partner Community sub-tab issue. CIC Srinivas Vully posted BI update 16:09 IST \u2014 production deployment next Thursday, UAT needed by Monday. Customer missed bridge; availability awaited. Quiet ~102m.",
     "error": null
    }
   },
@@ -177,7 +177,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.18,
+   "ageDays": 0.19,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -234,7 +234,7 @@
       "text": ""
      }
     ],
-    "summary": "Trimble Illuminate: Agentforce Voice setup error and data library creation blocked. CIC (Tanu Agarwal EMEA). Backline team (Gopi, David, Nagesh, Akhil) engaged. Customer responded, available for call. SCV EMEA engineer being sourced. Quiet ~100m.",
+    "summary": "Trimble Illuminate: Agentforce Voice setup error and data library creation blocked. CIC (Tanu Agarwal EMEA). Backline team (Gopi, David, Nagesh, Akhil) engaged. Customer responded, available for call. SCV EMEA engineer being sourced. Quiet ~110m.",
     "error": null
    }
   },
@@ -269,13 +269,12 @@
     "lastCicTs": "2026-11-20T07:08:31Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
-    "humanMsgLast24h": 25,
+    "humanMsgLast24h": 15,
     "participants": [
      "Sai Sankar Padamata Padamata",
      "Jyothirmayee Ramineni",
      "Jens Geschwandtner",
      "Laura Taylor (APAC)",
-     "Madhurima Juyal",
      "Adeline Gaudefroy"
     ],
     "bridgeMentioned": true,
@@ -333,7 +332,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 2.91,
+   "ageDays": 2.92,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -390,7 +389,7 @@
       "text": ""
      }
     ],
-    "summary": "Akamai: unverified partner emails not delivered since Oct 26. Exception extended to Dec 1. CIC (Myles Slevin EMEA) re-engaged 16:39 IST; posted Meet bridge 16:55 IST to get briefed. Customer confirmed Dec 1 deadline understood; asking to expedite engineering. Quiet ~16m.",
+    "summary": "Akamai: unverified partner emails. Exception extended to Dec 1. CIC (Myles Slevin EMEA) re-engaged 16:39 IST; posted Meet bridge 16:55 IST. Kumar Raja re-engaged to expedite engineering exception process. Customer confirmed Dec 1 deadline accepted. Quiet ~26m.",
     "error": null
    }
   },
@@ -412,7 +411,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 3.1,
+   "ageDays": 3.11,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -421,11 +420,11 @@
     "channelCreated": "2026-11-20T10:30:45Z",
     "cicCommander": "Alisha Dias",
     "cicJoinedAt": "2026-11-20T10:34:46Z",
-    "lastHumanTs": "2026-11-20T11:26:48Z",
-    "lastCicTs": "2026-11-20T10:46:40Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 5,
-    "humanMsgLast24h": 20,
+    "lastHumanTs": "2026-11-20T11:45:52Z",
+    "lastCicTs": "2026-11-20T11:45:52Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 22,
     "participants": [
      "Alisha Dias",
      "Jyothirmayee Ramineni",
@@ -433,7 +432,10 @@
      "Sanigdha Bhutani",
      "Prateek Sharma",
      "Akhil Mehra",
-     "Shreya Loni"
+     "Shreya Loni",
+     "Asal Elleuch",
+     "Rachna Singh",
+     "Dima Statz"
     ],
     "bridgeMentioned": false,
     "lastBridgeTs": null,
@@ -442,6 +444,11 @@
     "csmPresent": true,
     "backlineEngaged": false,
     "recent": [
+     {
+      "ts": "2026-11-20T11:45:52Z",
+      "author": "Alisha Dias",
+      "text": ""
+     },
      {
       "ts": "2026-11-20T11:26:48Z",
       "author": "Sanigdha Bhutani",
@@ -461,14 +468,9 @@
       "ts": "2026-11-20T10:46:40Z",
       "author": "Alisha Dias",
       "text": ""
-     },
-     {
-      "ts": "2026-11-20T10:46:13Z",
-      "author": "Sanigdha Bhutani",
-      "text": ""
      }
     ],
-    "summary": "Air India: ECI generation delays. Hot customer. CIC (Alisha Dias EMEA). Product (Yossi Elman) confirmed ECI Ofek stack on maintenance mode \u2014 ECI team must act. Sanigdha pushing for ETA/investigation. GUS W-24942856 raised. No concrete ETA. Quiet ~44m.",
+    "summary": "Air India: ECI generation delays. Hot customer. CIC (Alisha Dias EMEA). ECI Ofek stack on maintenance mode \u2014 ECI team must act. Sanigdha pushing for ETA/investigation. GUS W-24942856 raised. Alisha adding more stakeholders (Asal Elleuch, Rachna Singh, Dima Statz) at 17:15 IST. No concrete ETA yet.",
     "error": null
    }
   },
@@ -490,7 +492,7 @@
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 15.93,
+   "ageDays": 15.94,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -549,7 +551,7 @@
       "text": ""
      }
     ],
-    "summary": "HPE Slack/Salesforce swarming integration broken \u2014 go-live tomorrow (Nov 21). T&P substatus now 'Waiting for Resolution'. Fix requires EVP approval from AMER (Chelsea Beerse, 8am EST). Waiting on AMER hours. Quiet ~3h10m, action expected at AMER start.",
+    "summary": "HPE Slack/Salesforce swarming integration broken \u2014 go-live tomorrow (Nov 21). T&P substatus 'Waiting for Resolution'. Fix requires EVP approval from AMER (Chelsea Beerse, 8am EST). Maninder BI update 13:41 IST \u2014 PagerDuty paged Chelsea. Waiting on AMER hours. Quiet ~3h20m.",
     "error": null
    }
   },
@@ -632,41 +634,12 @@
       "text": ""
      }
     ],
-    "summary": "Fleetpride LWR rollback: SITE RESTORED 16:36 IST. Alisha posted CIC update 17:09 IST \u2014 site back up, underlying LWR migration still unresolved, Thanksgiving moratorium restricts code logs. Plan: advise customer to continue on classic LWR; next logging window early December. Renewal at risk ($3M Dec 15).",
+    "summary": "Fleetpride LWR rollback: SITE RESTORED 16:36 IST. Alisha posted CIC update 17:09 IST \u2014 site back up, underlying LWR migration still unresolved. Thanksgiving moratorium restricts code logs; next window early December. Advise customer to continue on classic LWR. Renewal at risk ($3M Dec 15). Quiet ~12m.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-20T10:02:46+00:00",
-   "cases": {
-    "485571535": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-20T09:53:26Z",
-     "status": "Working"
-    },
-    "485559211": {
-     "m60": 4,
-     "m30": 1,
-     "lastHuman": "2026-11-20T09:11:01Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "484979598": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-20T08:52:08Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "480445853": {
-     "m60": 8,
-     "m30": 3,
-     "lastHuman": "2026-11-20T09:31:26Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-20T10:20:09+00:00",
    "cases": {
@@ -1114,6 +1087,59 @@
      "m60": 5,
      "m30": 0,
      "lastHuman": "2026-11-20T11:26:48Z",
+     "status": "Working"
+    },
+    "480445853": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T08:15:46Z",
+     "status": "Working"
+    },
+    "475299532": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-20T11:39:00Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-20T11:54:54+00:00",
+   "cases": {
+    "485571535": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T10:57:49Z",
+     "status": "Working"
+    },
+    "485559211": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T10:39:56Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "485539348": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T09:51:23Z",
+     "status": "Working"
+    },
+    "484979598": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T09:45:49Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "484746982": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T11:25:11Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-20T11:45:52Z",
      "status": "Working"
     },
     "480445853": {
