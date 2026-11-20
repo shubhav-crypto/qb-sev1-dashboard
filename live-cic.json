@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-20T12:23:44+00:00",
+  "generated": "2026-11-20T12:40:25+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 9,
+  "totalCic": 8,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -20,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": "Initial Impact Assessment",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-20T12:21:51Z",
+   "lastModified": "2026-11-20T12:22:56Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.0,
+   "ageDays": 0.01,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -36,23 +36,22 @@
     "cicJoinedAt": "2026-11-20T12:16:53Z",
     "lastHumanTs": "2026-11-20T12:21:41Z",
     "lastCicTs": "2026-11-20T12:17:40Z",
-    "humanMsgLast30m": 4,
-    "humanMsgLast60m": 4,
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 2,
     "humanMsgLast24h": 4,
     "participants": [
      "Dorin Fazli",
      "Jyothirmayee Ramineni",
      "Prateek Pannala",
-     "Akhila Kandangath",
      "Ravi Sankar Kota",
+     "Tyler Brown",
      "Brandon Arbuthnot",
      "Brittney Hinkle",
      "Jenna Kienle",
      "Clemence Cordival",
      "Ryan Stearns",
      "Michelle Curry",
-     "Gonzalo Del Carpio",
-     "Tyler Brown"
+     "Gonzalo Del Carpio"
     ],
     "bridgeMentioned": false,
     "lastBridgeTs": null,
@@ -67,22 +66,12 @@
       "text": ""
      },
      {
-      "ts": "2026-11-20T12:18:54Z",
-      "author": "Jyothirmayee Ramineni",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T12:18:31Z",
-      "author": "Akhila Kandangath",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T12:17:40Z",
+      "ts": "2026-11-20T12:16:53Z",
       "author": "Dorin Fazli",
       "text": ""
      }
     ],
-    "summary": "NEW RED ACCOUNT \u2014 L'Oreal USA: Messaging session not ending promptly when human agent ends chat. CIC Commander Dorin Fazli (CIC EMEA) joined 17:46 IST. Jyothirmayee assigned Prateek Pannala as case owner 17:51 IST. 7 CSMs invited. Initial Impact Assessment substatus. No bridge yet.",
+    "summary": "New Red Account (L'Oreal): Messaging session not ending on agent hangup. CIC Dorin Fazli EMEA joined. Owner reassigned Akhila Kandangath\u2192Prateek Pannala. No customer bridge yet \u2014 initial impact assessment underway.",
     "error": null
    }
   },
@@ -114,23 +103,22 @@
     "cicCommander": "DhanShyam Prasad Girimalla",
     "cicJoinedAt": "2026-11-20T09:50:00Z",
     "lastHumanTs": "2026-11-20T12:10:10Z",
-    "lastCicTs": "2026-11-20T10:57:49Z",
+    "lastCicTs": "2026-11-20T11:27:49Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 2,
-    "humanMsgLast24h": 22,
+    "humanMsgLast24h": 15,
     "participants": [
      "Lokesh Verma",
      "Jyothirmayee Ramineni",
      "DhanShyam Prasad Girimalla",
-     "Shreya Loni",
-     "Cheryl Troxel",
      "Poonam Pahil Jatasra",
-     "Aaron Marszal",
-     "Venkata Ravi Teja Sunkara",
-     "Divya Sharma"
+     "Divya Sharma",
+     "Cheryl Troxel",
+     "Shreya Loni",
+     "Aaron Marszal"
     ],
     "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-20T11:54:21Z",
+    "lastBridgeTs": "2026-11-20T10:15:56Z",
     "customerUpdateGiven": null,
     "nextStepOrEtaStated": true,
     "csmPresent": true,
@@ -142,27 +130,17 @@
       "text": ""
      },
      {
-      "ts": "2026-11-20T12:05:31Z",
-      "author": "DhanShyam Prasad Girimalla",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T12:05:01Z",
-      "author": "Divya Sharma",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T11:54:21Z",
-      "author": "Lokesh Verma",
-      "text": ""
-     },
-     {
       "ts": "2026-11-20T11:53:24Z",
       "author": "Poonam Pahil Jatasra",
       "text": ""
+     },
+     {
+      "ts": "2026-11-20T11:24:21Z",
+      "author": "Lokesh Verma",
+      "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare: data sync failures \u2014 27 GB work order table, unoptimised query. Customer (Alapan) posted BI details 17:35 IST \u2014 multiple interfaces failing, stale data 2-3 days. Customer escalation to CSMs 17:40 IST. Divya Sharma joined. Bridge still active. Awaiting query optimization resolution. Quiet ~41m.",
+    "summary": "GE Precision Healthcare: Integration timeout \u2014 unoptimised query root cause identified. Customer escalated to CSMs at 17:40 (no resolution yet). Active Google Meet bridge. CIC summary posted 16:27 IST. Customer updating case with BI details.",
     "error": null
    }
   },
@@ -197,7 +175,7 @@
     "lastCicTs": "2026-11-20T10:39:56Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
-    "humanMsgLast24h": 10,
+    "humanMsgLast24h": 8,
     "participants": [
      "Jyothirmayee Ramineni",
      "Srinivas Vully",
@@ -207,7 +185,7 @@
      "Francisco Jesus Gardu\u00f1o",
      "David Do"
     ],
-    "bridgeMentioned": false,
+    "bridgeMentioned": true,
     "lastBridgeTs": null,
     "customerUpdateGiven": null,
     "nextStepOrEtaStated": true,
@@ -228,14 +206,9 @@
       "ts": "2026-11-20T08:55:20Z",
       "author": "Jyothirmayee Ramineni",
       "text": ""
-     },
-     {
-      "ts": "2026-11-20T08:52:10Z",
-      "author": "Srinivas Vully",
-      "text": ""
      }
     ],
-    "summary": "Cornerstone: Partner Community sub-tab issue. CIC Srinivas Vully BI update 16:09 IST \u2014 prod deployment next Thursday, UAT by Monday. Customer missed bridge 14:41 IST; awaiting availability. Quiet ~3h11m.",
+    "summary": "Cornerstone: Partner Community sub-tab issue. Srinivas Vully (CIC EMEA) posted BI \u2014 deployment deadline next Thursday. Customer didn't join initial bridge; Sai Sankar waiting for customer availability. Quiet for ~3h.",
     "error": null
    }
   },
@@ -257,7 +230,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.21,
+   "ageDays": 0.22,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -267,7 +240,7 @@
     "cicCommander": "Tanu Agarwal",
     "cicJoinedAt": "2026-11-20T07:18:49Z",
     "lastHumanTs": "2026-11-20T09:51:23Z",
-    "lastCicTs": "2026-11-20T09:43:16Z",
+    "lastCicTs": "2026-11-20T09:51:23Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
     "humanMsgLast24h": 20,
@@ -279,10 +252,16 @@
      "David Ryan",
      "Gopi Krishna Bejawada",
      "Nagesh Vagele E",
-     "Akhil John"
+     "Akhil John",
+     "Fernanda Garcia",
+     "Raj Palavarapu",
+     "Sarah Coulter",
+     "Karina Garcia",
+     "Lara Baker",
+     "Don Salvucci"
     ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-20T10:14:36Z",
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
     "customerUpdateGiven": null,
     "nextStepOrEtaStated": true,
     "csmPresent": true,
@@ -290,31 +269,21 @@
     "recent": [
      {
       "ts": "2026-11-20T09:51:23Z",
+      "author": "Tanu Agarwal",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T09:21:23Z",
       "author": "Subhasree Kasibhotla",
       "text": ""
      },
      {
-      "ts": "2026-11-20T09:43:16Z",
-      "author": "Tanu Agarwal",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T09:11:22Z",
-      "author": "Pranav Prasun",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T09:09:55Z",
-      "author": "Akhil John",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T08:57:30Z",
-      "author": "Tanu Agarwal",
+      "ts": "2026-11-20T09:15:09Z",
+      "author": "Subhasree Kasibhotla",
       "text": ""
      }
     ],
-    "summary": "Trimble Illuminate: Agentforce Voice setup error and data library creation blocked. CIC (Tanu Agarwal EMEA). Customer available for call 15:13 IST \u2014 SCV EMEA engineer being sourced (Pranav routed to service queue, Gopi/Nagesh/Akhil/David Ryan engaged). OrgCS lastModified 17:46 IST. Quiet in Slack ~2h40m.",
+    "summary": "Trimble: Agentforce Voice setup errors. Pranav routed to SCV queue; EMEA SCV engineer being sourced (Gopi, David Ryan, Nagesh, Akhil engaged). Customer available for call. Tanu Agarwal (CIC EMEA) driving. New owner Subhasree Kasibhotla.",
     "error": null
    }
   },
@@ -349,7 +318,7 @@
     "lastCicTs": "2026-11-20T07:08:31Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
-    "humanMsgLast24h": 15,
+    "humanMsgLast24h": 12,
     "participants": [
      "Sai Sankar Padamata Padamata",
      "Jyothirmayee Ramineni",
@@ -375,22 +344,12 @@
       "text": ""
      },
      {
-      "ts": "2026-11-20T08:52:26Z",
-      "author": "Jyothirmayee Ramineni",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T08:52:08Z",
-      "author": "Sai Sankar Padamata Padamata",
-      "text": ""
-     },
-     {
       "ts": "2026-11-20T07:08:31Z",
       "author": "Jens Geschwandtner",
       "text": ""
      }
     ],
-    "summary": "Jeune Afrique: deleted certificate case. Meet bridge scheduled 9:00\u20139:30 PM IST tonight. Jyothirmayee to investigate Sage API call logs. CSM Adeline Gaudefroy joining. Quiet pending evening call.",
+    "summary": "Jeune Afrique: Deleted certificate. CSM Adeline Gaudefroy requested API call investigation (Sage\u2194SalesCloud). Meet bridge scheduled 9\u20139:30 PM IST tonight for troubleshooting. Quiet until then.",
     "error": null
    }
   },
@@ -407,7 +366,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-20T11:09:07Z",
+   "lastModified": "2026-11-20T12:31:46Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -418,24 +377,20 @@
     "found": true,
     "channelId": "C0CJB7NPQE9",
     "channelName": "sev1-484746982-akamai-technologies-inc-sig",
-    "channelCreated": "2026-11-17T13:52:37Z",
+    "channelCreated": "2026-11-17T13:52:30Z",
     "cicCommander": "Myles Slevin",
     "cicJoinedAt": "2026-11-20T11:09:11Z",
     "lastHumanTs": "2026-11-20T12:06:02Z",
     "lastCicTs": "2026-11-20T12:06:02Z",
-    "humanMsgLast30m": 0,
+    "humanMsgLast30m": 1,
     "humanMsgLast60m": 3,
-    "humanMsgLast24h": 22,
+    "humanMsgLast24h": 10,
     "participants": [
+     "Myles Slevin",
      "Hari Pathak",
      "Kumar Raja Addepalli",
-     "Myles Slevin",
-     "Rohit Kala",
-     "Sahan Dissanayake",
-     "Bharat Karira",
-     "Suman Pal",
-     "Sai prashanth Papetla",
-     "David Ryan"
+     "David Ryan",
+     "Sai Maheswara Reddy Manda"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-20T11:25:11Z",
@@ -456,21 +411,11 @@
      },
      {
       "ts": "2026-11-20T11:59:26Z",
-      "author": "David Ryan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T11:56:03Z",
-      "author": "Myles Slevin",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T11:25:11Z",
       "author": "Myles Slevin",
       "text": ""
      }
     ],
-    "summary": "Akamai: unverified partner emails. Exception to Dec 1. CIC (Myles Slevin EMEA). Customer chose option 3 (org-wide email address). GUS update requested 17:34 IST. Waiting for Ron Kimble AMER approval before customer notification 17:36 IST. Quiet ~45m.",
+    "summary": "Akamai: Option 3 chosen \u2014 use verified OWEA instead of unverified community users. Waiting Ron Kimble (AMER) approval. Myles Slevin (CIC EMEA) driving. Email Infra team awaited. Do not share approval/timing with customer yet.",
     "error": null
    }
   },
@@ -502,14 +447,14 @@
     "cicCommander": "Alisha Dias",
     "cicJoinedAt": "2026-11-20T10:34:46Z",
     "lastHumanTs": "2026-11-20T11:45:52Z",
-    "lastCicTs": "2026-11-20T11:45:52Z",
-    "humanMsgLast30m": 0,
+    "lastCicTs": "2026-11-20T10:35:43Z",
+    "humanMsgLast30m": 1,
     "humanMsgLast60m": 2,
-    "humanMsgLast24h": 28,
+    "humanMsgLast24h": 20,
     "participants": [
      "Alisha Dias",
-     "Jyothirmayee Ramineni",
      "Nagapavan Kumar Mulinti",
+     "Jyothirmayee Ramineni",
      "Sanigdha Bhutani",
      "Prateek Sharma",
      "Akhil Mehra",
@@ -531,27 +476,17 @@
       "text": ""
      },
      {
-      "ts": "2026-11-20T11:26:48Z",
-      "author": "Sanigdha Bhutani",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T10:51:32Z",
+      "ts": "2026-11-20T11:21:32Z",
       "author": "Nagapavan Kumar Mulinti",
       "text": ""
      },
      {
-      "ts": "2026-11-20T10:51:27Z",
+      "ts": "2026-11-20T11:21:27Z",
       "author": "Nagapavan Kumar Mulinti",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T10:46:40Z",
-      "author": "Alisha Dias",
       "text": ""
      }
     ],
-    "summary": "Air India: ECI generation delays. Hot customer. CIC (Alisha Dias EMEA). Ofek stack on maintenance mode \u2014 ECI team must act (GUS W-24942856). Alisha expanding stakeholders (Asal Elleuch, Rachna Singh, Dima Statz) 17:15 IST. CSM Sanigdha Bhutani pushing for ECI response. No concrete ETA. Quiet ~36m.",
+    "summary": "Air India: ECI generation delays impacting live dashboard (hot customer). GUS W-24942856 raised. Product team (ECI/Ofek stack maintenance mode) investigating. No ETA from product. Alisha adding stakeholders (Asal Elleuch, Rachna Singh, Dima Statz). Awaiting ECI team response.",
     "error": null
    }
   },
@@ -573,31 +508,28 @@
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 15.96,
+   "ageDays": 15.97,
    "hasBridge": false,
    "slack": {
     "found": true,
     "channelId": "C0CECUKUBGF",
     "channelName": "sev1-480445853-hewlett-packard-enterprise-company-sig",
     "channelCreated": "2026-11-04T07:49:12Z",
-    "cicCommander": "Raj Lakshman",
-    "cicJoinedAt": "2026-11-20T08:53:26Z",
+    "cicCommander": "Maninder Singh Mistry",
+    "cicJoinedAt": "2026-11-20T07:45:46Z",
     "lastHumanTs": "2026-11-20T08:27:25Z",
-    "lastCicTs": "2026-11-20T08:53:26Z",
+    "lastCicTs": "2026-11-20T08:11:02Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
-    "humanMsgLast24h": 45,
+    "humanMsgLast24h": 30,
     "participants": [
      "Neha Mishra",
-     "Raj Lakshman",
      "Maninder Singh Mistry",
-     "Jyothirmayee Ramineni",
      "Arvind Kumar Attri",
      "Poorna Chander Chiliveri",
      "Syamala Mokrala",
      "RAJASHREE DAS",
      "Hanain Hafeez",
-     "Ashutosh Mandelia",
      "Chelsea Beerse"
     ],
     "bridgeMentioned": true,
@@ -621,136 +553,14 @@
       "ts": "2026-11-20T08:11:02Z",
       "author": "Maninder Singh Mistry",
       "text": ""
-     },
-     {
-      "ts": "2026-11-20T07:53:26Z",
-      "author": "Raj Lakshman",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T07:48:34Z",
-      "author": "Maninder Singh Mistry",
-      "text": ""
      }
     ],
-    "summary": "HPE Slack/Salesforce swarming integration broken \u2014 go-live tomorrow (Nov 21). T&P substatus 'Waiting for Resolution'. T&P paged (Chelsea Beerse, PagerDuty). EVP approval (Kristin Foss/Tyson Lutz) pending AMER hours. Chelsea resuming 8am EST. Quiet ~5h25m \u2014 AMER action window open.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "475299532",
-   "subject": "Lightning Enhanced rollback option",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Fleetpride, Inc.",
-   "owner": "Shalini Singh(Service Cloud)",
-   "manager": "Rohit",
-   "created": "2026-10-13T11:47:30Z",
-   "sev1Start": "2026-10-17T03:48:07Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-13T06:07:29Z",
-   "lastModified": "2026-11-20T12:16:38Z",
-   "activeSwarm": true,
-   "isEscalated": true,
-   "redAccount": false,
-   "serviceRestored": true,
-   "ageDays": 38.02,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0C9JK5P7RV",
-    "channelName": "sev1-475299532-fleetpride-inc-sig",
-    "channelCreated": "2026-10-17T03:48:07Z",
-    "cicCommander": "Alisha Dias",
-    "cicJoinedAt": "2026-11-20T10:36:53Z",
-    "lastHumanTs": "2026-11-20T11:39:00Z",
-    "lastCicTs": "2026-11-20T11:39:00Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 1,
-    "humanMsgLast24h": 45,
-    "participants": [
-     "Rohit Kala",
-     "Aayush Agrawal",
-     "Sai Vikram Kinnera",
-     "Shalini Singh",
-     "Alisha Dias",
-     "Jyothirmayee Ramineni",
-     "Naveen Salutagi",
-     "Veerababu Satyam",
-     "Kshitij Sachin Kadane",
-     "Fernanda Granado",
-     "Sampath Kumar Uppala",
-     "David Ryan"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-20T10:52:13Z",
-    "customerUpdateGiven": null,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-20T11:39:00Z",
-      "author": "Alisha Dias",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T11:14:52Z",
-      "author": "David Ryan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T11:11:23Z",
-      "author": "Rohit Kala",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T11:10:14Z",
-      "author": "Jyothirmayee Ramineni",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T11:06:51Z",
-      "author": "Alisha Dias",
-      "text": ""
-     }
-    ],
-    "summary": "Fleetpride LWR: SITE RESTORED 16:36 IST. CIC update 17:09 IST \u2014 underlying LWR migration unresolved, Thanksgiving moratorium restricts code logs; next window early Dec; classic LWR advised interim. Renewal at risk ($3M Dec 15). OrgCS touched 17:46 IST. Quiet ~32m.",
+    "summary": "HPE: Go-live tomorrow Nov 21 (9am IST). T&P paged (Chelsea Beerse assigned). Fix requires EVP approval (Kristin Foss or Tyson Lutz). Neha asking about EMEA T&P engagement. CIC summary posted 13:41. Waiting AMER approvals \u2014 quiet ~4h.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-20T10:54:50+00:00",
-   "cases": {
-    "485571535": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-20T09:53:26Z",
-     "status": "Need More Information"
-    },
-    "485559211": {
-     "m60": 4,
-     "m30": 1,
-     "lastHuman": "2026-11-20T09:11:01Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "484979598": {
-     "m60": 3,
-     "m30": 2,
-     "lastHuman": "2026-11-20T10:04:46Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "480445853": {
-     "m60": 8,
-     "m30": 3,
-     "lastHuman": "2026-11-20T09:31:26Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-20T10:56:08+00:00",
    "cases": {
@@ -1312,6 +1122,59 @@
      "m60": 1,
      "m30": 0,
      "lastHuman": "2026-11-20T11:39:00Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-20T12:40:25+00:00",
+   "cases": {
+    "485601827": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-20T12:21:41Z",
+     "status": "Working"
+    },
+    "485571535": {
+     "m60": 2,
+     "m30": 0,
+     "lastHuman": "2026-11-20T12:10:10Z",
+     "status": "Working"
+    },
+    "485559211": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T10:39:56Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "485539348": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T09:51:23Z",
+     "status": "Working"
+    },
+    "484979598": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T09:45:49Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "484746982": {
+     "m60": 3,
+     "m30": 1,
+     "lastHuman": "2026-11-20T12:06:02Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 2,
+     "m30": 1,
+     "lastHuman": "2026-11-20T11:45:52Z",
+     "status": "Working"
+    },
+    "480445853": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T08:27:25Z",
      "status": "Working"
     }
    }
