@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-20T15:14:36+00:00",
+  "generated": "2026-11-20T15:23:31+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 10,
@@ -25,7 +25,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.05,
+   "ageDays": 0.06,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -34,11 +34,11 @@
     "channelCreated": "2026-11-20T14:09:43Z",
     "cicCommander": "Sonia Notani",
     "cicJoinedAt": "2026-11-20T14:11:06Z",
-    "lastHumanTs": "2026-11-20T15:01:41Z",
-    "lastCicTs": "2026-11-20T15:01:41Z",
-    "humanMsgLast30m": 8,
-    "humanMsgLast60m": 9,
-    "humanMsgLast24h": 9,
+    "lastHumanTs": "2026-11-20T15:16:54Z",
+    "lastCicTs": "2026-11-20T15:16:54Z",
+    "humanMsgLast30m": 9,
+    "humanMsgLast60m": 10,
+    "humanMsgLast24h": 10,
     "participants": [
      "Sonia Notani",
      "Akhila Kandangath",
@@ -53,11 +53,16 @@
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-20T14:44:51Z",
-    "customerUpdateGiven": null,
+    "customerUpdateGiven": true,
     "nextStepOrEtaStated": false,
     "csmPresent": true,
     "backlineEngaged": false,
     "recent": [
+     {
+      "ts": "2026-11-20T15:16:54Z",
+      "author": "Sonia Notani",
+      "text": ""
+     },
      {
       "ts": "2026-11-20T15:01:41Z",
       "author": "Sonia Notani",
@@ -67,14 +72,9 @@
       "ts": "2026-11-20T15:01:31Z",
       "author": "Sonia Notani",
       "text": ""
-     },
-     {
-      "ts": "2026-11-20T15:01:04Z",
-      "author": "Nagapavan Kumar Mulinti",
-      "text": ""
      }
     ],
-    "summary": "TIAA: Call/Meeting Scheduled. Nagapavan asked Sonia to join at 20:31 IST; Sonia on another call. Customer bridge posted 20:14 IST. BI still not collected. Active m30=8. No new msgs this cycle.",
+    "summary": "TIAA: Call/Meeting Scheduled. Sonia collected BI at 20:46 IST \u2014 call center outage via Genesys, ~100-200 users impacted. Active m30=9.",
     "error": null
    }
   },
@@ -96,7 +96,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.06,
+   "ageDays": 0.07,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -105,11 +105,11 @@
     "channelCreated": "2026-11-20T13:45:43Z",
     "cicCommander": "Madhurima Juyal",
     "cicJoinedAt": "2026-11-20T13:47:06Z",
-    "lastHumanTs": "2026-11-20T14:47:02Z",
-    "lastCicTs": "2026-11-20T14:30:56Z",
-    "humanMsgLast30m": 4,
-    "humanMsgLast60m": 7,
-    "humanMsgLast24h": 7,
+    "lastHumanTs": "2026-11-20T15:16:40Z",
+    "lastCicTs": "2026-11-20T15:16:40Z",
+    "humanMsgLast30m": 5,
+    "humanMsgLast60m": 8,
+    "humanMsgLast24h": 8,
     "participants": [
      "Madhurima Juyal",
      "Jyothirmayee Ramineni",
@@ -129,6 +129,11 @@
     "backlineEngaged": false,
     "recent": [
      {
+      "ts": "2026-11-20T15:16:40Z",
+      "author": "Jyothirmayee Ramineni",
+      "text": ""
+     },
+     {
       "ts": "2026-11-20T14:47:02Z",
       "author": "Lokesh Verma",
       "text": ""
@@ -137,14 +142,9 @@
       "ts": "2026-11-20T14:43:47Z",
       "author": "Lokesh Verma",
       "text": ""
-     },
-     {
-      "ts": "2026-11-20T14:42:36Z",
-      "author": "Lokesh Verma",
-      "text": ""
      }
     ],
-    "summary": "Globe Telecom PHP vulnerability \u2014 Madhurima (CIC AMER). Lokesh reviewing CVE. Quiet ~25min. m30=4.",
+    "summary": "Globe Telecom PHP vulnerability \u2014 Jyothirmayee directed Lokesh at 20:46 IST to route to DORA Security Queue. m30=5.",
     "error": null
    }
   },
@@ -166,7 +166,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.09,
+   "ageDays": 0.1,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -177,8 +177,8 @@
     "cicJoinedAt": "2026-11-20T14:39:14Z",
     "lastHumanTs": "2026-11-20T14:42:33Z",
     "lastCicTs": "2026-11-20T14:42:33Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 2,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 1,
     "humanMsgLast24h": 3,
     "participants": [
      "Sonia Notani",
@@ -210,7 +210,7 @@
       "text": ""
      }
     ],
-    "summary": "Jeune Afrique 2 \u2014 Sage/Sales Cloud integration. CIC Sonia Notani. 9PM IST call scheduled. Case lastModified updated 15:03Z. Quiet ~30min. m30=1.",
+    "summary": "Jeune Afrique 2 \u2014 Sage/Sales Cloud integration. CIC Sonia Notani. 9PM IST call. Quiet >1h. m30=0.",
     "error": null
    }
   },
@@ -232,7 +232,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.11,
+   "ageDays": 0.12,
    "hasBridge": false,
    "slack": {
     "found": false,
@@ -254,7 +254,7 @@
     "csmPresent": false,
     "backlineEngaged": false,
     "recent": [],
-    "summary": "Robert Half International \u2014 proactive monitoring alert, Async Apex Execution Limit. Sev1Start 19:20 IST. Vinay Pratap Singh owner. Slack channel not found after 5+ cycles.",
+    "summary": "Robert Half International \u2014 Async Apex Execution Limit. Sev1Start 19:20 IST. No Slack channel found after 6+ cycles.",
     "error": "channel_not_found"
    }
   },
@@ -276,7 +276,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 0.23,
+   "ageDays": 0.24,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -325,7 +325,7 @@
       "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare: CIC disengaged ~19:50 IST. Solution Provided. Customer retesting. Quiet >50min. m30=0.",
+    "summary": "GE Precision Healthcare: CIC disengaged ~19:50 IST. Solution Provided. Customer retesting. Quiet >1h. m30=0.",
     "error": null
    }
   },
@@ -347,7 +347,7 @@
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.33,
+   "ageDays": 0.34,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -358,7 +358,7 @@
     "cicJoinedAt": "2026-11-20T07:18:49Z",
     "lastHumanTs": "2026-11-20T15:01:31Z",
     "lastCicTs": "2026-11-20T09:09:47Z",
-    "humanMsgLast30m": 1,
+    "humanMsgLast30m": 0,
     "humanMsgLast60m": 1,
     "humanMsgLast24h": 24,
     "participants": [
@@ -402,7 +402,7 @@
       "text": ""
      }
     ],
-    "summary": "Trimble: IsEscalated=true. Voice lease/licensing issue. Gaurang told Fernanda at 20:31 IST it is SKU/licensing not platform. Tanu (CIC EMEA) waiting on SCV engineer. No new msgs this cycle. m30=1.",
+    "summary": "Trimble: IsEscalated=true. Voice SKU/licensing issue. Gaurang told Fernanda at 20:31 IST it is licensing not platform. Quiet ~50min. m30=0.",
     "error": null
    }
   },
@@ -424,7 +424,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 2.23,
+   "ageDays": 2.24,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -435,8 +435,8 @@
     "cicJoinedAt": "2026-11-20T14:33:58Z",
     "lastHumanTs": "2026-11-20T14:48:52Z",
     "lastCicTs": "2026-11-20T14:48:52Z",
-    "humanMsgLast30m": 4,
-    "humanMsgLast60m": 6,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 4,
     "humanMsgLast24h": 30,
     "participants": [
      "Madhurima Juyal",
@@ -469,7 +469,7 @@
       "text": ""
      }
     ],
-    "summary": "Jeune Afrique 1: CIC disengaged 20:18 IST. Cert addressed. Sai Sankar / Shubha QBing. 9PM IST call. Case lastModified 15:03Z. No new msgs. m30=4.",
+    "summary": "Jeune Afrique 1: CIC disengaged 20:18 IST. 9PM IST call. Quiet >1h. m30=0.",
     "error": null
    }
   },
@@ -486,7 +486,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-20T15:01:12Z",
+   "lastModified": "2026-11-20T15:13:09Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -502,7 +502,7 @@
     "cicJoinedAt": "2026-11-20T11:09:11Z",
     "lastHumanTs": "2026-11-20T14:47:46Z",
     "lastCicTs": "2026-11-20T14:47:46Z",
-    "humanMsgLast30m": 1,
+    "humanMsgLast30m": 0,
     "humanMsgLast60m": 2,
     "humanMsgLast24h": 17,
     "participants": [
@@ -535,7 +535,7 @@
       "text": ""
      }
     ],
-    "summary": "Akamai: Myles Slevin (CIC EMEA). Waiting for Ron Kimble (EVP) approval for OWEA option 3. Quiet ~25min. m30=1.",
+    "summary": "Akamai: Myles Slevin (CIC EMEA). Case lastModified 15:13Z. Waiting for EVP approval (Ron Kimble). Quiet >1h. m30=0.",
     "error": null
    }
   },
@@ -557,7 +557,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 3.24,
+   "ageDays": 3.25,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -607,7 +607,7 @@
       "text": ""
      }
     ],
-    "summary": "Air India: ECI delay, T&P-Waiting on Bug Fix. Alisha Dias (CIC EMEA). Case lastModified 15:08Z (updated this cycle). Slack quiet >2h. m30=0.",
+    "summary": "Air India: ECI delay, T&P-Waiting on Bug Fix. Quiet >2h. m30=0.",
     "error": null
    }
   },
@@ -629,7 +629,7 @@
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 16.07,
+   "ageDays": 16.08,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -638,11 +638,11 @@
     "channelCreated": "2026-11-04T07:49:12Z",
     "cicCommander": "Raj Lakshman",
     "cicJoinedAt": "2026-11-20T08:53:26Z",
-    "lastHumanTs": "2026-11-20T11:30:08Z",
-    "lastCicTs": "2026-11-20T11:30:08Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 42,
+    "lastHumanTs": "2026-11-20T15:15:10Z",
+    "lastCicTs": "2026-11-20T15:15:10Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 43,
     "participants": [
      "Neha Mishra",
      "Raj Lakshman",
@@ -664,6 +664,11 @@
     "backlineEngaged": true,
     "recent": [
      {
+      "ts": "2026-11-20T15:15:10Z",
+      "author": "Raj Lakshman",
+      "text": ""
+     },
+     {
       "ts": "2026-11-20T11:30:08Z",
       "author": "Raj Lakshman",
       "text": ""
@@ -672,72 +677,14 @@
       "ts": "2026-11-20T11:26:40Z",
       "author": "Neha Mishra",
       "text": ""
-     },
-     {
-      "ts": "2026-11-20T11:10:40Z",
-      "author": "Neha Mishra",
-      "text": ""
      }
     ],
-    "summary": "HPE: Raj Lakshman (CIC EMEA). Fix requires EVP approval (Chelsea Beerse). Go-live moved Nov 27. IsEscalated=true. Case lastModified 15:04Z. Slack quiet ~3h. m30=0.",
+    "summary": "HPE: Root cause found at 20:45 IST \u2014 sandbox tenant soft-deleted after domain rename. Mitigation done (tenant unarchived). Neha to update case. IsEscalated=true. m30=1.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-20T12:03:24+00:00",
-   "cases": {
-    "485571535": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-20T11:54:21Z",
-     "status": "Working"
-    },
-    "485559211": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T10:39:56Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "485539348": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T09:51:23Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T09:45:49Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "484746982": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-20T11:56:03Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-20T11:45:52Z",
-     "status": "Working"
-    },
-    "480445853": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T08:15:46Z",
-     "status": "Working"
-    },
-    "475299532": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-20T11:39:00Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-20T12:14:36+00:00",
    "cases": {
@@ -1395,6 +1342,71 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-20T11:30:08Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-20T15:23:31+00:00",
+   "cases": {
+    "485624508": {
+     "m60": 10,
+     "m30": 9,
+     "lastHuman": "2026-11-20T15:16:54Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "485619669": {
+     "m60": 8,
+     "m30": 5,
+     "lastHuman": "2026-11-20T15:16:40Z",
+     "status": "Working"
+    },
+    "485612440": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-20T14:42:33Z",
+     "status": "Need More Information"
+    },
+    "485604983": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": null,
+     "status": "Working"
+    },
+    "485571535": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T14:20:13Z",
+     "status": "Solution Provided"
+    },
+    "485539348": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-20T15:01:31Z",
+     "status": "Working"
+    },
+    "484979598": {
+     "m60": 4,
+     "m30": 0,
+     "lastHuman": "2026-11-20T14:48:52Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "484746982": {
+     "m60": 2,
+     "m30": 0,
+     "lastHuman": "2026-11-20T14:47:46Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T12:44:09Z",
+     "status": "Working"
+    },
+    "480445853": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-20T15:15:10Z",
      "status": "Working"
     }
    }
