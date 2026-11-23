@@ -1,12 +1,82 @@
 {
  "meta": {
-  "generated": "2026-11-23T14:52:39+00:00",
+  "generated": "2026-11-23T15:03:00+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 5,
+  "totalCic": 6,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "486557577",
+   "subject": "Unable to disable PKCE for Collibra Connected App in LLESIT environment",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Student Loans Company UK - LLE",
+   "owner": "Shubham Srivastava",
+   "manager": "Jyothirmayee",
+   "created": "2026-11-23T14:57:06Z",
+   "sev1Start": "2026-11-23T14:57:06Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-23T15:02:02Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.02,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CL2AT0M2R",
+    "channelName": "sev1-486557577-student-loans-company-uk-lle-sig",
+    "channelCreated": "2026-11-23T14:57:14Z",
+    "cicCommander": "Kranti Bharath Tadipatri",
+    "cicJoinedAt": "2026-11-23T15:00:22Z",
+    "lastHumanTs": "2026-11-23T15:00:29Z",
+    "lastCicTs": "2026-11-23T15:00:29Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 4,
+    "humanMsgLast24h": 4,
+    "participants": [
+     "Kranti Bharath Tadipatri",
+     "Niten Thakor",
+     "Mirza Ameer Ali Baig",
+     "Shubham Srivastava",
+     "Sudhakar Navuluri",
+     "Balaji Lakshmanan",
+     "Waqqas Awan",
+     "Uzma Ahmed Munir",
+     "Zubair Salim"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-23T15:00:29Z",
+      "author": "Kranti Bharath Tadipatri",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T15:00:28Z",
+      "author": "Niten Thakor",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T14:57:14Z",
+      "author": "Shubham Srivastava",
+      "text": ""
+     }
+    ],
+    "summary": "Student Loans Company UK: PKCE cannot be disabled for Collibra Connected App in LLESIT. Kranti Bharath Tadipatri CIC. Shubham Srivastava owner (Jyothirmayee). Mirza QB. Just opened 20:27 IST, Kranti joined 20:30 IST. No bridge yet. m30=2, m60=4.",
+    "error": null
+   }
+  },
   {
    "caseNum": "486543831",
    "subject": "SRM/17th Nov 2026/Unable to submit CSQ and stuck in Initiated status/the suggested resource role is different from the CSQ/WW/5406704570",
@@ -371,47 +441,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-23T09:52:41+00:00",
-   "cases": {
-    "486450668": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T08:43:34Z",
-     "status": "Working"
-    },
-    "486448925": {
-     "m60": 4,
-     "m30": 2,
-     "lastHuman": "2026-11-23T09:22:03Z",
-     "status": "Need More Information"
-    },
-    "486018304": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T08:46:18Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T08:22:57Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T12:44:09Z",
-     "status": "Working"
-    },
-    "480445853": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T16:18:21Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-23T10:02:46+00:00",
    "cases": {
@@ -825,6 +854,47 @@
   {
    "ts": "2026-11-23T14:52:39+00:00",
    "cases": {
+    "486543831": {
+     "m60": 5,
+     "m30": 2,
+     "lastHuman": "2026-11-23T14:37:58Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "486018304": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:46:18Z",
+     "status": "Working"
+    },
+    "485474802": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-23T14:41:09Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T12:47:10Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T12:43:05Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-23T15:03:00+00:00",
+   "cases": {
+    "486557577": {
+     "m60": 4,
+     "m30": 2,
+     "lastHuman": "2026-11-23T15:00:29Z",
+     "status": "Working"
+    },
     "486543831": {
      "m60": 5,
      "m30": 2,
