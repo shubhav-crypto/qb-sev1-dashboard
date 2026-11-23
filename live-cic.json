@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-23T06:04:57+00:00",
+  "generated": "2026-11-23T06:05:42+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 0,
@@ -8,71 +8,6 @@
  },
  "cases": [],
  "history": [
-  {
-   "ts": "2026-11-20T14:45:46+00:00",
-   "cases": {
-    "485624508": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T14:15:00Z",
-     "status": "Working"
-    },
-    "485619669": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T13:54:01Z",
-     "status": "Working"
-    },
-    "485612440": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-20T14:40:25Z",
-     "status": "Need More Information"
-    },
-    "485604983": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": null,
-     "status": "Working"
-    },
-    "485571535": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T12:10:10Z",
-     "status": "Solution Provided"
-    },
-    "485539348": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T09:11:22Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 4,
-     "m30": 2,
-     "lastHuman": "2026-11-20T14:34:34Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "484746982": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-20T14:17:51Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T10:37:57Z",
-     "status": "Working"
-    },
-    "480445853": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T07:23:30Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-20T14:59:53+00:00",
    "cases": {
@@ -542,6 +477,10 @@
   },
   {
    "ts": "2026-11-23T06:04:57+00:00",
+   "cases": {}
+  },
+  {
+   "ts": "2026-11-23T06:05:42+00:00",
    "cases": {}
   }
  ]
