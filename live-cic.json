@@ -1,202 +1,12 @@
 {
  "meta": {
-  "generated": "2026-11-23T10:33:43+00:00",
+  "generated": "2026-11-23T12:51:24+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 9,
+  "totalCic": 5,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
-  {
-   "caseNum": "486494645",
-   "subject": "Need access to the Sandbox named FULLPOC1",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Thomson Reuters Holdings Inc. (GSI Org)",
-   "owner": "MOHAMMADARBAZ PATEL",
-   "manager": "Mirza",
-   "created": "2026-11-23T10:25:53Z",
-   "sev1Start": "2026-11-23T10:25:53Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-23T10:31:51Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.01,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CKZ2R9S1H",
-    "channelName": "sev1-486494645-thomson-reuters-holdings-inc-gsi-org-sig",
-    "channelCreated": "2026-11-23T10:29:24Z",
-    "cicCommander": "Benita Lennon",
-    "cicJoinedAt": "2026-11-23T10:29:39Z",
-    "lastHumanTs": "2026-11-23T10:32:17Z",
-    "lastCicTs": "2026-11-23T10:29:55Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 2,
-    "humanMsgLast24h": 2,
-    "participants": [
-     "Benita Lennon",
-     "Mirza Ameer Ali Baig",
-     "MOHAMMADARBAZ PATEL",
-     "Divya Sharma",
-     "Will Chitwood",
-     "Jason Lima",
-     "Richie Ellis",
-     "Balaji Lakshmanan"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": null,
-    "nextStepOrEtaStated": false,
-    "csmPresent": true,
-    "backlineEngaged": false,
-    "recent": [
-     {
-      "ts": "2026-11-23T10:32:17Z",
-      "author": "Mirza Ameer Ali Baig",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T10:29:55Z",
-      "author": "Benita Lennon",
-      "text": ""
-     }
-    ],
-    "summary": "Thomson Reuters: Sandbox FULLPOC1 access needed. New case 15:59 IST. Benita Lennon CIC EMEA. MOHAMMADARBAZ PATEL (Arbaaz) owner (Mirza). No bridge yet. m30=2, m60=2.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "486489495",
-   "subject": "Account loading is slow today in production",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "VHI Member Engagement Platform",
-   "owner": "Snehal Nerkar",
-   "manager": "Sai Vikram",
-   "created": "2026-11-23T10:02:37Z",
-   "sev1Start": "2026-11-23T10:02:37Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-23T10:24:01Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.03,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CL8Q1AV8C",
-    "channelName": "sev1-486489495-vhi-member-engagement-platform-sig",
-    "channelCreated": "2026-11-23T10:02:43Z",
-    "cicCommander": "Dominika Barrett",
-    "cicJoinedAt": "2026-11-23T10:02:57Z",
-    "lastHumanTs": "2026-11-23T10:16:20Z",
-    "lastCicTs": "2026-11-23T10:03:55Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 2,
-    "humanMsgLast24h": 2,
-    "participants": [
-     "Dominika Barrett",
-     "Mirza Ameer Ali Baig",
-     "Snehal Nerkar",
-     "Jake Watkins",
-     "Paul Bonner",
-     "Balaji Lakshmanan"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": null,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": false,
-    "recent": [
-     {
-      "ts": "2026-11-23T10:16:20Z",
-      "author": "Dominika Barrett",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T10:14:26Z",
-      "author": "Mirza Ameer Ali Baig",
-      "text": ""
-     }
-    ],
-    "summary": "VHI: Account loading slow in prod. Dominika Barrett CIC EMEA. Snehal Nerkar owner (Sai Vikram). Customer call requested. Last human msg 15:46 IST. m30=2, m60=2.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "486487907",
-   "subject": "Field to be indexed since the SOQL Query is long running in prod instance",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Activision Publishing, Inc.",
-   "owner": "Jaydeep Godara",
-   "manager": "Mirza",
-   "created": "2026-11-23T09:56:22Z",
-   "sev1Start": "2026-11-23T09:56:22Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-23T10:32:01Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.05,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CKPKXNZSB",
-    "channelName": "sev1-486487907-activision-publishing-inc-sig",
-    "channelCreated": "2026-11-23T09:56:28Z",
-    "cicCommander": "Myles Slevin",
-    "cicJoinedAt": "2026-11-23T09:57:27Z",
-    "lastHumanTs": "2026-11-23T10:09:53Z",
-    "lastCicTs": "2026-11-23T09:58:55Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 1,
-    "humanMsgLast24h": 2,
-    "participants": [
-     "Myles Slevin",
-     "Mirza Ameer Ali Baig",
-     "Jaydeep Godara",
-     "Divya Sharma",
-     "Tessa Horn",
-     "Mani Teja Devaragudi",
-     "Tej Chigateri",
-     "Balaji Lakshmanan"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": null,
-    "nextStepOrEtaStated": false,
-    "csmPresent": true,
-    "backlineEngaged": false,
-    "recent": [
-     {
-      "ts": "2026-11-23T10:09:53Z",
-      "author": "Mirza Ameer Ali Baig",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T09:58:55Z",
-      "author": "Myles Slevin",
-      "text": ""
-     }
-    ],
-    "summary": "Activision: Long-running SOQL \u2014 field indexing needed. Status \u2192 Working. Myles Slevin CIC EMEA. Jaydeep Godara owner (Mirza). No bridge. Last human msg 15:39 IST. m30=0, m60=1.",
-    "error": null
-   }
-  },
   {
    "caseNum": "486450668",
    "subject": "Salesforce connected app issue: Multiple connected app need re-authentication",
@@ -210,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T09:52:27Z",
+   "lastModified": "2026-11-23T11:37:01Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.14,
+   "ageDays": 0.47,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -224,11 +34,11 @@
     "channelCreated": "2026-11-23T08:14:41Z",
     "cicCommander": "Dominika Barrett",
     "cicJoinedAt": "2026-11-23T08:16:41Z",
-    "lastHumanTs": "2026-11-23T08:43:34Z",
-    "lastCicTs": "2026-11-23T08:16:41Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 15,
+    "lastHumanTs": "2026-11-23T12:15:59Z",
+    "lastCicTs": "2026-11-23T12:15:59Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 20,
     "participants": [
      "Dominika Barrett",
      "Baji Shaik",
@@ -240,105 +50,34 @@
      "Shagun Sood",
      "Gabriel Avila",
      "Andrei Badulescu",
-     "Siddharth Jain"
+     "Siddharth Jain",
+     "Fernanda Granado",
+     "David Ryan"
     ],
     "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-23T08:15:56Z",
+    "lastBridgeTs": "2026-11-23T08:37:49Z",
     "customerUpdateGiven": true,
     "nextStepOrEtaStated": true,
     "csmPresent": true,
-    "backlineEngaged": false,
+    "backlineEngaged": true,
     "recent": [
      {
-      "ts": "2026-11-23T08:43:34Z",
+      "ts": "2026-11-23T12:15:59Z",
+      "author": "Dominika Barrett",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T10:41:11Z",
       "author": "Baji Shaik",
       "text": ""
      },
      {
-      "ts": "2026-11-23T08:43:18Z",
-      "author": "Vamsi Krishna Settipalli",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T08:40:20Z",
-      "author": "RAJASHREE DAS",
-      "text": ""
-     }
-    ],
-    "summary": "Workday: Connected apps re-auth failure. Mirza EMEA QB, Baji Shaik owner. CIC Dominika Barrett. Last human msg 14:13 IST. Quiet >60min. m30=0, m60=0.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "486448925",
-   "subject": "Unable to Deep Clone",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
-   "account": "Boston Scientific Corporation",
-   "owner": "Snehal Nerkar",
-   "manager": "Sai Vikram",
-   "created": "2026-11-23T06:50:54Z",
-   "sev1Start": "2026-11-23T06:50:54Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-23T10:16:46Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.14,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CL7BSGRRA",
-    "channelName": "sev1-486448925-boston-scientific-corporation-sig",
-    "channelCreated": "2026-11-23T06:51:00Z",
-    "cicCommander": "Bharath Krishna Reddy Chitreddy",
-    "cicJoinedAt": "2026-11-23T07:22:00Z",
-    "lastHumanTs": "2026-11-23T09:22:03Z",
-    "lastCicTs": "2026-11-23T07:22:00Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 12,
-    "participants": [
-     "Bharath Krishna Reddy Chitreddy",
-     "Snehal Nerkar",
-     "Vamsi Krishna Settipalli",
-     "Vivek Sharma",
-     "Meghana Prakash",
-     "Dan Fowler",
-     "Patrick Holstad",
-     "Rohit Dash",
-     "Ryan Vaal",
-     "Katie Winston",
-     "Lauren Baranggay",
-     "Cassie Caldwell"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": null,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": false,
-    "recent": [
-     {
-      "ts": "2026-11-23T09:22:03Z",
-      "author": "Snehal Nerkar",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T09:18:31Z",
-      "author": "Snehal Nerkar",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T08:31:00Z",
+      "ts": "2026-11-23T10:38:26Z",
       "author": "Vamsi Krishna Settipalli",
       "text": ""
      }
     ],
-    "summary": "Boston Scientific: Deep Clone failure \u2014 ServiceMax license missing. Bharath Krishna Reddy Chitreddy CIC EMEA. Snehal Nerkar owner (Sai Vikram). Last human msg 14:52 IST. Quiet >60min. m30=0, m60=0.",
+    "summary": "Workday: Refresh token TTL expired (30-day idle policy) \u2014 Jira/ServiceNow/SnapLogic connected apps all affected. Root cause confirmed by Baji Shaik. Dominika Barrett CIC EMEA active throughout. Bridge active since 14:07 IST. Fernanda Granado added 17:48 IST. Last human: Dominika 17:45 IST. m30=2, m60=2.",
     "error": null
    }
   },
@@ -355,12 +94,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T09:28:52Z",
+   "lastModified": "2026-11-23T12:38:49Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.75,
+   "ageDays": 1.86,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -368,12 +107,12 @@
     "channelName": "sev1-486018304-pacific-gas--electric-company-sig",
     "channelCreated": "2026-11-21T21:33:07Z",
     "cicCommander": "Jens Geschwandtner",
-    "cicJoinedAt": "2026-11-23T08:45:58Z",
+    "cicJoinedAt": "2026-11-23T08:46:18Z",
     "lastHumanTs": "2026-11-23T08:46:18Z",
-    "lastCicTs": "2026-11-23T08:45:58Z",
+    "lastCicTs": "2026-11-23T08:46:18Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
-    "humanMsgLast24h": 22,
+    "humanMsgLast24h": 25,
     "participants": [
      "Jens Geschwandtner",
      "Shubham Srivastava",
@@ -388,10 +127,11 @@
      "Stacy Viola",
      "Jaydeep Godara",
      "Salim Basha Shaik",
-     "Bharath Kumar Reddy Gunna"
+     "Bharath Kumar Reddy Gunna",
+     "Fernanda Granado"
     ],
     "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-23T05:32:41Z",
+    "lastBridgeTs": "2026-11-23T05:32:11Z",
     "customerUpdateGiven": true,
     "nextStepOrEtaStated": true,
     "csmPresent": true,
@@ -408,12 +148,12 @@
       "text": ""
      },
      {
-      "ts": "2026-11-23T05:32:31Z",
-      "author": "Cara Cephus",
+      "ts": "2026-11-23T05:32:11Z",
+      "author": "Praveen Kumar Thaduri",
       "text": ""
      }
     ],
-    "summary": "PG&E Login latency: 2-day case. Jens Geschwandtner CIC EMEA. Shubham Srivastava owner. CAT engaged. Last human msg 14:16 IST. Quiet >60min. m30=0, m60=0.",
+    "summary": "PG&E Login latency: 2-day case. Jens Geschwandtner CIC EMEA rejoined 14:16 IST. Shubham Srivastava re-added as owner 14:24 IST. CAT team engaged (customer call 12p EST). Last human: Jens 14:16 IST. Quiet >3h. m30=0, m60=0.",
     "error": null
    }
   },
@@ -430,12 +170,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T10:26:11Z",
+   "lastModified": "2026-11-23T12:44:40Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 5.36,
+   "ageDays": 5.44,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -443,12 +183,12 @@
     "channelName": "sev1-484884227-pacific-gas--electric-company-sig",
     "channelCreated": "2026-11-18T01:24:10Z",
     "cicCommander": "Jens Geschwandtner",
-    "cicJoinedAt": "2026-11-23T06:46:01Z",
-    "lastHumanTs": "2026-11-23T08:22:57Z",
-    "lastCicTs": "2026-11-23T06:46:01Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 35,
+    "cicJoinedAt": "2026-11-23T07:45:01Z",
+    "lastHumanTs": "2026-11-23T12:47:10Z",
+    "lastCicTs": "2026-11-23T07:45:01Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 45,
     "participants": [
      "Jens Geschwandtner",
      "Pavan Kumar Boya",
@@ -464,7 +204,8 @@
      "Tilak Gujjer",
      "Ayush Kumar",
      "Vamsi Krishna Settipalli",
-     "Jagadeesh Adaveni"
+     "Jagadeesh Adaveni",
+     "Aman Maheshwari"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-23T05:33:13Z",
@@ -474,22 +215,22 @@
     "backlineEngaged": true,
     "recent": [
      {
-      "ts": "2026-11-23T08:22:57Z",
-      "author": "Divya Sharma",
+      "ts": "2026-11-23T12:47:10Z",
+      "author": "Aman Maheshwari",
       "text": ""
      },
      {
-      "ts": "2026-11-23T07:54:41Z",
-      "author": "Archita Srivastava",
+      "ts": "2026-11-23T12:35:22Z",
+      "author": "Pavan Kumar Boya",
       "text": ""
      },
      {
-      "ts": "2026-11-23T06:46:01Z",
+      "ts": "2026-11-23T12:11:08Z",
       "author": "Jens Geschwandtner",
       "text": ""
      }
     ],
-    "summary": "PG&E Dashboard latency: 5-day case. Jens Geschwandtner CIC EMEA. Pavan Kumar Boya owner. IsEscalated=true. Last human msg 13:52 IST. Quiet >2h. m30=0, m60=0.",
+    "summary": "PG&E Dashboard latency: 5-day case. IsEscalated=true. Jens Geschwandtner CIC EMEA rejoined 13:15 IST. OmniStudio/FlexCard ruled out \u2014 reassignment to Experience Sites Runtime needed. Aman Maheshwari added 17:37 IST. Last human: Aman 18:17 IST. Very active. m30=2, m60=2.",
     "error": null
    }
   },
@@ -506,12 +247,12 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting on Bug Fix",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T09:29:06Z",
+   "lastModified": "2026-11-23T12:26:30Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 6.27,
+   "ageDays": 6.36,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -519,57 +260,58 @@
     "channelName": "sev1-484691943-air-india-limited-sig",
     "channelCreated": "2026-11-20T10:30:45Z",
     "cicCommander": "Alisha Dias",
-    "cicJoinedAt": "2026-11-20T10:34:46Z",
-    "lastHumanTs": "2026-11-20T12:44:09Z",
-    "lastCicTs": "2026-11-20T12:44:09Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 27,
+    "cicJoinedAt": "2026-11-23T08:42:17Z",
+    "lastHumanTs": "2026-11-23T12:43:05Z",
+    "lastCicTs": "2026-11-23T08:42:17Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 35,
     "participants": [
      "Alisha Dias",
-     "David Ryan",
      "Nagapavan Kumar Mulinti",
-     "Jyothirmayee Ramineni",
+     "Nikhil Srivastava",
      "Sanigdha Bhutani",
      "Prateek Sharma",
      "Akhil Mehra",
      "Shreya Loni",
      "Asal Elleuch",
      "Rachna Singh",
-     "Dima Statz"
+     "Dima Statz",
+     "Sai Vikram Kinnera",
+     "Poorna Chander Chiliveri"
     ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": null,
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-23T08:50:30Z",
+    "customerUpdateGiven": true,
     "nextStepOrEtaStated": true,
     "csmPresent": true,
-    "backlineEngaged": false,
+    "backlineEngaged": true,
     "recent": [
      {
-      "ts": "2026-11-20T12:44:09Z",
-      "author": "David Ryan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-20T12:22:59Z",
+      "ts": "2026-11-23T12:43:05Z",
       "author": "Nagapavan Kumar Mulinti",
       "text": ""
      },
      {
-      "ts": "2026-11-20T12:21:32Z",
-      "author": "Nagapavan Kumar Mulinti",
+      "ts": "2026-11-23T12:31:18Z",
+      "author": "Alisha Dias",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T12:18:44Z",
+      "author": "Sai Vikram Kinnera",
       "text": ""
      }
     ],
-    "summary": "Air India: ECI delay, T&P-Waiting on Bug Fix. 6-day case. Quiet >3 days in Slack. m30=0, m60=0.",
+    "summary": "Air India: ECI delay, T&P-Waiting on Bug Fix. 6-day case. Alisha Dias CIC EMEA rejoined 14:12 IST. Sai Vikram joined 13:58 IST. 11AM PT Engineering call for bug ownership/fix ETA. December peak urgency. ECI team paged. Sanigdha Bhutani (CSM) present. Last human: Nagapavan 18:13 IST. m30=2, m60=2.",
     "error": null
    }
   },
   {
    "caseNum": "480445853",
    "subject": "Slack & Salesforce Swarming Integration: Action buttons unresponsive in Slack Sandbox",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
+   "status": "Working",
+   "subStatus": "Waiting on Internal",
    "account": "Hewlett Packard Enterprise Company",
    "owner": "Balu Chennupati",
    "manager": "Shubha",
@@ -578,33 +320,32 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting for Resolution",
    "lastPublicActivity": "2026-11-20T11:37:38Z",
-   "lastModified": "2026-11-23T10:13:52Z",
+   "lastModified": "2026-11-23T12:47:50Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 19.1,
+   "ageDays": 19.2,
    "hasBridge": false,
    "slack": {
     "found": true,
     "channelId": "C0CECUKUBGF",
     "channelName": "sev1-480445853-hewlett-packard-enterprise-company-sig",
     "channelCreated": "2026-11-04T07:49:12Z",
-    "cicCommander": "Kranti Bharath Tadipatri",
-    "cicJoinedAt": "2026-11-20T16:07:15Z",
-    "lastHumanTs": "2026-11-20T16:18:21Z",
-    "lastCicTs": "2026-11-20T16:07:15Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 51,
+    "cicCommander": "Raj Lakshman",
+    "cicJoinedAt": "2026-11-23T09:28:05Z",
+    "lastHumanTs": "2026-11-23T12:17:10Z",
+    "lastCicTs": "2026-11-23T09:28:05Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 55,
     "participants": [
-     "Kranti Bharath Tadipatri",
+     "Raj Lakshman",
      "Balu Chennupati",
      "Lokesh Verma",
      "Neha Mishra",
      "Dhiraj Ratawa",
      "Nimit Vikrama",
-     "Raj Lakshman",
      "Maninder Singh Mistry",
      "Arvind Kumar Attri",
      "Poorna Chander Chiliveri",
@@ -613,72 +354,39 @@
      "Hanain Hafeez",
      "David Ryan",
      "Karen Nash-Marchand",
-     "Chelsea Beerse"
+     "Chelsea Beerse",
+     "Sai Vikram Kinnera",
+     "Ashwanth Gunasekaran"
     ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-20T15:38:46Z",
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
     "customerUpdateGiven": null,
     "nextStepOrEtaStated": true,
-    "csmPresent": true,
+    "csmPresent": false,
     "backlineEngaged": true,
     "recent": [
      {
-      "ts": "2026-11-20T16:18:21Z",
-      "author": "Nimit Vikrama",
+      "ts": "2026-11-23T12:17:10Z",
+      "author": "Raj Lakshman",
       "text": ""
      },
      {
-      "ts": "2026-11-20T16:11:24Z",
-      "author": "Nimit Vikrama",
+      "ts": "2026-11-23T11:58:43Z",
+      "author": "Balu Chennupati",
       "text": ""
      },
      {
-      "ts": "2026-11-20T16:07:15Z",
-      "author": "Kranti Bharath Tadipatri",
+      "ts": "2026-11-23T10:57:22Z",
+      "author": "Sai Vikram Kinnera",
       "text": ""
      }
     ],
-    "summary": "HPE: 19-day case. Need More Info/Waiting on Customer. IsEscalated=true. Owner Balu Chennupati (Shubha). Quiet >3 days in Slack. m30=0, m60=0.",
+    "summary": "HPE: 19-day case. Status changed to Working/Waiting on Internal. Raj Lakshman new CIC EMEA commander (joined 14:05 IST). Balu Chennupati re-added as owner 14:27 IST. Investigating Finish/Reopen buttons, app presence after swarm close. Ashwanth Gunasekaran (product) engaged. Last human: Raj 17:47 IST. m30=1, m60=2.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-23T08:56:00+00:00",
-   "cases": {
-    "486471593": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-23T08:49:00Z",
-     "status": "Working"
-    },
-    "486450668": {
-     "m60": 12,
-     "m30": 5,
-     "lastHuman": "2026-11-23T08:43:34Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 8,
-     "m30": 4,
-     "lastHuman": "2026-11-23T08:22:57Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T12:44:09Z",
-     "status": "Working"
-    },
-    "480445853": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T16:18:21Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-23T08:58:03+00:00",
    "cases": {
@@ -1169,6 +877,41 @@
      "m30": 0,
      "lastHuman": "2026-11-20T16:18:21Z",
      "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-23T12:51:24+00:00",
+   "cases": {
+    "486450668": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-23T12:15:59Z",
+     "status": "Working"
+    },
+    "486018304": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:46:18Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-23T12:47:10Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-23T12:43:05Z",
+     "status": "Working"
+    },
+    "480445853": {
+     "m60": 2,
+     "m30": 1,
+     "lastHuman": "2026-11-23T12:17:10Z",
+     "status": "Working"
     }
    }
   }
