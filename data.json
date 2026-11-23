@@ -29408,6 +29408,17 @@
           "bridgeNA": false
         }
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "label": "Nov 23",
+      "dayOfWeek": "Mon",
+      "isWeekend": false,
+      "manager": null,
+      "canvasId": null,
+      "eodDone": false,
+      "callouts": [],
+      "cases": []
     }
   ],
   "generated": "2026-11-20T00:00:00+05:30"
