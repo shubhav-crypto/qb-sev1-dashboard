@@ -1,74 +1,12 @@
 {
  "meta": {
-  "generated": "2026-11-23T09:24:36+00:00",
+  "generated": "2026-11-23T09:41:43+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 7,
+  "totalCic": 6,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
-  {
-   "caseNum": "486471593",
-   "subject": "Your Org on Instance AUS84 has been throttled",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
-   "account": "ENTAIN GROUP PTY LTD",
-   "owner": "Shubham Srivastava",
-   "manager": "Jyothirmayee",
-   "created": "2026-11-23T08:37:49Z",
-   "sev1Start": "2026-11-23T08:37:49Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-23T09:17:28Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.07,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CL83Q2X9A",
-    "channelName": "sev1-486471593-entain-group-pty-ltd-sig",
-    "channelCreated": "2026-11-23T08:37:57Z",
-    "cicCommander": "Sonia Notani",
-    "cicJoinedAt": "2026-11-23T08:38:38Z",
-    "lastHumanTs": "2026-11-23T08:49:00Z",
-    "lastCicTs": "2026-11-23T08:38:38Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 1,
-    "humanMsgLast24h": 2,
-    "participants": [
-     "Sonia Notani",
-     "Shubham Srivastava",
-     "Balaji Lakshmanan",
-     "Anudeep Alapati",
-     "Clare Nicholson",
-     "Divya Sharma"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": null,
-    "nextStepOrEtaStated": false,
-    "csmPresent": true,
-    "backlineEngaged": false,
-    "recent": [
-     {
-      "ts": "2026-11-23T08:49:00Z",
-      "author": "Shubham Srivastava",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T08:38:38Z",
-      "author": "Sonia Notani",
-      "text": ""
-     }
-    ],
-    "summary": "Entain: Org throttled on AUS84. Status \u2192 Need More Info/Waiting on Customer. Sonia Notani (CIC EMEA). Shubham Srivastava owner. Last human msg 14:19 IST. m30=0, m60=1.",
-    "error": null
-   }
-  },
   {
    "caseNum": "486450668",
    "subject": "Salesforce connected app issue: Multiple connected app need re-authentication",
@@ -87,7 +25,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.09,
+   "ageDays": 0.1,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -137,7 +75,7 @@
       "text": ""
      }
     ],
-    "summary": "Workday: Connected apps re-auth failure. Mirza EMEA QB, Baji Shaik owner. CIC Dominika Barrett. Last human msg 14:13 IST. m30=0, m60=1.",
+    "summary": "Workday: Connected apps re-auth failure. Mirza EMEA QB, Baji Shaik owner. CIC Dominika Barrett. Last human msg 14:13 IST. Quiet >30min. m30=0, m60=1.",
     "error": null
    }
   },
@@ -154,12 +92,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T09:22:04Z",
+   "lastModified": "2026-11-23T09:29:32Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.09,
+   "ageDays": 0.1,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -210,7 +148,7 @@
       "text": ""
      }
     ],
-    "summary": "Boston Scientific: Deep Clone failure \u2014 ServiceMax license missing. Bharath Krishna Reddy Chitreddy CIC EMEA. Snehal Nerkar EMEA owner (Sai Vikram). Active. Last human msg 14:52 IST. m30=2, m60=4.",
+    "summary": "Boston Scientific: Deep Clone failure \u2014 ServiceMax license missing. Bharath Krishna Reddy Chitreddy CIC EMEA. Snehal Nerkar EMEA owner (Sai Vikram). Last human msg 14:52 IST. m30=2, m60=4.",
     "error": null
    }
   },
@@ -227,12 +165,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T08:55:15Z",
+   "lastModified": "2026-11-23T09:28:52Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.72,
+   "ageDays": 1.73,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -302,12 +240,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T09:11:51Z",
+   "lastModified": "2026-11-23T09:28:05Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 5.32,
+   "ageDays": 5.33,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -361,7 +299,7 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Dashboard latency: 5-day case. Jens Geschwandtner CIC EMEA. Pavan Kumar Boya EMEA owner. IsEscalated=true. Last human msg 13:52 IST. Quiet. m30=0, m60=0.",
+    "summary": "PG&E Dashboard latency: 5-day case. Jens Geschwandtner CIC EMEA. Pavan Kumar Boya EMEA owner. IsEscalated=true. Last human msg 13:52 IST. Quiet >1h. m30=0, m60=0.",
     "error": null
    }
   },
@@ -378,12 +316,12 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting on Bug Fix",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T08:48:44Z",
+   "lastModified": "2026-11-23T09:29:06Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 6.22,
+   "ageDays": 6.23,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -455,7 +393,7 @@
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 19.07,
+   "ageDays": 19.08,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -516,10 +454,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-23T05:06:34+00:00",
-   "cases": {}
-  },
   {
    "ts": "2026-11-23T05:13:00+00:00",
    "cases": {}
@@ -711,6 +645,47 @@
      "lastHuman": "2026-11-23T08:49:00Z",
      "status": "Need More Information"
     },
+    "486450668": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:43:34Z",
+     "status": "Working"
+    },
+    "486448925": {
+     "m60": 4,
+     "m30": 2,
+     "lastHuman": "2026-11-23T09:22:03Z",
+     "status": "Need More Information"
+    },
+    "486018304": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:46:18Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:22:57Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T12:44:09Z",
+     "status": "Working"
+    },
+    "480445853": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T16:18:21Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-23T09:41:43+00:00",
+   "cases": {
     "486450668": {
      "m60": 1,
      "m30": 0,
