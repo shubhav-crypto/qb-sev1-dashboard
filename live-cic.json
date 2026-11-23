@@ -1,12 +1,76 @@
 {
  "meta": {
-  "generated": "2026-11-23T10:02:46+00:00",
+  "generated": "2026-11-23T10:13:50+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 6,
+  "totalCic": 7,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "486487907",
+   "subject": "Field to be indexed since the SOQL Query is long running in prod instance",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
+   "account": "Activision Publishing, Inc.",
+   "owner": "Jaydeep Godara",
+   "manager": "Mirza",
+   "created": "2026-11-23T09:56:22Z",
+   "sev1Start": "2026-11-23T09:56:22Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-23T10:11:21Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.02,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CKPKXNZSB",
+    "channelName": "sev1-486487907-activision-publishing-inc-sig",
+    "channelCreated": "2026-11-23T09:56:28Z",
+    "cicCommander": "Myles Slevin",
+    "cicJoinedAt": "2026-11-23T09:57:27Z",
+    "lastHumanTs": "2026-11-23T10:09:53Z",
+    "lastCicTs": "2026-11-23T09:58:55Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 2,
+    "participants": [
+     "Myles Slevin",
+     "Mirza Ameer Ali Baig",
+     "Jaydeep Godara",
+     "Divya Sharma",
+     "Tessa Horn",
+     "Mani Teja Devaragudi",
+     "Tej Chigateri",
+     "Balaji Lakshmanan"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-23T10:09:53Z",
+      "author": "Mirza Ameer Ali Baig",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T09:58:55Z",
+      "author": "Myles Slevin",
+      "text": ""
+     }
+    ],
+    "summary": "Activision: Long-running SOQL \u2014 field indexing needed. New case 15:26 IST. Myles Slevin CIC EMEA. Jaydeep Godara owner (Mirza). No bridge yet. Active. m30=2, m60=2.",
+    "error": null
+   }
+  },
   {
    "caseNum": "486450668",
    "subject": "Salesforce connected app issue: Multiple connected app need re-authentication",
@@ -25,7 +89,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.1,
+   "ageDays": 0.12,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -97,7 +161,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.1,
+   "ageDays": 0.12,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -109,7 +173,7 @@
     "lastHumanTs": "2026-11-23T09:22:03Z",
     "lastCicTs": "2026-11-23T07:22:00Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 2,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 12,
     "participants": [
      "Bharath Krishna Reddy Chitreddy",
@@ -148,7 +212,7 @@
       "text": ""
      }
     ],
-    "summary": "Boston Scientific: Deep Clone failure \u2014 ServiceMax license missing. Bharath Krishna Reddy Chitreddy CIC EMEA. Snehal Nerkar EMEA owner (Sai Vikram). Last human msg 14:52 IST. Quiet >30min. m30=0, m60=2.",
+    "summary": "Boston Scientific: Deep Clone failure \u2014 ServiceMax license missing. Bharath Krishna Reddy Chitreddy CIC EMEA. Snehal Nerkar owner (Sai Vikram). Last human msg 14:52 IST. Quiet >60min. m30=0, m60=0.",
     "error": null
    }
   },
@@ -170,7 +234,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.73,
+   "ageDays": 1.74,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -223,7 +287,7 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Login latency: 2-day case. Jens Geschwandtner CIC EMEA. Shubham Srivastava EMEA owner. CAT team engaged. Last human msg 14:16 IST. Quiet >60min. m30=0, m60=0.",
+    "summary": "PG&E Login latency: 2-day case. Jens Geschwandtner CIC EMEA. Shubham Srivastava owner. CAT engaged. Last human msg 14:16 IST. Quiet >60min. m30=0, m60=0.",
     "error": null
    }
   },
@@ -245,7 +309,7 @@
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 5.33,
+   "ageDays": 5.34,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -299,7 +363,7 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Dashboard latency: 5-day case. Jens Geschwandtner CIC EMEA. Pavan Kumar Boya EMEA owner. IsEscalated=true. Last human msg 13:52 IST. Quiet >1h. m30=0, m60=0.",
+    "summary": "PG&E Dashboard latency: 5-day case. Jens Geschwandtner CIC EMEA. Pavan Kumar Boya owner. IsEscalated=true. Last human msg 13:52 IST. Quiet >1.5h. m30=0, m60=0.",
     "error": null
    }
   },
@@ -321,7 +385,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 6.23,
+   "ageDays": 6.25,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -388,12 +452,12 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting for Resolution",
    "lastPublicActivity": "2026-11-20T11:37:38Z",
-   "lastModified": "2026-11-23T09:11:38Z",
+   "lastModified": "2026-11-23T10:06:01Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 19.08,
+   "ageDays": 19.09,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -454,10 +518,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-23T06:18:10+00:00",
-   "cases": {}
-  },
   {
    "ts": "2026-11-23T06:22:11+00:00",
    "cases": {}
@@ -805,6 +865,53 @@
     },
     "486448925": {
      "m60": 2,
+     "m30": 0,
+     "lastHuman": "2026-11-23T09:22:03Z",
+     "status": "Need More Information"
+    },
+    "486018304": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:46:18Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:22:57Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T12:44:09Z",
+     "status": "Working"
+    },
+    "480445853": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T16:18:21Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-23T10:13:50+00:00",
+   "cases": {
+    "486487907": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-23T10:09:53Z",
+     "status": "Need More Information"
+    },
+    "486450668": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:43:34Z",
+     "status": "Working"
+    },
+    "486448925": {
+     "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-23T09:22:03Z",
      "status": "Need More Information"
