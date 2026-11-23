@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-23T09:42:52+00:00",
+  "generated": "2026-11-23T09:52:41+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 6,
@@ -37,7 +37,7 @@
     "lastHumanTs": "2026-11-23T08:43:34Z",
     "lastCicTs": "2026-11-23T08:16:41Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 1,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 15,
     "participants": [
      "Dominika Barrett",
@@ -75,7 +75,7 @@
       "text": ""
      }
     ],
-    "summary": "Workday: Connected apps re-auth failure. Mirza EMEA QB, Baji Shaik owner. CIC Dominika Barrett. Last human msg 14:13 IST. Quiet >30min. m30=0, m60=1.",
+    "summary": "Workday: Connected apps re-auth failure. Mirza EMEA QB, Baji Shaik owner. CIC Dominika Barrett. Last human msg 14:13 IST. Quiet >60min. m30=0, m60=0.",
     "error": null
    }
   },
@@ -182,7 +182,7 @@
     "lastHumanTs": "2026-11-23T08:46:18Z",
     "lastCicTs": "2026-11-23T08:45:58Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 1,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 22,
     "participants": [
      "Jens Geschwandtner",
@@ -223,7 +223,7 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Login latency: 2-day case. Jens Geschwandtner CIC EMEA. Shubham Srivastava EMEA owner. CAT team engaged. Last human msg 14:16 IST. m30=0, m60=1.",
+    "summary": "PG&E Login latency: 2-day case. Jens Geschwandtner CIC EMEA. Shubham Srivastava EMEA owner. CAT team engaged. Last human msg 14:16 IST. Quiet >60min. m30=0, m60=0.",
     "error": null
    }
   },
@@ -454,10 +454,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-23T06:04:57+00:00",
-   "cases": {}
-  },
   {
    "ts": "2026-11-23T06:05:42+00:00",
    "cases": {}
@@ -737,6 +733,47 @@
     },
     "486018304": {
      "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:46:18Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:22:57Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T12:44:09Z",
+     "status": "Working"
+    },
+    "480445853": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T16:18:21Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-23T09:52:41+00:00",
+   "cases": {
+    "486450668": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:43:34Z",
+     "status": "Working"
+    },
+    "486448925": {
+     "m60": 4,
+     "m30": 2,
+     "lastHuman": "2026-11-23T09:22:03Z",
+     "status": "Need More Information"
+    },
+    "486018304": {
+     "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-23T08:46:18Z",
      "status": "Working"
