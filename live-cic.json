@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-23T09:52:41+00:00",
+  "generated": "2026-11-23T10:02:46+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 6,
@@ -20,7 +20,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T09:09:39Z",
+   "lastModified": "2026-11-23T09:52:27Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -108,8 +108,8 @@
     "cicJoinedAt": "2026-11-23T07:22:00Z",
     "lastHumanTs": "2026-11-23T09:22:03Z",
     "lastCicTs": "2026-11-23T07:22:00Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 4,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 2,
     "humanMsgLast24h": 12,
     "participants": [
      "Bharath Krishna Reddy Chitreddy",
@@ -148,7 +148,7 @@
       "text": ""
      }
     ],
-    "summary": "Boston Scientific: Deep Clone failure \u2014 ServiceMax license missing. Bharath Krishna Reddy Chitreddy CIC EMEA. Snehal Nerkar EMEA owner (Sai Vikram). Last human msg 14:52 IST. m30=2, m60=4.",
+    "summary": "Boston Scientific: Deep Clone failure \u2014 ServiceMax license missing. Bharath Krishna Reddy Chitreddy CIC EMEA. Snehal Nerkar EMEA owner (Sai Vikram). Last human msg 14:52 IST. Quiet >30min. m30=0, m60=2.",
     "error": null
    }
   },
@@ -454,10 +454,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-23T06:05:42+00:00",
-   "cases": {}
-  },
   {
    "ts": "2026-11-23T06:18:10+00:00",
    "cases": {}
@@ -769,6 +765,47 @@
     "486448925": {
      "m60": 4,
      "m30": 2,
+     "lastHuman": "2026-11-23T09:22:03Z",
+     "status": "Need More Information"
+    },
+    "486018304": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:46:18Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:22:57Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T12:44:09Z",
+     "status": "Working"
+    },
+    "480445853": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T16:18:21Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-23T10:02:46+00:00",
+   "cases": {
+    "486450668": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:43:34Z",
+     "status": "Working"
+    },
+    "486448925": {
+     "m60": 2,
+     "m30": 0,
      "lastHuman": "2026-11-23T09:22:03Z",
      "status": "Need More Information"
     },
