@@ -1,12 +1,74 @@
 {
  "meta": {
-  "generated": "2026-11-23T10:13:50+00:00",
+  "generated": "2026-11-23T10:23:24+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 7,
+  "totalCic": 8,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "486489495",
+   "subject": "Account loading is slow today in production",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "VHI Member Engagement Platform",
+   "owner": "Snehal Nerkar",
+   "manager": "Sai Vikram",
+   "created": "2026-11-23T10:02:37Z",
+   "sev1Start": "2026-11-23T10:02:37Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-23T10:14:21Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.01,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CL8Q1AV8C",
+    "channelName": "sev1-486489495-vhi-member-engagement-platform-sig",
+    "channelCreated": "2026-11-23T10:02:43Z",
+    "cicCommander": "Dominika Barrett",
+    "cicJoinedAt": "2026-11-23T10:02:57Z",
+    "lastHumanTs": "2026-11-23T10:16:20Z",
+    "lastCicTs": "2026-11-23T10:03:55Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 2,
+    "participants": [
+     "Dominika Barrett",
+     "Mirza Ameer Ali Baig",
+     "Snehal Nerkar",
+     "Jake Watkins",
+     "Paul Bonner",
+     "Balaji Lakshmanan"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-23T10:16:20Z",
+      "author": "Dominika Barrett",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T09:14:26Z",
+      "author": "Mirza Ameer Ali Baig",
+      "text": ""
+     }
+    ],
+    "summary": "VHI: Account loading slow in prod. New case 15:32 IST. Dominika Barrett CIC EMEA. Snehal Nerkar owner (Sai Vikram). Customer call requested. No bridge yet. m30=2, m60=2.",
+    "error": null
+   }
+  },
   {
    "caseNum": "486487907",
    "subject": "Field to be indexed since the SOQL Query is long running in prod instance",
@@ -25,7 +87,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.02,
+   "ageDays": 0.04,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -36,7 +98,7 @@
     "cicJoinedAt": "2026-11-23T09:57:27Z",
     "lastHumanTs": "2026-11-23T10:09:53Z",
     "lastCicTs": "2026-11-23T09:58:55Z",
-    "humanMsgLast30m": 2,
+    "humanMsgLast30m": 1,
     "humanMsgLast60m": 2,
     "humanMsgLast24h": 2,
     "participants": [
@@ -67,7 +129,7 @@
       "text": ""
      }
     ],
-    "summary": "Activision: Long-running SOQL \u2014 field indexing needed. New case 15:26 IST. Myles Slevin CIC EMEA. Jaydeep Godara owner (Mirza). No bridge yet. Active. m30=2, m60=2.",
+    "summary": "Activision: Long-running SOQL \u2014 field indexing needed. Myles Slevin CIC EMEA. Jaydeep Godara owner (Mirza). No bridge yet. Last human msg 15:39 IST. m30=1, m60=2.",
     "error": null
    }
   },
@@ -89,7 +151,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.12,
+   "ageDays": 0.13,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -156,12 +218,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T09:29:32Z",
+   "lastModified": "2026-11-23T10:16:46Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.12,
+   "ageDays": 0.14,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -309,7 +371,7 @@
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 5.34,
+   "ageDays": 5.35,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -385,7 +447,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 6.25,
+   "ageDays": 6.26,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -452,7 +514,7 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting for Resolution",
    "lastPublicActivity": "2026-11-20T11:37:38Z",
-   "lastModified": "2026-11-23T10:06:01Z",
+   "lastModified": "2026-11-23T10:13:52Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
@@ -518,10 +580,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-23T06:22:11+00:00",
-   "cases": {}
-  },
   {
    "ts": "2026-11-23T06:32:15+00:00",
    "cases": {}
@@ -901,6 +959,59 @@
     "486487907": {
      "m60": 2,
      "m30": 2,
+     "lastHuman": "2026-11-23T10:09:53Z",
+     "status": "Need More Information"
+    },
+    "486450668": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:43:34Z",
+     "status": "Working"
+    },
+    "486448925": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T09:22:03Z",
+     "status": "Need More Information"
+    },
+    "486018304": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:46:18Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:22:57Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T12:44:09Z",
+     "status": "Working"
+    },
+    "480445853": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T16:18:21Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-23T10:23:24+00:00",
+   "cases": {
+    "486489495": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-23T10:16:20Z",
+     "status": "Working"
+    },
+    "486487907": {
+     "m60": 2,
+     "m30": 1,
      "lastHuman": "2026-11-23T10:09:53Z",
      "status": "Need More Information"
     },
