@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-23T15:03:00+00:00",
+  "generated": "2026-11-23T15:12:57+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 6,
@@ -10,8 +10,8 @@
   {
    "caseNum": "486557577",
    "subject": "Unable to disable PKCE for Collibra Connected App in LLESIT environment",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
    "account": "Student Loans Company UK - LLE",
    "owner": "Shubham Srivastava",
    "manager": "Jyothirmayee",
@@ -20,7 +20,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T15:02:02Z",
+   "lastModified": "2026-11-23T15:11:34Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -90,7 +90,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T14:37:59Z",
+   "lastModified": "2026-11-23T15:10:32Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -106,8 +106,8 @@
     "cicJoinedAt": "2026-11-23T13:51:18Z",
     "lastHumanTs": "2026-11-23T14:37:58Z",
     "lastCicTs": "2026-11-23T13:51:51Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 5,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 2,
     "humanMsgLast24h": 5,
     "participants": [
      "Myles Slevin",
@@ -302,7 +302,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T14:49:25Z",
+   "lastModified": "2026-11-23T15:10:05Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
@@ -441,47 +441,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-23T10:02:46+00:00",
-   "cases": {
-    "486450668": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T08:43:34Z",
-     "status": "Working"
-    },
-    "486448925": {
-     "m60": 2,
-     "m30": 0,
-     "lastHuman": "2026-11-23T09:22:03Z",
-     "status": "Need More Information"
-    },
-    "486018304": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T08:46:18Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T08:22:57Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T12:44:09Z",
-     "status": "Working"
-    },
-    "480445853": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T16:18:21Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-23T10:13:50+00:00",
    "cases": {
@@ -898,6 +857,47 @@
     "486543831": {
      "m60": 5,
      "m30": 2,
+     "lastHuman": "2026-11-23T14:37:58Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "486018304": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:46:18Z",
+     "status": "Working"
+    },
+    "485474802": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-23T14:41:09Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T12:47:10Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T12:43:05Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-23T15:12:57+00:00",
+   "cases": {
+    "486557577": {
+     "m60": 4,
+     "m30": 2,
+     "lastHuman": "2026-11-23T15:00:29Z",
+     "status": "Need More Information"
+    },
+    "486543831": {
+     "m60": 2,
+     "m30": 0,
      "lastHuman": "2026-11-23T14:37:58Z",
      "status": "Call/Meeting Scheduled"
     },
