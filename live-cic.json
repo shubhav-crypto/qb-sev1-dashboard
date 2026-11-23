@@ -1,78 +1,372 @@
 {
  "meta": {
-  "generated": "2026-11-23T06:32:15+00:00",
+  "generated": "2026-11-23T08:56:00+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 0,
+  "totalCic": 5,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
- "cases": [],
- "history": [
+ "cases": [
   {
-   "ts": "2026-11-20T15:23:31+00:00",
-   "cases": {
-    "485624508": {
-     "m60": 10,
-     "m30": 9,
-     "lastHuman": "2026-11-20T15:16:54Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "485619669": {
-     "m60": 8,
-     "m30": 5,
-     "lastHuman": "2026-11-20T15:16:40Z",
-     "status": "Working"
-    },
-    "485612440": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-20T14:42:33Z",
-     "status": "Need More Information"
-    },
-    "485604983": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": null,
-     "status": "Working"
-    },
-    "485571535": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T14:20:13Z",
-     "status": "Solution Provided"
-    },
-    "485539348": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-20T15:01:31Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 4,
-     "m30": 0,
-     "lastHuman": "2026-11-20T14:48:52Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "484746982": {
-     "m60": 2,
-     "m30": 0,
-     "lastHuman": "2026-11-20T14:47:46Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T12:44:09Z",
-     "status": "Working"
-    },
-    "480445853": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-20T15:15:10Z",
-     "status": "Working"
-    }
+   "caseNum": "486471593",
+   "subject": "Your Org on Instance AUS84 has been throttled",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "ENTAIN GROUP PTY LTD",
+   "owner": "Shubham Srivastava",
+   "manager": "Jyothirmayee",
+   "created": "2026-11-23T08:37:49Z",
+   "sev1Start": "2026-11-23T08:37:49Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-23T08:49:23Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.07,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CL83Q2X9A",
+    "channelName": "sev1-486471593-entain-group-pty-ltd-sig",
+    "channelCreated": "2026-11-23T08:37:57Z",
+    "cicCommander": "Sonia Notani",
+    "cicJoinedAt": "2026-11-23T08:38:38Z",
+    "lastHumanTs": "2026-11-23T08:49:00Z",
+    "lastCicTs": "2026-11-23T08:38:38Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 2,
+    "participants": [
+     "Sonia Notani",
+     "Shubham Srivastava",
+     "Balaji Lakshmanan",
+     "Anudeep Alapati",
+     "Clare Nicholson",
+     "Divya Sharma"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-23T08:49:00Z",
+      "author": "Shubham Srivastava",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T08:38:38Z",
+      "author": "Sonia Notani",
+      "text": ""
+     }
+    ],
+    "summary": "Entain: New case \u2014 org throttled on AUS84. Sonia Notani (CIC EMEA) joined 14:08 IST. Shubham Srivastava joined as new EMEA owner 14:19 IST. No bridge yet. m30=1.",
+    "error": null
    }
   },
+  {
+   "caseNum": "486450668",
+   "subject": "Salesforce connected app issue: Multiple connected app need re-authentication",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Workday, Inc.",
+   "owner": "Baji Shaik",
+   "manager": "Jyothirmayee",
+   "created": "2026-11-23T06:58:49Z",
+   "sev1Start": "2026-11-23T06:58:49Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-23T08:46:25Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.08,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CL41V7EAE",
+    "channelName": "sev1-486450668-workday-inc-sig",
+    "channelCreated": "2026-11-23T08:14:41Z",
+    "cicCommander": "Dominika Barrett",
+    "cicJoinedAt": "2026-11-23T08:16:41Z",
+    "lastHumanTs": "2026-11-23T08:43:34Z",
+    "lastCicTs": "2026-11-23T08:16:41Z",
+    "humanMsgLast30m": 5,
+    "humanMsgLast60m": 12,
+    "humanMsgLast24h": 15,
+    "participants": [
+     "Dominika Barrett",
+     "Baji Shaik",
+     "Mirza Ameer Ali Baig",
+     "RAJASHREE DAS",
+     "Vamsi Krishna Settipalli",
+     "Balaji Lakshmanan",
+     "Siddharth Arora",
+     "Shagun Sood",
+     "Gabriel Avila",
+     "Andrei Badulescu",
+     "Siddharth Jain"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-23T08:15:56Z",
+    "customerUpdateGiven": true,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-23T08:43:34Z",
+      "author": "Baji Shaik",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T08:43:18Z",
+      "author": "Vamsi Krishna Settipalli",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T08:40:20Z",
+      "author": "RAJASHREE DAS",
+      "text": ""
+     }
+    ],
+    "summary": "Workday: Connected apps re-auth failure (Jira, ServiceNow, SnapLogic). Mirza EMEA QB, Baji Shaik owner. Customer bridge active. CIC Dominika Barrett. 2h customer checkpoints. Investigation ongoing. m30=5.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "484884227",
+   "subject": "Dashboard Latency occurred in Production and UAT",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Pacific Gas & Electric Company",
+   "owner": "Pavan Kumar Boya",
+   "manager": "Rohit",
+   "created": "2026-11-18T01:24:10Z",
+   "sev1Start": "2026-11-18T01:24:10Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-23T08:43:06Z",
+   "activeSwarm": true,
+   "isEscalated": true,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 5.31,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CJH7C8E8K",
+    "channelName": "sev1-484884227-pacific-gas--electric-company-sig",
+    "channelCreated": "2026-11-18T01:24:10Z",
+    "cicCommander": "Jens Geschwandtner",
+    "cicJoinedAt": "2026-11-23T06:46:01Z",
+    "lastHumanTs": "2026-11-23T08:22:57Z",
+    "lastCicTs": "2026-11-23T06:46:01Z",
+    "humanMsgLast30m": 4,
+    "humanMsgLast60m": 8,
+    "humanMsgLast24h": 35,
+    "participants": [
+     "Jens Geschwandtner",
+     "Pavan Kumar Boya",
+     "Mirza Ameer Ali Baig",
+     "Archita Srivastava",
+     "Praveen Kumar Thaduri",
+     "Divya Sharma",
+     "Abhishek Jain (BLR)",
+     "Rishabh Raj",
+     "Suraj Thombre",
+     "Cara Cephus",
+     "Priyam Dutta",
+     "Tilak Gujjer",
+     "Ayush Kumar",
+     "Vamsi Krishna Settipalli",
+     "Jagadeesh Adaveni"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-23T05:33:13Z",
+    "customerUpdateGiven": true,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": true,
+    "recent": [
+     {
+      "ts": "2026-11-23T08:22:57Z",
+      "author": "Divya Sharma",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T08:17:57Z",
+      "author": "Pavan Kumar Boya (via bot)",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T07:54:41Z",
+      "author": "Archita Srivastava",
+      "text": ""
+     }
+    ],
+    "summary": "PG&E: Dashboard latency 5-day case. Jens Geschwandtner (CIC EMEA) since 12:16 IST. Pavan Kumar Boya new EMEA owner at 14:05 IST. OmniStudio/Experience Sites exhausted; possible LCS caching issue. CAT team engaged. Customer call at 12p EST. IsEscalated=true. m30=4.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "484691943",
+   "subject": "Recurring Delays in Voice Call Einstein Conversation Insights Generation",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Air India Limited",
+   "owner": "Nagapavan Kumar Mulinti",
+   "manager": "Nikhil",
+   "created": "2026-11-17T09:19:36Z",
+   "sev1Start": "2026-11-20T10:30:38Z",
+   "cicFlag": true,
+   "cicSubstatus": "T&P - Waiting on Bug Fix",
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-23T08:48:44Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 6.21,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CKMFKV67K",
+    "channelName": "sev1-484691943-air-india-limited-sig",
+    "channelCreated": "2026-11-20T10:30:45Z",
+    "cicCommander": "Alisha Dias",
+    "cicJoinedAt": "2026-11-20T10:34:46Z",
+    "lastHumanTs": "2026-11-20T12:44:09Z",
+    "lastCicTs": "2026-11-20T12:44:09Z",
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
+    "humanMsgLast24h": 27,
+    "participants": [
+     "Alisha Dias",
+     "David Ryan",
+     "Nagapavan Kumar Mulinti",
+     "Jyothirmayee Ramineni",
+     "Sanigdha Bhutani",
+     "Prateek Sharma",
+     "Akhil Mehra",
+     "Shreya Loni",
+     "Asal Elleuch",
+     "Rachna Singh",
+     "Dima Statz"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-20T12:44:09Z",
+      "author": "David Ryan",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T12:22:59Z",
+      "author": "Nagapavan Kumar Mulinti",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T12:21:32Z",
+      "author": "Nagapavan Kumar Mulinti",
+      "text": ""
+     }
+    ],
+    "summary": "Air India: ECI delay, T&P-Waiting on Bug Fix. 6-day case. Quiet >2 days in Slack. m30=0.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "480445853",
+   "subject": "Slack & Salesforce Swarming Integration: Action buttons unresponsive in Slack Sandbox",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Hewlett Packard Enterprise Company",
+   "owner": "Lokesh Verma",
+   "manager": "Jyothirmayee",
+   "created": "2026-11-04T13:19:11Z",
+   "sev1Start": "2026-11-04T13:19:12Z",
+   "cicFlag": true,
+   "cicSubstatus": "T&P - Waiting for Resolution",
+   "lastPublicActivity": "2026-11-20T11:37:38Z",
+   "lastModified": "2026-11-23T08:52:13Z",
+   "activeSwarm": true,
+   "isEscalated": true,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 19.06,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CECUKUBGF",
+    "channelName": "sev1-480445853-hewlett-packard-enterprise-company-sig",
+    "channelCreated": "2026-11-04T07:49:12Z",
+    "cicCommander": "Kranti Bharath Tadipatri",
+    "cicJoinedAt": "2026-11-20T16:07:15Z",
+    "lastHumanTs": "2026-11-20T16:18:21Z",
+    "lastCicTs": "2026-11-20T16:07:15Z",
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
+    "humanMsgLast24h": 51,
+    "participants": [
+     "Kranti Bharath Tadipatri",
+     "Lokesh Verma",
+     "Neha Mishra",
+     "Dhiraj Ratawa",
+     "Nimit Vikrama",
+     "Raj Lakshman",
+     "Maninder Singh Mistry",
+     "Arvind Kumar Attri",
+     "Poorna Chander Chiliveri",
+     "Syamala Mokrala",
+     "RAJASHREE DAS",
+     "Hanain Hafeez",
+     "David Ryan",
+     "Karen Nash-Marchand",
+     "Chelsea Beerse"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-20T15:38:46Z",
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": true,
+    "recent": [
+     {
+      "ts": "2026-11-20T16:18:21Z",
+      "author": "Nimit Vikrama",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T16:11:24Z",
+      "author": "Nimit Vikrama",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-20T16:07:15Z",
+      "author": "Kranti Bharath Tadipatri",
+      "text": ""
+     }
+    ],
+    "summary": "HPE: 19-day case. T&P-Waiting for Resolution. IsEscalated=true. Owner now Lokesh Verma. Quiet in Slack since 20-Nov. m30=0.",
+    "error": null
+   }
+  }
+ ],
+ "history": [
   {
    "ts": "2026-11-20T15:33:35+00:00",
    "cases": {
@@ -299,6 +593,41 @@
   {
    "ts": "2026-11-23T06:32:15+00:00",
    "cases": {}
+  },
+  {
+   "ts": "2026-11-23T08:56:00+00:00",
+   "cases": {
+    "486471593": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-23T08:49:00Z",
+     "status": "Working"
+    },
+    "486450668": {
+     "m60": 12,
+     "m30": 5,
+     "lastHuman": "2026-11-23T08:43:34Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 8,
+     "m30": 4,
+     "lastHuman": "2026-11-23T08:22:57Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T12:44:09Z",
+     "status": "Working"
+    },
+    "480445853": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T16:18:21Z",
+     "status": "Working"
+    }
+   }
   }
  ]
 }
