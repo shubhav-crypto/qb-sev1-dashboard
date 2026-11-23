@@ -1,17 +1,17 @@
 {
  "meta": {
-  "generated": "2026-11-23T09:13:08+00:00",
+  "generated": "2026-11-23T09:24:36+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 6,
+  "totalCic": 7,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
   {
    "caseNum": "486471593",
    "subject": "Your Org on Instance AUS84 has been throttled",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
    "account": "ENTAIN GROUP PTY LTD",
    "owner": "Shubham Srivastava",
    "manager": "Jyothirmayee",
@@ -20,7 +20,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T08:49:23Z",
+   "lastModified": "2026-11-23T09:17:28Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -36,7 +36,7 @@
     "cicJoinedAt": "2026-11-23T08:38:38Z",
     "lastHumanTs": "2026-11-23T08:49:00Z",
     "lastCicTs": "2026-11-23T08:38:38Z",
-    "humanMsgLast30m": 1,
+    "humanMsgLast30m": 0,
     "humanMsgLast60m": 1,
     "humanMsgLast24h": 2,
     "participants": [
@@ -65,7 +65,7 @@
       "text": ""
      }
     ],
-    "summary": "Entain: Org throttled on AUS84. Sonia Notani (CIC EMEA). Shubham Srivastava owner. No bridge yet. m30=1.",
+    "summary": "Entain: Org throttled on AUS84. Status \u2192 Need More Info/Waiting on Customer. Sonia Notani (CIC EMEA). Shubham Srivastava owner. Last human msg 14:19 IST. m30=0, m60=1.",
     "error": null
    }
   },
@@ -98,7 +98,7 @@
     "cicJoinedAt": "2026-11-23T08:16:41Z",
     "lastHumanTs": "2026-11-23T08:43:34Z",
     "lastCicTs": "2026-11-23T08:16:41Z",
-    "humanMsgLast30m": 1,
+    "humanMsgLast30m": 0,
     "humanMsgLast60m": 1,
     "humanMsgLast24h": 15,
     "participants": [
@@ -137,7 +137,80 @@
       "text": ""
      }
     ],
-    "summary": "Workday: Connected apps re-auth failure. Mirza EMEA QB, Baji Shaik owner. CIC Dominika Barrett. 2h customer checkpoints. Case lastModified 09:09Z. m30=1.",
+    "summary": "Workday: Connected apps re-auth failure. Mirza EMEA QB, Baji Shaik owner. CIC Dominika Barrett. Last human msg 14:13 IST. m30=0, m60=1.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "486448925",
+   "subject": "Unable to Deep Clone",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
+   "account": "Boston Scientific Corporation",
+   "owner": "Snehal Nerkar",
+   "manager": "Sai Vikram",
+   "created": "2026-11-23T06:50:54Z",
+   "sev1Start": "2026-11-23T06:50:54Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-23T09:22:04Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.09,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CL7BSGRRA",
+    "channelName": "sev1-486448925-boston-scientific-corporation-sig",
+    "channelCreated": "2026-11-23T06:51:00Z",
+    "cicCommander": "Bharath Krishna Reddy Chitreddy",
+    "cicJoinedAt": "2026-11-23T07:22:00Z",
+    "lastHumanTs": "2026-11-23T09:22:03Z",
+    "lastCicTs": "2026-11-23T07:22:00Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 4,
+    "humanMsgLast24h": 12,
+    "participants": [
+     "Bharath Krishna Reddy Chitreddy",
+     "Snehal Nerkar",
+     "Vamsi Krishna Settipalli",
+     "Vivek Sharma",
+     "Meghana Prakash",
+     "Dan Fowler",
+     "Patrick Holstad",
+     "Rohit Dash",
+     "Ryan Vaal",
+     "Katie Winston",
+     "Lauren Baranggay",
+     "Cassie Caldwell"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-23T09:22:03Z",
+      "author": "Snehal Nerkar",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T09:18:31Z",
+      "author": "Snehal Nerkar",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T08:31:00Z",
+      "author": "Vamsi Krishna Settipalli",
+      "text": ""
+     }
+    ],
+    "summary": "Boston Scientific: Deep Clone failure \u2014 ServiceMax license missing. Bharath Krishna Reddy Chitreddy CIC EMEA. Snehal Nerkar EMEA owner (Sai Vikram). Active. Last human msg 14:52 IST. m30=2, m60=4.",
     "error": null
    }
   },
@@ -170,7 +243,7 @@
     "cicJoinedAt": "2026-11-23T08:45:58Z",
     "lastHumanTs": "2026-11-23T08:46:18Z",
     "lastCicTs": "2026-11-23T08:45:58Z",
-    "humanMsgLast30m": 1,
+    "humanMsgLast30m": 0,
     "humanMsgLast60m": 1,
     "humanMsgLast24h": 22,
     "participants": [
@@ -212,7 +285,7 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Login latency: 2-day case. Jens Geschwandtner CIC EMEA. Shubham Srivastava EMEA owner. CAT team engaged. Customer call 12p EST. m30=1.",
+    "summary": "PG&E Login latency: 2-day case. Jens Geschwandtner CIC EMEA. Shubham Srivastava EMEA owner. CAT team engaged. Last human msg 14:16 IST. m30=0, m60=1.",
     "error": null
    }
   },
@@ -288,7 +361,7 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Dashboard latency: 5-day case. Jens Geschwandtner CIC EMEA. Pavan Kumar Boya EMEA owner. OmniStudio/Experience Sites exhausted. CAT engaged. IsEscalated=true. Quiet >1h. m30=0.",
+    "summary": "PG&E Dashboard latency: 5-day case. Jens Geschwandtner CIC EMEA. Pavan Kumar Boya EMEA owner. IsEscalated=true. Last human msg 13:52 IST. Quiet. m30=0, m60=0.",
     "error": null
    }
   },
@@ -360,7 +433,7 @@
       "text": ""
      }
     ],
-    "summary": "Air India: ECI delay, T&P-Waiting on Bug Fix. 6-day case. Quiet >3 days in Slack. m30=0.",
+    "summary": "Air India: ECI delay, T&P-Waiting on Bug Fix. 6-day case. Quiet >3 days in Slack. m30=0, m60=0.",
     "error": null
    }
   },
@@ -437,16 +510,12 @@
       "text": ""
      }
     ],
-    "summary": "HPE: 19-day case. Status \u2192 Need More Info/Waiting on Customer. IsEscalated=true. Owner Balu Chennupati (Shubha). Quiet >3 days in Slack. m30=0.",
+    "summary": "HPE: 19-day case. Need More Info/Waiting on Customer. IsEscalated=true. Owner Balu Chennupati (Shubha). Quiet >3 days in Slack. m30=0, m60=0.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-23T04:48:16+00:00",
-   "cases": {}
-  },
   {
    "ts": "2026-11-23T05:06:34+00:00",
    "cases": {}
@@ -610,6 +679,53 @@
     "486018304": {
      "m60": 1,
      "m30": 1,
+     "lastHuman": "2026-11-23T08:46:18Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:22:57Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T12:44:09Z",
+     "status": "Working"
+    },
+    "480445853": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T16:18:21Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-23T09:24:36+00:00",
+   "cases": {
+    "486471593": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:49:00Z",
+     "status": "Need More Information"
+    },
+    "486450668": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:43:34Z",
+     "status": "Working"
+    },
+    "486448925": {
+     "m60": 4,
+     "m30": 2,
+     "lastHuman": "2026-11-23T09:22:03Z",
+     "status": "Need More Information"
+    },
+    "486018304": {
+     "m60": 1,
+     "m30": 0,
      "lastHuman": "2026-11-23T08:46:18Z",
      "status": "Working"
     },
