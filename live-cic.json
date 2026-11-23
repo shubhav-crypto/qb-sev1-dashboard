@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-23T14:42:41+00:00",
+  "generated": "2026-11-23T14:44:47+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 5,
@@ -8,76 +8,74 @@
  },
  "cases": [
   {
-   "caseNum": "486450668",
-   "subject": "Salesforce connected app issue: Multiple connected app need re-authentication",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Workday, Inc.",
-   "owner": "Baji Shaik",
+   "caseNum": "486543831",
+   "subject": "SRM/17th Nov 2026/Unable to submit CSQ and stuck in Initiated status/the suggested resource role is different from the CSQ/WW/5406704570",
+   "status": "Call/Meeting Scheduled",
+   "subStatus": "Manually Scheduled",
+   "account": "Hewlett Packard Enterprise Company",
+   "owner": "Hari Pathak",
    "manager": "Jyothirmayee",
-   "created": "2026-11-23T06:58:49Z",
-   "sev1Start": "2026-11-23T06:58:49Z",
+   "created": "2026-11-23T13:49:59Z",
+   "sev1Start": "2026-11-23T13:49:59Z",
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T11:37:01Z",
+   "lastModified": "2026-11-23T14:37:59Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.47,
+   "ageDays": 0.04,
    "hasBridge": false,
    "slack": {
     "found": true,
-    "channelId": "C0CL41V7EAE",
-    "channelName": "sev1-486450668-workday-inc-sig",
-    "channelCreated": "2026-11-23T08:14:41Z",
-    "cicCommander": "Dominika Barrett",
-    "cicJoinedAt": "2026-11-23T08:16:41Z",
-    "lastHumanTs": "2026-11-23T12:15:59Z",
-    "lastCicTs": "2026-11-23T12:15:59Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 20,
+    "channelId": "C0CLAJQ44AG",
+    "channelName": "sev1-486543831-hewlett-packard-enterprise-company-sig",
+    "channelCreated": "2026-11-23T13:50:07Z",
+    "cicCommander": "Myles Slevin",
+    "cicJoinedAt": "2026-11-23T13:51:18Z",
+    "lastHumanTs": "2026-11-23T14:37:58Z",
+    "lastCicTs": "2026-11-23T13:51:51Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 5,
+    "humanMsgLast24h": 5,
     "participants": [
-     "Dominika Barrett",
-     "Baji Shaik",
+     "Myles Slevin",
      "Mirza Ameer Ali Baig",
-     "RAJASHREE DAS",
-     "Vamsi Krishna Settipalli",
+     "Hari Pathak",
+     "Santhosh Kathi",
+     "Sudhakar Navuluri",
      "Balaji Lakshmanan",
-     "Siddharth Arora",
-     "Shagun Sood",
-     "Gabriel Avila",
-     "Andrei Badulescu",
-     "Siddharth Jain",
-     "Fernanda Granado",
-     "David Ryan"
+     "Syamala Mokrala",
+     "Nimit Vikrama",
+     "Aditi Kapoor",
+     "Surya Yeleti",
+     "David Evans"
     ],
     "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-23T08:37:49Z",
-    "customerUpdateGiven": true,
+    "lastBridgeTs": "2026-11-23T14:37:58Z",
+    "customerUpdateGiven": null,
     "nextStepOrEtaStated": true,
     "csmPresent": true,
-    "backlineEngaged": true,
+    "backlineEngaged": false,
     "recent": [
      {
-      "ts": "2026-11-23T12:15:59Z",
-      "author": "Dominika Barrett",
+      "ts": "2026-11-23T14:37:58Z",
+      "author": "Hari Pathak",
       "text": ""
      },
      {
-      "ts": "2026-11-23T10:41:11Z",
-      "author": "Baji Shaik",
+      "ts": "2026-11-23T14:36:50Z",
+      "author": "Mirza Ameer Ali Baig",
       "text": ""
      },
      {
-      "ts": "2026-11-23T10:38:26Z",
-      "author": "Vamsi Krishna Settipalli",
+      "ts": "2026-11-23T14:36:34Z",
+      "author": "Hari Pathak",
       "text": ""
      }
     ],
-    "summary": "Workday: Refresh token TTL expired (30-day idle policy) \u2014 Jira/ServiceNow/SnapLogic connected apps all affected. Root cause confirmed by Baji Shaik. Dominika Barrett CIC EMEA active throughout. Bridge active since 14:07 IST. Fernanda Granado added 17:48 IST. Last human: Dominika 17:45 IST. m30=2, m60=2.",
+    "summary": "HPE new: CSQ stuck in Initiated status, Revenue Cloud/CPQ. Myles Slevin CIC EMEA. Hari Pathak owner (Jyothirmayee). Mirza QB. Meet bridge shared 20:07 IST. Call 20:00\u201320:30 IST. m30=2, m60=5.",
     "error": null
    }
   },
@@ -94,12 +92,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T12:38:49Z",
+   "lastModified": "2026-11-23T14:37:02Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.86,
+   "ageDays": 1.94,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -153,7 +151,71 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Login latency: 2-day case. Jens Geschwandtner CIC EMEA rejoined 14:16 IST. Shubham Srivastava re-added as owner 14:24 IST. CAT team engaged (customer call 12p EST). Last human: Jens 14:16 IST. Quiet >3h. m30=0, m60=0.",
+    "summary": "PG&E Login latency: 2-day case. Jens Geschwandtner CIC EMEA. Shubham Srivastava owner. CAT team engaged. Last human: Jens 14:16 IST. Quiet >5h. m30=0, m60=0.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "485474802",
+   "subject": "LAP request - Redirect Sandbox refresh to a healthy instance",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Schneider Electric Industries SAS.",
+   "owner": "Shubham Joshi",
+   "manager": "Rohit",
+   "created": "2026-11-20T02:15:09Z",
+   "sev1Start": "2026-11-20T02:15:09Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-23T14:42:47Z",
+   "activeSwarm": true,
+   "isEscalated": true,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 3.75,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CL23VB12R",
+    "channelName": "sev1-485474802-schneider-electric-industries-sas-sig",
+    "channelCreated": "2026-11-23T14:35:19Z",
+    "cicCommander": "Bharat Karira",
+    "cicJoinedAt": "2026-11-23T14:35:43Z",
+    "lastHumanTs": "2026-11-23T14:41:09Z",
+    "lastCicTs": "2026-11-23T14:35:57Z",
+    "humanMsgLast30m": 3,
+    "humanMsgLast60m": 3,
+    "humanMsgLast24h": 3,
+    "participants": [
+     "Bharat Karira",
+     "Shubham Joshi",
+     "Balaji Lakshmanan"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-23T14:41:09Z",
+      "author": "Shubham Joshi",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T14:39:12Z",
+      "author": "Shubham Joshi",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T14:35:57Z",
+      "author": "Bharat Karira",
+      "text": ""
+     }
+    ],
+    "summary": "Schneider Electric: LAP request to redirect sandbox refresh to healthy instance. $2M impact. Bharat Karira CIC-EST. Shubham Joshi owner (Rohit). IsEscalated=true. 3-day case. No bridge yet, still gathering info. m30=3, m60=3.",
     "error": null
    }
   },
@@ -170,12 +232,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T12:44:40Z",
+   "lastModified": "2026-11-23T14:33:58Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 5.44,
+   "ageDays": 5.5,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -187,7 +249,7 @@
     "lastHumanTs": "2026-11-23T12:47:10Z",
     "lastCicTs": "2026-11-23T07:45:01Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 2,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 45,
     "participants": [
      "Jens Geschwandtner",
@@ -230,7 +292,7 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Dashboard latency: 5-day case. IsEscalated=true. Jens Geschwandtner CIC EMEA rejoined 13:15 IST. OmniStudio/FlexCard ruled out \u2014 reassignment to Experience Sites Runtime needed. Aman Maheshwari added 17:37 IST. Last human: Aman 18:17 IST. Very active. m30=2, m60=2.",
+    "summary": "PG&E Dashboard latency: 5-day case. IsEscalated=true. Jens Geschwandtner CIC EMEA. Last human: Aman 18:17 IST. Quiet >1.5h. m30=0, m60=0.",
     "error": null
    }
   },
@@ -252,7 +314,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 6.36,
+   "ageDays": 6.44,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -264,7 +326,7 @@
     "lastHumanTs": "2026-11-23T12:43:05Z",
     "lastCicTs": "2026-11-23T08:42:17Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 2,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 35,
     "participants": [
      "Alisha Dias",
@@ -303,131 +365,12 @@
       "text": ""
      }
     ],
-    "summary": "Air India: ECI delay, T&P-Waiting on Bug Fix. 6-day case. Alisha Dias CIC EMEA rejoined 14:12 IST. Sai Vikram joined 13:58 IST. 11AM PT Engineering call for bug ownership/fix ETA. December peak urgency. ECI team paged. Sanigdha Bhutani (CSM) present. Last human: Nagapavan 18:13 IST. m30=2, m60=2.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "480445853",
-   "subject": "Slack & Salesforce Swarming Integration: Action buttons unresponsive in Slack Sandbox",
-   "status": "Working",
-   "subStatus": "Waiting on Internal",
-   "account": "Hewlett Packard Enterprise Company",
-   "owner": "Balu Chennupati",
-   "manager": "Shubha",
-   "created": "2026-11-04T13:19:11Z",
-   "sev1Start": "2026-11-04T13:19:12Z",
-   "cicFlag": true,
-   "cicSubstatus": "T&P - Waiting for Resolution",
-   "lastPublicActivity": "2026-11-20T11:37:38Z",
-   "lastModified": "2026-11-23T12:47:50Z",
-   "activeSwarm": true,
-   "isEscalated": true,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 19.2,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CECUKUBGF",
-    "channelName": "sev1-480445853-hewlett-packard-enterprise-company-sig",
-    "channelCreated": "2026-11-04T07:49:12Z",
-    "cicCommander": "Raj Lakshman",
-    "cicJoinedAt": "2026-11-23T09:28:05Z",
-    "lastHumanTs": "2026-11-23T12:17:10Z",
-    "lastCicTs": "2026-11-23T09:28:05Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 55,
-    "participants": [
-     "Raj Lakshman",
-     "Balu Chennupati",
-     "Lokesh Verma",
-     "Neha Mishra",
-     "Dhiraj Ratawa",
-     "Nimit Vikrama",
-     "Maninder Singh Mistry",
-     "Arvind Kumar Attri",
-     "Poorna Chander Chiliveri",
-     "Syamala Mokrala",
-     "RAJASHREE DAS",
-     "Hanain Hafeez",
-     "David Ryan",
-     "Karen Nash-Marchand",
-     "Chelsea Beerse",
-     "Sai Vikram Kinnera",
-     "Ashwanth Gunasekaran"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": null,
-    "nextStepOrEtaStated": true,
-    "csmPresent": false,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-23T12:17:10Z",
-      "author": "Raj Lakshman",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T11:58:43Z",
-      "author": "Balu Chennupati",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T10:57:22Z",
-      "author": "Sai Vikram Kinnera",
-      "text": ""
-     }
-    ],
-    "summary": "HPE: 19-day case. Status changed to Working/Waiting on Internal. Raj Lakshman new CIC EMEA commander (joined 14:05 IST). Balu Chennupati re-added as owner 14:27 IST. Investigating Finish/Reopen buttons, app presence after swarm close. Ashwanth Gunasekaran (product) engaged. Last human: Raj 17:47 IST. m30=1, m60=2.",
+    "summary": "Air India: ECI delay, T&P-Waiting on Bug Fix. 6-day case. Alisha Dias CIC EMEA. Last human: Nagapavan 18:13 IST. Quiet >1.5h. m30=0, m60=0.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-23T09:41:43+00:00",
-   "cases": {
-    "486450668": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-23T08:43:34Z",
-     "status": "Working"
-    },
-    "486448925": {
-     "m60": 4,
-     "m30": 2,
-     "lastHuman": "2026-11-23T09:22:03Z",
-     "status": "Need More Information"
-    },
-    "486018304": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-23T08:46:18Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T08:22:57Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T12:44:09Z",
-     "status": "Working"
-    },
-    "480445853": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T16:18:21Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-23T09:42:52+00:00",
    "cases": {
@@ -881,6 +824,41 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-23T12:17:10Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-23T14:44:47+00:00",
+   "cases": {
+    "486543831": {
+     "m60": 5,
+     "m30": 2,
+     "lastHuman": "2026-11-23T14:37:58Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "486018304": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:46:18Z",
+     "status": "Working"
+    },
+    "485474802": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-23T14:41:09Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T12:47:10Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T12:43:05Z",
      "status": "Working"
     }
    }
