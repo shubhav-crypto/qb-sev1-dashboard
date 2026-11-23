@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-23T09:03:19+00:00",
+  "generated": "2026-11-23T09:13:08+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 6,
@@ -82,12 +82,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T08:46:25Z",
+   "lastModified": "2026-11-23T09:09:39Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.08,
+   "ageDays": 0.09,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -99,7 +99,7 @@
     "lastHumanTs": "2026-11-23T08:43:34Z",
     "lastCicTs": "2026-11-23T08:16:41Z",
     "humanMsgLast30m": 1,
-    "humanMsgLast60m": 5,
+    "humanMsgLast60m": 1,
     "humanMsgLast24h": 15,
     "participants": [
      "Dominika Barrett",
@@ -137,7 +137,7 @@
       "text": ""
      }
     ],
-    "summary": "Workday: Connected apps re-auth failure (Jira, ServiceNow, SnapLogic). Mirza EMEA QB, Baji Shaik owner. CIC Dominika Barrett. 2h customer checkpoints. m30=1.",
+    "summary": "Workday: Connected apps re-auth failure. Mirza EMEA QB, Baji Shaik owner. CIC Dominika Barrett. 2h customer checkpoints. Case lastModified 09:09Z. m30=1.",
     "error": null
    }
   },
@@ -171,7 +171,7 @@
     "lastHumanTs": "2026-11-23T08:46:18Z",
     "lastCicTs": "2026-11-23T08:45:58Z",
     "humanMsgLast30m": 1,
-    "humanMsgLast60m": 4,
+    "humanMsgLast60m": 1,
     "humanMsgLast24h": 22,
     "participants": [
      "Jens Geschwandtner",
@@ -229,12 +229,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T08:59:05Z",
+   "lastModified": "2026-11-23T09:11:51Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 5.31,
+   "ageDays": 5.32,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -246,7 +246,7 @@
     "lastHumanTs": "2026-11-23T08:22:57Z",
     "lastCicTs": "2026-11-23T06:46:01Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 1,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 35,
     "participants": [
      "Jens Geschwandtner",
@@ -288,7 +288,7 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Dashboard latency: 5-day case. Jens Geschwandtner CIC EMEA. Pavan Kumar Boya EMEA owner. OmniStudio/Experience Sites exhausted. CAT engaged. IsEscalated=true. m30=0.",
+    "summary": "PG&E Dashboard latency: 5-day case. Jens Geschwandtner CIC EMEA. Pavan Kumar Boya EMEA owner. OmniStudio/Experience Sites exhausted. CAT engaged. IsEscalated=true. Quiet >1h. m30=0.",
     "error": null
    }
   },
@@ -310,7 +310,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 6.21,
+   "ageDays": 6.22,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -367,8 +367,8 @@
   {
    "caseNum": "480445853",
    "subject": "Slack & Salesforce Swarming Integration: Action buttons unresponsive in Slack Sandbox",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
    "account": "Hewlett Packard Enterprise Company",
    "owner": "Balu Chennupati",
    "manager": "Shubha",
@@ -377,12 +377,12 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting for Resolution",
    "lastPublicActivity": "2026-11-20T11:37:38Z",
-   "lastModified": "2026-11-23T08:58:16Z",
+   "lastModified": "2026-11-23T09:11:38Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 19.06,
+   "ageDays": 19.07,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -437,77 +437,12 @@
       "text": ""
      }
     ],
-    "summary": "HPE: 19-day case. T&P-Waiting for Resolution. IsEscalated=true. Owner \u2192 Balu Chennupati (Shubha). Quiet >3 days in Slack. m30=0.",
+    "summary": "HPE: 19-day case. Status \u2192 Need More Info/Waiting on Customer. IsEscalated=true. Owner Balu Chennupati (Shubha). Quiet >3 days in Slack. m30=0.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-20T16:40:34+00:00",
-   "cases": {
-    "485624508": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T15:25:19Z",
-     "status": "Working"
-    },
-    "485619669": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T15:16:40Z",
-     "status": "Working"
-    },
-    "485612440": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-20T16:15:52Z",
-     "status": "Need More Information"
-    },
-    "485604983": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": null,
-     "status": "Need More Information"
-    },
-    "485571535": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T14:20:13Z",
-     "status": "Solution Provided"
-    },
-    "485539348": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-20T16:24:55Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-20T15:44:21Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "484746982": {
-     "m60": 4,
-     "m30": 4,
-     "lastHuman": "2026-11-20T16:23:01Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T12:44:09Z",
-     "status": "Working"
-    },
-    "480445853": {
-     "m60": 5,
-     "m30": 5,
-     "lastHuman": "2026-11-20T16:18:21Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-23T04:48:16+00:00",
    "cases": {}
@@ -654,6 +589,47 @@
      "m30": 0,
      "lastHuman": "2026-11-20T16:18:21Z",
      "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-23T09:13:08+00:00",
+   "cases": {
+    "486471593": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-23T08:49:00Z",
+     "status": "Working"
+    },
+    "486450668": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-23T08:43:34Z",
+     "status": "Working"
+    },
+    "486018304": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-23T08:46:18Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:22:57Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T12:44:09Z",
+     "status": "Working"
+    },
+    "480445853": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T16:18:21Z",
+     "status": "Need More Information"
     }
    }
   }
