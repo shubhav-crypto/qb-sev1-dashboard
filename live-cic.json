@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-23T08:58:03+00:00",
+  "generated": "2026-11-23T09:03:19+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 6,
@@ -36,8 +36,8 @@
     "cicJoinedAt": "2026-11-23T08:38:38Z",
     "lastHumanTs": "2026-11-23T08:49:00Z",
     "lastCicTs": "2026-11-23T08:38:38Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
     "humanMsgLast24h": 2,
     "participants": [
      "Sonia Notani",
@@ -65,7 +65,7 @@
       "text": ""
      }
     ],
-    "summary": "Entain: Org throttled on AUS84. Sonia Notani (CIC EMEA). Shubham Srivastava owner. No bridge yet. Quiet >30min. m30=0.",
+    "summary": "Entain: Org throttled on AUS84. Sonia Notani (CIC EMEA). Shubham Srivastava owner. No bridge yet. m30=1.",
     "error": null
    }
   },
@@ -98,7 +98,7 @@
     "cicJoinedAt": "2026-11-23T08:16:41Z",
     "lastHumanTs": "2026-11-23T08:43:34Z",
     "lastCicTs": "2026-11-23T08:16:41Z",
-    "humanMsgLast30m": 0,
+    "humanMsgLast30m": 1,
     "humanMsgLast60m": 5,
     "humanMsgLast24h": 15,
     "participants": [
@@ -137,7 +137,7 @@
       "text": ""
      }
     ],
-    "summary": "Workday: Connected apps re-auth failure (Jira, ServiceNow, SnapLogic). Mirza EMEA QB, Baji Shaik owner. CIC Dominika Barrett. 2h customer checkpoints. Quiet ~40min. m30=0.",
+    "summary": "Workday: Connected apps re-auth failure (Jira, ServiceNow, SnapLogic). Mirza EMEA QB, Baji Shaik owner. CIC Dominika Barrett. 2h customer checkpoints. m30=1.",
     "error": null
    }
   },
@@ -170,7 +170,7 @@
     "cicJoinedAt": "2026-11-23T08:45:58Z",
     "lastHumanTs": "2026-11-23T08:46:18Z",
     "lastCicTs": "2026-11-23T08:45:58Z",
-    "humanMsgLast30m": 2,
+    "humanMsgLast30m": 1,
     "humanMsgLast60m": 4,
     "humanMsgLast24h": 22,
     "participants": [
@@ -212,7 +212,7 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Login latency: 2-day case. Jens Geschwandtner CIC EMEA (joined 14:16 IST). Shubham Srivastava new EMEA owner 14:24 IST. Related to 484884227. CAT team engaged. Customer call 12p EST. m30=2.",
+    "summary": "PG&E Login latency: 2-day case. Jens Geschwandtner CIC EMEA. Shubham Srivastava EMEA owner. CAT team engaged. Customer call 12p EST. m30=1.",
     "error": null
    }
   },
@@ -229,7 +229,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T08:43:06Z",
+   "lastModified": "2026-11-23T08:59:05Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
@@ -288,7 +288,7 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Dashboard latency: 5-day case. Jens Geschwandtner CIC EMEA. Pavan Kumar Boya EMEA owner. OmniStudio/Experience Sites exhausted; possible LCS caching. CAT engaged. IsEscalated=true. Quiet ~1h. m30=0.",
+    "summary": "PG&E Dashboard latency: 5-day case. Jens Geschwandtner CIC EMEA. Pavan Kumar Boya EMEA owner. OmniStudio/Experience Sites exhausted. CAT engaged. IsEscalated=true. m30=0.",
     "error": null
    }
   },
@@ -370,14 +370,14 @@
    "status": "Working",
    "subStatus": "In Progress",
    "account": "Hewlett Packard Enterprise Company",
-   "owner": "Lokesh Verma",
-   "manager": "Jyothirmayee",
+   "owner": "Balu Chennupati",
+   "manager": "Shubha",
    "created": "2026-11-04T13:19:11Z",
    "sev1Start": "2026-11-04T13:19:12Z",
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting for Resolution",
    "lastPublicActivity": "2026-11-20T11:37:38Z",
-   "lastModified": "2026-11-23T08:52:13Z",
+   "lastModified": "2026-11-23T08:58:16Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
@@ -398,6 +398,7 @@
     "humanMsgLast24h": 51,
     "participants": [
      "Kranti Bharath Tadipatri",
+     "Balu Chennupati",
      "Lokesh Verma",
      "Neha Mishra",
      "Dhiraj Ratawa",
@@ -436,77 +437,12 @@
       "text": ""
      }
     ],
-    "summary": "HPE: 19-day case. T&P-Waiting for Resolution. IsEscalated=true. Owner Lokesh Verma. Quiet >3 days in Slack. m30=0.",
+    "summary": "HPE: 19-day case. T&P-Waiting for Resolution. IsEscalated=true. Owner \u2192 Balu Chennupati (Shubha). Quiet >3 days in Slack. m30=0.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-20T15:56:05+00:00",
-   "cases": {
-    "485624508": {
-     "m60": 11,
-     "m30": 10,
-     "lastHuman": "2026-11-20T15:25:19Z",
-     "status": "Working"
-    },
-    "485619669": {
-     "m60": 8,
-     "m30": 5,
-     "lastHuman": "2026-11-20T15:16:40Z",
-     "status": "Working"
-    },
-    "485612440": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-20T15:24:43Z",
-     "status": "Need More Information"
-    },
-    "485604983": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": null,
-     "status": "Working"
-    },
-    "485571535": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T14:20:13Z",
-     "status": "Solution Provided"
-    },
-    "485539348": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-20T15:26:47Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-20T15:44:21Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "484746982": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-20T14:47:46Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T12:44:09Z",
-     "status": "Working"
-    },
-    "480445853": {
-     "m60": 4,
-     "m30": 3,
-     "lastHuman": "2026-11-20T15:38:46Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-20T16:40:34+00:00",
    "cases": {
@@ -657,6 +593,47 @@
     "486018304": {
      "m60": 4,
      "m30": 2,
+     "lastHuman": "2026-11-23T08:46:18Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:22:57Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T12:44:09Z",
+     "status": "Working"
+    },
+    "480445853": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T16:18:21Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-23T09:03:19+00:00",
+   "cases": {
+    "486471593": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-23T08:49:00Z",
+     "status": "Working"
+    },
+    "486450668": {
+     "m60": 5,
+     "m30": 1,
+     "lastHuman": "2026-11-23T08:43:34Z",
+     "status": "Working"
+    },
+    "486018304": {
+     "m60": 4,
+     "m30": 1,
      "lastHuman": "2026-11-23T08:46:18Z",
      "status": "Working"
     },
