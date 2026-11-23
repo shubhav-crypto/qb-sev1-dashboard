@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-23T08:56:00+00:00",
+  "generated": "2026-11-23T08:58:03+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 5,
+  "totalCic": 6,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -36,8 +36,8 @@
     "cicJoinedAt": "2026-11-23T08:38:38Z",
     "lastHumanTs": "2026-11-23T08:49:00Z",
     "lastCicTs": "2026-11-23T08:38:38Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 1,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 2,
     "participants": [
      "Sonia Notani",
@@ -65,7 +65,7 @@
       "text": ""
      }
     ],
-    "summary": "Entain: New case \u2014 org throttled on AUS84. Sonia Notani (CIC EMEA) joined 14:08 IST. Shubham Srivastava joined as new EMEA owner 14:19 IST. No bridge yet. m30=1.",
+    "summary": "Entain: Org throttled on AUS84. Sonia Notani (CIC EMEA). Shubham Srivastava owner. No bridge yet. Quiet >30min. m30=0.",
     "error": null
    }
   },
@@ -98,8 +98,8 @@
     "cicJoinedAt": "2026-11-23T08:16:41Z",
     "lastHumanTs": "2026-11-23T08:43:34Z",
     "lastCicTs": "2026-11-23T08:16:41Z",
-    "humanMsgLast30m": 5,
-    "humanMsgLast60m": 12,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 5,
     "humanMsgLast24h": 15,
     "participants": [
      "Dominika Barrett",
@@ -137,7 +137,82 @@
       "text": ""
      }
     ],
-    "summary": "Workday: Connected apps re-auth failure (Jira, ServiceNow, SnapLogic). Mirza EMEA QB, Baji Shaik owner. Customer bridge active. CIC Dominika Barrett. 2h customer checkpoints. Investigation ongoing. m30=5.",
+    "summary": "Workday: Connected apps re-auth failure (Jira, ServiceNow, SnapLogic). Mirza EMEA QB, Baji Shaik owner. CIC Dominika Barrett. 2h customer checkpoints. Quiet ~40min. m30=0.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "486018304",
+   "subject": "Login, Register and Guest bill page latency",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Pacific Gas & Electric Company",
+   "owner": "Shubham Srivastava",
+   "manager": "Jyothirmayee",
+   "created": "2026-11-21T21:33:07Z",
+   "sev1Start": "2026-11-21T21:33:07Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-23T08:55:15Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 1.72,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CKYRTBNMP",
+    "channelName": "sev1-486018304-pacific-gas--electric-company-sig",
+    "channelCreated": "2026-11-21T21:33:07Z",
+    "cicCommander": "Jens Geschwandtner",
+    "cicJoinedAt": "2026-11-23T08:45:58Z",
+    "lastHumanTs": "2026-11-23T08:46:18Z",
+    "lastCicTs": "2026-11-23T08:45:58Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 4,
+    "humanMsgLast24h": 22,
+    "participants": [
+     "Jens Geschwandtner",
+     "Shubham Srivastava",
+     "Praveen Kumar Thaduri",
+     "Ayush Kumar",
+     "Meghana Prakash",
+     "Cara Cephus",
+     "Vamsi Krishna Settipalli",
+     "Ritu Dwivedi",
+     "Venkata Kamaraju Kommaraju",
+     "Suraj Thombre",
+     "Stacy Viola",
+     "Jaydeep Godara",
+     "Salim Basha Shaik",
+     "Bharath Kumar Reddy Gunna"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-23T05:32:41Z",
+    "customerUpdateGiven": true,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": true,
+    "recent": [
+     {
+      "ts": "2026-11-23T08:46:18Z",
+      "author": "Jens Geschwandtner",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T08:54:14Z",
+      "author": "Shubham Srivastava",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T05:32:31Z",
+      "author": "Cara Cephus",
+      "text": ""
+     }
+    ],
+    "summary": "PG&E Login latency: 2-day case. Jens Geschwandtner CIC EMEA (joined 14:16 IST). Shubham Srivastava new EMEA owner 14:24 IST. Related to 484884227. CAT team engaged. Customer call 12p EST. m30=2.",
     "error": null
    }
   },
@@ -170,8 +245,8 @@
     "cicJoinedAt": "2026-11-23T06:46:01Z",
     "lastHumanTs": "2026-11-23T08:22:57Z",
     "lastCicTs": "2026-11-23T06:46:01Z",
-    "humanMsgLast30m": 4,
-    "humanMsgLast60m": 8,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 1,
     "humanMsgLast24h": 35,
     "participants": [
      "Jens Geschwandtner",
@@ -203,17 +278,17 @@
       "text": ""
      },
      {
-      "ts": "2026-11-23T08:17:57Z",
-      "author": "Pavan Kumar Boya (via bot)",
-      "text": ""
-     },
-     {
       "ts": "2026-11-23T07:54:41Z",
       "author": "Archita Srivastava",
       "text": ""
+     },
+     {
+      "ts": "2026-11-23T06:46:01Z",
+      "author": "Jens Geschwandtner",
+      "text": ""
      }
     ],
-    "summary": "PG&E: Dashboard latency 5-day case. Jens Geschwandtner (CIC EMEA) since 12:16 IST. Pavan Kumar Boya new EMEA owner at 14:05 IST. OmniStudio/Experience Sites exhausted; possible LCS caching issue. CAT team engaged. Customer call at 12p EST. IsEscalated=true. m30=4.",
+    "summary": "PG&E Dashboard latency: 5-day case. Jens Geschwandtner CIC EMEA. Pavan Kumar Boya EMEA owner. OmniStudio/Experience Sites exhausted; possible LCS caching. CAT engaged. IsEscalated=true. Quiet ~1h. m30=0.",
     "error": null
    }
   },
@@ -285,7 +360,7 @@
       "text": ""
      }
     ],
-    "summary": "Air India: ECI delay, T&P-Waiting on Bug Fix. 6-day case. Quiet >2 days in Slack. m30=0.",
+    "summary": "Air India: ECI delay, T&P-Waiting on Bug Fix. 6-day case. Quiet >3 days in Slack. m30=0.",
     "error": null
    }
   },
@@ -361,77 +436,12 @@
       "text": ""
      }
     ],
-    "summary": "HPE: 19-day case. T&P-Waiting for Resolution. IsEscalated=true. Owner now Lokesh Verma. Quiet in Slack since 20-Nov. m30=0.",
+    "summary": "HPE: 19-day case. T&P-Waiting for Resolution. IsEscalated=true. Owner Lokesh Verma. Quiet >3 days in Slack. m30=0.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-20T15:33:35+00:00",
-   "cases": {
-    "485624508": {
-     "m60": 11,
-     "m30": 10,
-     "lastHuman": "2026-11-20T15:25:19Z",
-     "status": "Working"
-    },
-    "485619669": {
-     "m60": 8,
-     "m30": 5,
-     "lastHuman": "2026-11-20T15:16:40Z",
-     "status": "Working"
-    },
-    "485612440": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-20T15:24:43Z",
-     "status": "Need More Information"
-    },
-    "485604983": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": null,
-     "status": "Working"
-    },
-    "485571535": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T14:20:13Z",
-     "status": "Solution Provided"
-    },
-    "485539348": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-20T15:26:47Z",
-     "status": "Working"
-    },
-    "484979598": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T14:48:52Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "484746982": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-20T14:47:46Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T12:44:09Z",
-     "status": "Working"
-    },
-    "480445853": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-20T15:15:10Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-20T15:56:05+00:00",
    "cases": {
@@ -612,6 +622,47 @@
     "484884227": {
      "m60": 8,
      "m30": 4,
+     "lastHuman": "2026-11-23T08:22:57Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T12:44:09Z",
+     "status": "Working"
+    },
+    "480445853": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T16:18:21Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-23T08:58:03+00:00",
+   "cases": {
+    "486471593": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:49:00Z",
+     "status": "Working"
+    },
+    "486450668": {
+     "m60": 5,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:43:34Z",
+     "status": "Working"
+    },
+    "486018304": {
+     "m60": 4,
+     "m30": 2,
+     "lastHuman": "2026-11-23T08:46:18Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 1,
+     "m30": 0,
      "lastHuman": "2026-11-23T08:22:57Z",
      "status": "Working"
     },
