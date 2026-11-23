@@ -1,12 +1,76 @@
 {
  "meta": {
-  "generated": "2026-11-23T10:23:24+00:00",
+  "generated": "2026-11-23T10:33:43+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 8,
+  "totalCic": 9,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "486494645",
+   "subject": "Need access to the Sandbox named FULLPOC1",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Thomson Reuters Holdings Inc. (GSI Org)",
+   "owner": "MOHAMMADARBAZ PATEL",
+   "manager": "Mirza",
+   "created": "2026-11-23T10:25:53Z",
+   "sev1Start": "2026-11-23T10:25:53Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-23T10:31:51Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.01,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CKZ2R9S1H",
+    "channelName": "sev1-486494645-thomson-reuters-holdings-inc-gsi-org-sig",
+    "channelCreated": "2026-11-23T10:29:24Z",
+    "cicCommander": "Benita Lennon",
+    "cicJoinedAt": "2026-11-23T10:29:39Z",
+    "lastHumanTs": "2026-11-23T10:32:17Z",
+    "lastCicTs": "2026-11-23T10:29:55Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 2,
+    "participants": [
+     "Benita Lennon",
+     "Mirza Ameer Ali Baig",
+     "MOHAMMADARBAZ PATEL",
+     "Divya Sharma",
+     "Will Chitwood",
+     "Jason Lima",
+     "Richie Ellis",
+     "Balaji Lakshmanan"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": null,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-23T10:32:17Z",
+      "author": "Mirza Ameer Ali Baig",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T10:29:55Z",
+      "author": "Benita Lennon",
+      "text": ""
+     }
+    ],
+    "summary": "Thomson Reuters: Sandbox FULLPOC1 access needed. New case 15:59 IST. Benita Lennon CIC EMEA. MOHAMMADARBAZ PATEL (Arbaaz) owner (Mirza). No bridge yet. m30=2, m60=2.",
+    "error": null
+   }
+  },
   {
    "caseNum": "486489495",
    "subject": "Account loading is slow today in production",
@@ -20,12 +84,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T10:14:21Z",
+   "lastModified": "2026-11-23T10:24:01Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.01,
+   "ageDays": 0.03,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -60,20 +124,20 @@
       "text": ""
      },
      {
-      "ts": "2026-11-23T09:14:26Z",
+      "ts": "2026-11-23T10:14:26Z",
       "author": "Mirza Ameer Ali Baig",
       "text": ""
      }
     ],
-    "summary": "VHI: Account loading slow in prod. New case 15:32 IST. Dominika Barrett CIC EMEA. Snehal Nerkar owner (Sai Vikram). Customer call requested. No bridge yet. m30=2, m60=2.",
+    "summary": "VHI: Account loading slow in prod. Dominika Barrett CIC EMEA. Snehal Nerkar owner (Sai Vikram). Customer call requested. Last human msg 15:46 IST. m30=2, m60=2.",
     "error": null
    }
   },
   {
    "caseNum": "486487907",
    "subject": "Field to be indexed since the SOQL Query is long running in prod instance",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
+   "status": "Working",
+   "subStatus": "In Progress",
    "account": "Activision Publishing, Inc.",
    "owner": "Jaydeep Godara",
    "manager": "Mirza",
@@ -82,12 +146,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T10:11:21Z",
+   "lastModified": "2026-11-23T10:32:01Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.04,
+   "ageDays": 0.05,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -98,8 +162,8 @@
     "cicJoinedAt": "2026-11-23T09:57:27Z",
     "lastHumanTs": "2026-11-23T10:09:53Z",
     "lastCicTs": "2026-11-23T09:58:55Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 2,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 1,
     "humanMsgLast24h": 2,
     "participants": [
      "Myles Slevin",
@@ -129,7 +193,7 @@
       "text": ""
      }
     ],
-    "summary": "Activision: Long-running SOQL \u2014 field indexing needed. Myles Slevin CIC EMEA. Jaydeep Godara owner (Mirza). No bridge yet. Last human msg 15:39 IST. m30=1, m60=2.",
+    "summary": "Activision: Long-running SOQL \u2014 field indexing needed. Status \u2192 Working. Myles Slevin CIC EMEA. Jaydeep Godara owner (Mirza). No bridge. Last human msg 15:39 IST. m30=0, m60=1.",
     "error": null
    }
   },
@@ -151,7 +215,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.13,
+   "ageDays": 0.14,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -296,7 +360,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.74,
+   "ageDays": 1.75,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -366,12 +430,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T09:28:05Z",
+   "lastModified": "2026-11-23T10:26:11Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 5.35,
+   "ageDays": 5.36,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -425,7 +489,7 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Dashboard latency: 5-day case. Jens Geschwandtner CIC EMEA. Pavan Kumar Boya owner. IsEscalated=true. Last human msg 13:52 IST. Quiet >1.5h. m30=0, m60=0.",
+    "summary": "PG&E Dashboard latency: 5-day case. Jens Geschwandtner CIC EMEA. Pavan Kumar Boya owner. IsEscalated=true. Last human msg 13:52 IST. Quiet >2h. m30=0, m60=0.",
     "error": null
    }
   },
@@ -447,7 +511,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 6.26,
+   "ageDays": 6.27,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -519,7 +583,7 @@
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 19.09,
+   "ageDays": 19.1,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -580,10 +644,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-23T06:32:15+00:00",
-   "cases": {}
-  },
   {
    "ts": "2026-11-23T08:56:00+00:00",
    "cases": {
@@ -1014,6 +1074,65 @@
      "m30": 1,
      "lastHuman": "2026-11-23T10:09:53Z",
      "status": "Need More Information"
+    },
+    "486450668": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:43:34Z",
+     "status": "Working"
+    },
+    "486448925": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T09:22:03Z",
+     "status": "Need More Information"
+    },
+    "486018304": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:46:18Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T08:22:57Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T12:44:09Z",
+     "status": "Working"
+    },
+    "480445853": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-20T16:18:21Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-23T10:33:43+00:00",
+   "cases": {
+    "486494645": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-23T10:32:17Z",
+     "status": "Working"
+    },
+    "486489495": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-23T10:16:20Z",
+     "status": "Working"
+    },
+    "486487907": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-23T10:09:53Z",
+     "status": "Working"
     },
     "486450668": {
      "m60": 0,
