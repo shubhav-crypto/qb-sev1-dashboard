@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T12:32:44+00:00",
+  "generated": "2026-11-24T12:43:44+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 3,
@@ -81,7 +81,7 @@
       "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare: Security audit \u2014 malicious user activity. Customer on bridge. Shubha flagging parallel security involvement needed. Fernanda (EMEA CIC) asking for Eng update 17:47 IST. ECS team paged. GUS W-25022029 open. lastHumanTs 17:47 IST. m30=1, m60=4.",
+    "summary": "GE Precision Healthcare: Community user self-assigned permission via VisualForce remoting (WAD \u2014 Apex system mode pre-v66). Sri Harshavardhan (T&P) doing final tests + sample fix code. Fernanda (EMEA CIC) chasing update 17:47 IST. Customer on bridge with Shubha/Balu. Update due ~18:45 IST. m30=1, m60=4.",
     "error": null
    }
   },
@@ -237,29 +237,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T10:52:22+00:00",
-   "cases": {
-    "486731196": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-24T09:34:29Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T08:06:26Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T07:10:03Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T11:02:47+00:00",
    "cases": {
@@ -492,6 +469,29 @@
   },
   {
    "ts": "2026-11-24T12:32:44+00:00",
+   "cases": {
+    "486731196": {
+     "m60": 4,
+     "m30": 1,
+     "lastHuman": "2026-11-24T12:17:10Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T08:06:26Z",
+     "status": "Need More Information"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T07:10:03Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T12:43:44+00:00",
    "cases": {
     "486731196": {
      "m60": 4,
