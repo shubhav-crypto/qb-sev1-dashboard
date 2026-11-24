@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T10:03:59+00:00",
+  "generated": "2026-11-24T10:12:23+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 3,
@@ -96,10 +96,10 @@
    "lastPublicActivity": null,
    "lastModified": "2026-11-24T09:53:35Z",
    "activeSwarm": true,
-   "isEscalated": true,
+   "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 6.57,
+   "ageDays": 6.58,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -231,47 +231,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T08:12:15+00:00",
-   "cases": {
-    "486557577": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T22:16:17Z",
-     "status": "Need More Information"
-    },
-    "486543831": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:33:13Z",
-     "status": "Working"
-    },
-    "486018304": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T23:26:35Z",
-     "status": "Working"
-    },
-    "485474802": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T20:47:05Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T05:03:58Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:41:06Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T08:23:09+00:00",
    "cases": {
@@ -576,6 +535,29 @@
   },
   {
    "ts": "2026-11-24T10:03:59+00:00",
+   "cases": {
+    "486731196": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T08:40:57Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T05:03:58Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T01:41:06Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T10:12:23+00:00",
    "cases": {
     "486731196": {
      "m60": 0,
