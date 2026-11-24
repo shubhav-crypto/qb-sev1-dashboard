@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T12:43:44+00:00",
+  "generated": "2026-11-24T12:54:08+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 3,
@@ -25,7 +25,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.37,
+   "ageDays": 0.31,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -36,8 +36,8 @@
     "cicJoinedAt": "2026-11-24T08:53:13Z",
     "lastHumanTs": "2026-11-24T12:17:10Z",
     "lastCicTs": "2026-11-24T12:17:10Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 4,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 2,
     "humanMsgLast24h": 42,
     "participants": [
      "Poorna Chander Chiliveri",
@@ -81,7 +81,7 @@
       "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare: Community user self-assigned permission via VisualForce remoting (WAD \u2014 Apex system mode pre-v66). Sri Harshavardhan (T&P) doing final tests + sample fix code. Fernanda (EMEA CIC) chasing update 17:47 IST. Customer on bridge with Shubha/Balu. Update due ~18:45 IST. m30=1, m60=4.",
+    "summary": "GE Precision Healthcare: Community user self-assigned permission via VisualForce remoting (WAD \u2014 Apex system mode pre-v66). ECS paged 15:04 IST. Security team update received ~14:32 IST. Fernanda (EMEA CIC) last chased Sri Harshavardhan for update at 17:47 IST. Customer checkpoint call at 14:00 IST held. Quiet since 17:47 IST. m30=0, m60=2.",
     "error": null
    }
   },
@@ -103,7 +103,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 6.58,
+   "ageDays": 6.48,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -179,7 +179,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 7.23,
+   "ageDays": 4.1,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -237,29 +237,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T11:02:47+00:00",
-   "cases": {
-    "486731196": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-24T09:34:29Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T08:06:26Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T07:10:03Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T11:12:19+00:00",
    "cases": {
@@ -496,6 +473,29 @@
     "486731196": {
      "m60": 4,
      "m30": 1,
+     "lastHuman": "2026-11-24T12:17:10Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T08:06:26Z",
+     "status": "Need More Information"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T07:10:03Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T12:54:08+00:00",
+   "cases": {
+    "486731196": {
+     "m60": 2,
+     "m30": 0,
      "lastHuman": "2026-11-24T12:17:10Z",
      "status": "Working"
     },
