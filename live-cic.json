@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T14:42:59+00:00",
+  "generated": "2026-11-24T14:52:59+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 4,
@@ -89,12 +89,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T13:21:30Z",
+   "lastModified": "2026-11-24T14:45:57Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.33,
+   "ageDays": 0.39,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -168,7 +168,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T13:51:25Z",
+   "lastModified": "2026-11-24T14:43:11Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -180,13 +180,13 @@
     "channelId": "C0CJH7C8E8K",
     "channelName": "sev1-484884227-pacific-gas--electric-company-sig",
     "channelCreated": "2026-11-18T01:24:10Z",
-    "cicCommander": "Jens Geschwandtner",
-    "cicJoinedAt": "2026-11-24T08:06:26Z",
-    "lastHumanTs": "2026-11-24T12:59:33Z",
-    "lastCicTs": "2026-11-24T12:59:33Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 21,
+    "cicCommander": "Madhurima Juyal",
+    "cicJoinedAt": "2026-11-24T14:34:06Z",
+    "lastHumanTs": "2026-11-24T14:34:06Z",
+    "lastCicTs": "2026-11-24T14:34:06Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 22,
     "participants": [
      "Jens Geschwandtner",
      "Maninder Singh Mistry",
@@ -212,6 +212,11 @@
     "backlineEngaged": true,
     "recent": [
      {
+      "ts": "2026-11-24T14:34:06Z",
+      "author": "Madhurima Juyal",
+      "text": ""
+     },
+     {
       "ts": "2026-11-24T12:59:33Z",
       "author": "Jens Geschwandtner",
       "text": ""
@@ -220,14 +225,9 @@
       "ts": "2026-11-24T08:01:26Z",
       "author": "Jens Geschwandtner",
       "text": ""
-     },
-     {
-      "ts": "2026-11-24T07:55:14Z",
-      "author": "Maninder Singh Mistry",
-      "text": ""
      }
     ],
-    "summary": "PG&E Dashboard: 6d. EMEA CIC Jens Geschwandtner. Load test on LA1 no improvement, rollback planned. Rushikesh awaiting customer results. Last activity 18:29 IST. Quiet. m30=0, m60=0.",
+    "summary": "PG&E Dashboard: 6d. AMER CIC Madhurima Juyal joined 20:04 IST (replaced Jens). Rollback in UAT planned. Rushikesh awaiting customer results. m30=1, m60=1.",
     "error": null
    }
   },
@@ -307,29 +307,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T13:03:30+00:00",
-   "cases": {
-    "486731196": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-24T12:57:45Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-24T12:59:33Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T07:10:03Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T13:16:03+00:00",
    "cases": {
@@ -615,6 +592,35 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-24T12:59:33Z",
+     "status": "Need More Information"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T07:10:03Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T14:52:59+00:00",
+   "cases": {
+    "486833470": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T14:00:23Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 3,
+     "m30": 2,
+     "lastHuman": "2026-11-24T14:34:56Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-24T14:34:06Z",
      "status": "Need More Information"
     },
     "484691943": {
