@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T16:24:09+00:00",
+  "generated": "2026-11-24T16:35:42+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 4,
@@ -89,7 +89,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T16:21:48Z",
+   "lastModified": "2026-11-24T16:29:29Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -101,13 +101,13 @@
     "channelId": "C0CLELDCS82",
     "channelName": "sev1-486731196-ge-precision-healthcare-llc-sig",
     "channelCreated": "2026-11-24T05:27:22Z",
-    "cicCommander": "Fernanda Granado",
-    "cicJoinedAt": "2026-11-24T08:53:13Z",
-    "lastHumanTs": "2026-11-24T16:16:49Z",
-    "lastCicTs": "2026-11-24T15:38:10Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 5,
-    "humanMsgLast24h": 57,
+    "cicCommander": "Petra Keller",
+    "cicJoinedAt": "2026-11-24T16:28:51Z",
+    "lastHumanTs": "2026-11-24T16:29:16Z",
+    "lastCicTs": "2026-11-24T16:28:51Z",
+    "humanMsgLast30m": 4,
+    "humanMsgLast60m": 7,
+    "humanMsgLast24h": 60,
     "participants": [
      "Poorna Chander Chiliveri",
      "Sindhuja Vanamala",
@@ -136,22 +136,22 @@
     "backlineEngaged": true,
     "recent": [
      {
-      "ts": "2026-11-24T16:16:49Z",
-      "author": "Fernanda Granado",
+      "ts": "2026-11-24T16:29:16Z",
+      "author": "Balu Chennupati",
       "text": ""
      },
      {
-      "ts": "2026-11-24T16:09:17Z",
-      "author": "Fernanda Granado",
+      "ts": "2026-11-24T16:28:51Z",
+      "author": "Petra Keller",
       "text": ""
      },
      {
-      "ts": "2026-11-24T15:38:10Z",
+      "ts": "2026-11-24T16:25:56Z",
       "author": "Fernanda Granado",
       "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare: VF remoting WAD. Apex paged 20:37 IST. CIC post 21:08 IST. Fernanda active 21:46 IST. m30=2, m60=5.",
+    "summary": "GE Precision Healthcare: VF remoting WAD. CIC handover EMEA\u2192AMER: Petra Keller joined 21:58 IST. Balu active 21:59 IST. m30=4, m60=7.",
     "error": null
    }
   },
@@ -244,7 +244,7 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting on Bug Fix",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T15:58:58Z",
+   "lastModified": "2026-11-24T16:29:04Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -258,11 +258,11 @@
     "channelCreated": "2026-11-20T10:30:45Z",
     "cicCommander": "Vin Rai",
     "cicJoinedAt": "2026-11-23T17:59:17Z",
-    "lastHumanTs": "2026-11-24T12:56:13Z",
+    "lastHumanTs": "2026-11-24T16:27:40Z",
     "lastCicTs": "2026-11-24T00:59:06Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 17,
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 18,
     "participants": [
      "Vin Rai",
      "Alisha Dias",
@@ -286,6 +286,11 @@
     "backlineEngaged": true,
     "recent": [
      {
+      "ts": "2026-11-24T16:27:40Z",
+      "author": "Nagapavan Kumar Mulinti",
+      "text": ""
+     },
+     {
       "ts": "2026-11-24T12:56:13Z",
       "author": "Dima Statz",
       "text": ""
@@ -294,48 +299,14 @@
       "ts": "2026-11-24T07:10:03Z",
       "author": "Sanigdha Bhutani",
       "text": ""
-     },
-     {
-      "ts": "2026-11-24T00:59:06Z",
-      "author": "Vin Rai",
-      "text": ""
      }
     ],
-    "summary": "Air India: ECI delay, T&P bug fix. Vin Rai CIC AMER. Dima Statz active 18:26 IST. Quiet since 18:26 IST. m30=0, m60=0.",
+    "summary": "Air India: ECI delay, T&P bug fix. Vin Rai CIC AMER. Nagapavan active 21:57 IST. m30=1, m60=1.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T14:42:59+00:00",
-   "cases": {
-    "486833470": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T14:00:23Z",
-     "status": "Working"
-    },
-    "486731196": {
-     "m60": 3,
-     "m30": 2,
-     "lastHuman": "2026-11-24T14:34:56Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T12:59:33Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T07:10:03Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T14:52:59+00:00",
    "cases": {
@@ -651,6 +622,35 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-24T12:56:13Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T16:35:42+00:00",
+   "cases": {
+    "486833470": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T14:00:23Z",
+     "status": "Need More Information"
+    },
+    "486731196": {
+     "m60": 7,
+     "m30": 4,
+     "lastHuman": "2026-11-24T16:29:16Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T15:30:26Z",
+     "status": "Need More Information"
+    },
+    "484691943": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-24T16:27:40Z",
      "status": "Working"
     }
    }
