@@ -1,62 +1,12 @@
 {
  "meta": {
-  "generated": "2026-11-24T09:53:00+00:00",
+  "generated": "2026-11-24T10:03:59+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 5,
+  "totalCic": 3,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
-  {
-   "caseNum": "486765974",
-   "subject": "Outbound Email Returns Undeliverable Message",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
-   "account": "Safeguard World International Limited",
-   "owner": "Shubham Srivastava",
-   "manager": "Jyothirmayee",
-   "created": "2026-11-24T08:21:02Z",
-   "sev1Start": "2026-11-24T08:21:02Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-24T09:23:24Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.5,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CLAQL207P",
-    "channelName": "sev1-486765974-safeguard-world-international-limited-sig",
-    "channelCreated": "2026-11-24T08:21:08Z",
-    "cicCommander": "Gianlucantonio Mastrogiacomo",
-    "cicJoinedAt": "2026-11-24T08:21:30Z",
-    "lastHumanTs": null,
-    "lastCicTs": "2026-11-24T08:21:30Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 0,
-    "participants": [
-     "Gianlucantonio Mastrogiacomo",
-     "Donempudi Prudhvi",
-     "Abhishek Trivedi",
-     "Sam Bonomo",
-     "Balaji Lakshmanan"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": false,
-    "nextStepOrEtaStated": false,
-    "csmPresent": true,
-    "backlineEngaged": false,
-    "recent": [],
-    "summary": "Safeguard World: Outbound email returning undeliverable. Brand new case 13:51 IST. CIC EMEA Gianlucantonio Mastrogiacomo. No human conversation yet. m30=0, m60=0.",
-    "error": null
-   }
-  },
   {
    "caseNum": "486731196",
    "subject": "Need all the activity done by the user with username = \"_academytest02@uberip.com\"",
@@ -70,7 +20,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T09:47:18Z",
+   "lastModified": "2026-11-24T09:56:42Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -127,7 +77,7 @@
       "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare: Security investigation \u2014 malicious user activity audit. DORA security case 486751623 created. Balu Chennupati new owner (Shubha V). Checkpoint call at 2 PM IST. EMEA CIC being sought. Last human 14:10 IST. m30=3, m60=8.",
+    "summary": "GE Precision Healthcare: Security investigation \u2014 malicious user activity audit. Balu Chennupati owner (Shubha V). Checkpoint call 2 PM IST. Quiet since 14:10 IST. m30=0, m60=0.",
     "error": null
    }
   },
@@ -144,12 +94,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T09:28:34Z",
+   "lastModified": "2026-11-24T09:53:35Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 6.56,
+   "ageDays": 6.57,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -202,7 +152,7 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Dashboard: 6-day case. IsEscalated=true. Owner now Pavan Kumar Boya (Rohit). Maninder Singh Mistry APAC CIC. Customer load test on LA1, rollback planned. Channel quiet since 10:33 IST Nov 24. m30=0, m60=0.",
+    "summary": "PG&E Dashboard: 6-day case. IsEscalated=true. Owner Pavan Kumar Boya (Rohit). Maninder Singh Mistry APAC CIC. Quiet since 10:33 IST. m30=0, m60=0.",
     "error": null
    }
   },
@@ -275,121 +225,12 @@
       "text": ""
      }
     ],
-    "summary": "Air India: ECI delay, legacy ofek platform. Follow-up Eng call 11AM PST Nov 24 (00:30 IST Nov 25). Vin Rai CIC AMER. Quiet since 07:11 IST. OrgCS lastModified updated 14:51 IST. m30=0, m60=0.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "484963471",
-   "subject": "Repeated instance as of #481055367 - Appointment Booking Failure",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Bank of America, N.A.",
-   "owner": "Baji Shaik",
-   "manager": null,
-   "created": "2026-11-18T08:01:02Z",
-   "sev1Start": "2026-11-18T08:01:02Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-24T09:38:36Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 6.07,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CLA0XFX19",
-    "channelName": "sev1-484963471-bank-of-america-na-sig",
-    "channelCreated": "2026-11-24T08:36:37Z",
-    "cicCommander": "Gianlucantonio Mastrogiacomo",
-    "cicJoinedAt": "2026-11-24T08:37:39Z",
-    "lastHumanTs": "2026-11-24T09:42:16Z",
-    "lastCicTs": "2026-11-24T08:37:39Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 1,
-    "humanMsgLast24h": 3,
-    "participants": [
-     "Gianlucantonio Mastrogiacomo",
-     "Shantanu Mishra",
-     "Baji Shaik",
-     "Sai Vikram Kinnera",
-     "Alisha Dias",
-     "Balaji Lakshmanan",
-     "Ajay Gangavarapu"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": false,
-    "recent": [
-     {
-      "ts": "2026-11-24T09:42:16Z",
-      "author": "Sai Vikram Kinnera",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-24T09:25:32Z",
-      "author": "Shantanu Mishra",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-24T08:52:33Z",
-      "author": "Gianlucantonio Mastrogiacomo",
-      "text": ""
-     }
-    ],
-    "summary": "BofA: Appointment booking 30% failure rate, slow API responses. Sev1 since Nov 18. CIC EMEA Gianlucantonio. Owner Baji Shaik (null manager). Case being reviewed for SFS team handoff. lastHumanTs 15:12 IST. m30=1, m60=1. Channel quiet since 15:12 IST.",
+    "summary": "Air India: ECI delay, T&P bug fix. Eng call 11AM PST Nov 24 (00:30 IST Nov 25). Vin Rai CIC AMER. Quiet since 07:11 IST. m30=0, m60=0.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T08:06:03+00:00",
-   "cases": {
-    "486557577": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T22:16:17Z",
-     "status": "Need More Information"
-    },
-    "486543831": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:33:13Z",
-     "status": "Working"
-    },
-    "486018304": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T23:26:35Z",
-     "status": "Working"
-    },
-    "485474802": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T20:47:05Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T05:03:58Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:41:06Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T08:12:15+00:00",
    "cases": {
@@ -729,6 +570,29 @@
      "m60": 1,
      "m30": 1,
      "lastHuman": "2026-11-24T09:42:16Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T10:03:59+00:00",
+   "cases": {
+    "486731196": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T08:40:57Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T05:03:58Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T01:41:06Z",
      "status": "Working"
     }
    }
