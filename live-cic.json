@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T15:48:11+00:00",
+  "generated": "2026-11-24T16:03:23+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 4,
@@ -105,8 +105,8 @@
     "cicJoinedAt": "2026-11-24T08:53:13Z",
     "lastHumanTs": "2026-11-24T15:38:10Z",
     "lastCicTs": "2026-11-24T15:38:10Z",
-    "humanMsgLast30m": 3,
-    "humanMsgLast60m": 6,
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 4,
     "humanMsgLast24h": 55,
     "participants": [
      "Poorna Chander Chiliveri",
@@ -244,12 +244,12 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting on Bug Fix",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T09:21:50Z",
+   "lastModified": "2026-11-24T15:58:58Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 4.1,
+   "ageDays": 4.49,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -258,11 +258,11 @@
     "channelCreated": "2026-11-20T10:30:45Z",
     "cicCommander": "Vin Rai",
     "cicJoinedAt": "2026-11-23T17:59:17Z",
-    "lastHumanTs": "2026-11-24T07:10:03Z",
+    "lastHumanTs": "2026-11-24T12:56:13Z",
     "lastCicTs": "2026-11-24T00:59:06Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
-    "humanMsgLast24h": 15,
+    "humanMsgLast24h": 17,
     "participants": [
      "Vin Rai",
      "Alisha Dias",
@@ -286,56 +286,27 @@
     "backlineEngaged": true,
     "recent": [
      {
+      "ts": "2026-11-24T12:56:13Z",
+      "author": "Dima Statz",
+      "text": ""
+     },
+     {
       "ts": "2026-11-24T07:10:03Z",
       "author": "Sanigdha Bhutani",
       "text": ""
      },
      {
-      "ts": "2026-11-23T23:59:06Z",
-      "author": "Vin Rai",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T22:55:46Z",
+      "ts": "2026-11-24T00:59:06Z",
       "author": "Vin Rai",
       "text": ""
      }
     ],
-    "summary": "Air India: ECI delay, T&P bug fix. Vin Rai CIC AMER. Eng call 11AM PST Nov 24. Tandel Ferrao added 12:40 IST. Nagapavan re-added to channel 14:19 IST. Quiet since 12:40 IST. m30=0, m60=0.",
+    "summary": "Air India: ECI delay, T&P bug fix. Vin Rai CIC AMER. Dima Statz active 18:26 IST. Quiet since 18:26 IST. m30=0, m60=0.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T13:53:44+00:00",
-   "cases": {
-    "486538266": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-24T13:51:05Z",
-     "status": "Working"
-    },
-    "486731196": {
-     "m60": 3,
-     "m30": 1,
-     "lastHuman": "2026-11-24T13:46:59Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-24T12:59:33Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T07:10:03Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T14:03:22+00:00",
    "cases": {
@@ -651,6 +622,35 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-24T07:10:03Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T16:03:23+00:00",
+   "cases": {
+    "486833470": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T14:00:23Z",
+     "status": "Need More Information"
+    },
+    "486731196": {
+     "m60": 4,
+     "m30": 1,
+     "lastHuman": "2026-11-24T15:38:10Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-24T14:34:06Z",
+     "status": "Need More Information"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T12:56:13Z",
      "status": "Working"
     }
    }
