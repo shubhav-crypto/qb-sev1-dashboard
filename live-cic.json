@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-24T09:43:59+00:00",
+  "generated": "2026-11-24T09:53:00+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 6,
+  "totalCic": 5,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -58,74 +58,6 @@
    }
   },
   {
-   "caseNum": "486751726",
-   "subject": "Email-to-Case issue investigation",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "UPM-Kymmene Oyj (UPM Adhesive Materials)",
-   "owner": "Hari Pathak",
-   "manager": "Jyothirmayee",
-   "created": "2026-11-24T07:10:55Z",
-   "sev1Start": "2026-11-24T07:10:55Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-24T09:26:57Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.29,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CMACDEEQ0",
-    "channelName": "sev1-486751726-upm-kymmene-oyj-upm-adhesive-materials-sig",
-    "channelCreated": "2026-11-24T08:11:31Z",
-    "cicCommander": "Chandrackanth Kanchibhotla",
-    "cicJoinedAt": "2026-11-24T08:12:00Z",
-    "lastHumanTs": "2026-11-24T08:18:04Z",
-    "lastCicTs": "2026-11-24T08:12:00Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 3,
-    "participants": [
-     "Chandrackanth Kanchibhotla",
-     "Hari Pathak",
-     "Sai Vikram Kinnera",
-     "Anusha Paritala",
-     "Marco Teulings",
-     "Mika-Matti Sorvali",
-     "Balaji Lakshmanan"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-24T08:18:04Z",
-    "customerUpdateGiven": false,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": false,
-    "recent": [
-     {
-      "ts": "2026-11-24T08:18:04Z",
-      "author": "Hari Pathak",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-24T08:15:57Z",
-      "author": "Sai Vikram Kinnera",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-24T08:15:22Z",
-      "author": "Sai Vikram Kinnera",
-      "text": ""
-     }
-    ],
-    "summary": "UPM-Kymmene: Email-to-Case investigation. Owner reassigned to Hari Pathak (Sai Vikram). CIC Chandrackanth Kanchibhotla. Bridge shared for 1:50 PM IST call. lastHumanTs 13:48 IST. m30=0, m60=1.",
-    "error": null
-   }
-  },
-  {
    "caseNum": "486731196",
    "subject": "Need all the activity done by the user with username = \"_academytest02@uberip.com\"",
    "status": "Working",
@@ -138,7 +70,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T09:34:00Z",
+   "lastModified": "2026-11-24T09:47:18Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -349,7 +281,7 @@
   },
   {
    "caseNum": "484963471",
-   "subject": "Appointment Booking Slow and Failing - 30% Error Rate",
+   "subject": "Repeated instance as of #481055367 - Appointment Booking Failure",
    "status": "Working",
    "subStatus": "In Progress",
    "account": "Bank of America, N.A.",
@@ -411,53 +343,12 @@
       "text": ""
      }
     ],
-    "summary": "BofA: Appointment booking 30% failure rate, slow API responses. Sev1 since Nov 18. CIC EMEA Gianlucantonio. Owner Baji Shaik (null manager). Case being reviewed for SFS team handoff. lastHumanTs 15:12 IST. m30=1, m60=1.",
+    "summary": "BofA: Appointment booking 30% failure rate, slow API responses. Sev1 since Nov 18. CIC EMEA Gianlucantonio. Owner Baji Shaik (null manager). Case being reviewed for SFS team handoff. lastHumanTs 15:12 IST. m30=1, m60=1. Channel quiet since 15:12 IST.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T08:05:17+00:00",
-   "cases": {
-    "486557577": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T22:16:17Z",
-     "status": "Need More Information"
-    },
-    "486543831": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:33:13Z",
-     "status": "Working"
-    },
-    "486018304": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T23:26:35Z",
-     "status": "Working"
-    },
-    "485474802": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T20:47:05Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T05:03:58Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:41:06Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T08:06:03+00:00",
    "cases": {
@@ -780,6 +671,41 @@
      "m30": 0,
      "lastHuman": "2026-11-24T08:18:04Z",
      "status": "Working"
+    },
+    "486731196": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T08:40:57Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T05:03:58Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T01:41:06Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-24T09:42:16Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T09:53:00+00:00",
+   "cases": {
+    "486765974": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": null,
+     "status": "Need More Information"
     },
     "486731196": {
      "m60": 0,
