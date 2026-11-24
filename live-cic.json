@@ -1,12 +1,62 @@
 {
  "meta": {
-  "generated": "2026-11-24T08:53:05+00:00",
+  "generated": "2026-11-24T09:03:01+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 4,
+  "totalCic": 5,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "486773895",
+   "subject": "Need to Remove the Phishing Resistant MFA on my Staging Sandbox",
+   "status": "New",
+   "subStatus": "New",
+   "account": "TDC Brands",
+   "owner": "Prudhvi Donempudi",
+   "manager": "Rohit",
+   "created": "2026-11-24T09:00:24Z",
+   "sev1Start": "2026-11-24T09:00:24Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-24T09:01:18Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.02,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CL12NL3JT",
+    "channelName": "sev1-486773895-tdc-brands-sig",
+    "channelCreated": "2026-11-24T09:00:30Z",
+    "cicCommander": "Bharath Reddy Chitreddy",
+    "cicJoinedAt": "2026-11-24T09:01:19Z",
+    "lastHumanTs": null,
+    "lastCicTs": "2026-11-24T09:01:19Z",
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
+    "humanMsgLast24h": 0,
+    "participants": [
+     "Bharath Reddy Chitreddy",
+     "Donempudi Prudhvi",
+     "Charlotte Kristina Brix",
+     "John Bruun de Neergaard",
+     "Balaji Lakshmanan"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": false,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [],
+    "summary": "TDC Brands: MFA phishing-resistant removal on staging sandbox. Brand new 14:30 IST. CIC EMEA Bharath Reddy Chitreddy. No human conversation yet. m30=0, m60=0.",
+    "error": null
+   }
+  },
   {
    "caseNum": "486765974",
    "subject": "Outbound Email Returns Undeliverable Message",
@@ -20,7 +70,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T08:27:13Z",
+   "lastModified": "2026-11-24T08:54:38Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -138,7 +188,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T08:51:42Z",
+   "lastModified": "2026-11-24T08:59:20Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -212,7 +262,7 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting on Bug Fix",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T08:49:26Z",
+   "lastModified": "2026-11-24T08:58:20Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -274,47 +324,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T06:11:31+00:00",
-   "cases": {
-    "486557577": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T22:16:17Z",
-     "status": "Need More Information"
-    },
-    "486543831": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:33:13Z",
-     "status": "Working"
-    },
-    "486018304": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T23:26:35Z",
-     "status": "Working"
-    },
-    "485474802": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T20:47:05Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T05:03:58Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:41:06Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T06:12:24+00:00",
    "cases": {
@@ -662,6 +671,41 @@
   {
    "ts": "2026-11-24T08:53:05+00:00",
    "cases": {
+    "486765974": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": null,
+     "status": "Working"
+    },
+    "486751726": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-24T08:18:04Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 8,
+     "m30": 3,
+     "lastHuman": "2026-11-24T08:40:57Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T01:41:06Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T09:03:01+00:00",
+   "cases": {
+    "486773895": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": null,
+     "status": "New"
+    },
     "486765974": {
      "m60": 0,
      "m30": 0,
