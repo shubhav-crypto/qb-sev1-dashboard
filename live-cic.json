@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T10:22:22+00:00",
+  "generated": "2026-11-24T10:26:05+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 3,
@@ -32,52 +32,56 @@
     "channelId": "C0CLELDCS82",
     "channelName": "sev1-486731196-ge-precision-healthcare-llc-sig",
     "channelCreated": "2026-11-24T05:27:22Z",
-    "cicCommander": "Poorna Chander Chiliveri",
-    "cicJoinedAt": "2026-11-24T07:07:18Z",
-    "lastHumanTs": "2026-11-24T08:40:57Z",
-    "lastCicTs": "2026-11-24T07:07:18Z",
+    "cicCommander": "Fernanda Granado",
+    "cicJoinedAt": "2026-11-24T08:53:13Z",
+    "lastHumanTs": "2026-11-24T09:34:29Z",
+    "lastCicTs": "2026-11-24T09:34:29Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 20,
+    "humanMsgLast60m": 3,
+    "humanMsgLast24h": 35,
     "participants": [
      "Poorna Chander Chiliveri",
+     "Sindhuja Vanamala",
+     "Fernanda Granado",
      "Balu Chennupati",
      "Vamsi Krishna Settipalli",
      "Ritika Das",
      "Jagadeesh Adaveni",
      "Meghana Prakash",
-     "Sindhuja Vanamala",
      "Ashutosh Mandelia",
      "Sai Vikram Kinnera",
      "Rohit Kala",
      "Shubha Vijayaraghavan",
      "Divya Sharma",
-     "Cheryl Troxel"
+     "Cheryl Troxel",
+     "Arvind Kumar Attri",
+     "Govind Singh",
+     "Riya Rathore"
     ],
     "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-24T07:06:29Z",
+    "lastBridgeTs": "2026-11-24T09:01:50Z",
     "customerUpdateGiven": true,
     "nextStepOrEtaStated": true,
     "csmPresent": true,
     "backlineEngaged": true,
     "recent": [
      {
-      "ts": "2026-11-24T08:40:57Z",
-      "author": "Vamsi Krishna Settipalli",
+      "ts": "2026-11-24T09:34:29Z",
+      "author": "Fernanda Granado",
       "text": ""
      },
      {
-      "ts": "2026-11-24T08:40:13Z",
-      "author": "Vamsi Krishna Settipalli",
+      "ts": "2026-11-24T09:30:21Z",
+      "author": "Balu Chennupati",
       "text": ""
      },
      {
-      "ts": "2026-11-24T08:33:00Z",
-      "author": "Ritika Das",
+      "ts": "2026-11-24T09:18:45Z",
+      "author": "Fernanda Granado",
       "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare: Security investigation \u2014 malicious user activity audit. Balu Chennupati owner (Shubha V). Checkpoint call 2 PM IST. Quiet since 14:10 IST. m30=0, m60=0.",
+    "summary": "GE Precision Healthcare: Security audit. EMEA CIC Fernanda Granado took over from Poorna/Sindhuja. GUS investigation W-25022029 submitted. Embedded Component Services paged 15:04 IST. lastHumanTs 15:04 IST. m30=0, m60=3.",
     "error": null
    }
   },
@@ -106,18 +110,18 @@
     "channelId": "C0CJH7C8E8K",
     "channelName": "sev1-484884227-pacific-gas--electric-company-sig",
     "channelCreated": "2026-11-18T01:24:10Z",
-    "cicCommander": "Maninder Singh Mistry",
-    "cicJoinedAt": "2026-11-24T00:46:30Z",
-    "lastHumanTs": "2026-11-24T05:03:58Z",
-    "lastCicTs": "2026-11-24T00:46:30Z",
+    "cicCommander": "Jens Geschwandtner",
+    "cicJoinedAt": "2026-11-24T08:06:26Z",
+    "lastHumanTs": "2026-11-24T08:06:26Z",
+    "lastCicTs": "2026-11-24T08:06:26Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
-    "humanMsgLast24h": 55,
+    "humanMsgLast24h": 20,
     "participants": [
      "Jens Geschwandtner",
+     "Maninder Singh Mistry",
      "Madhurima Juyal",
      "Vin Rai",
-     "Maninder Singh Mistry",
      "Pavan Kumar Boya",
      "Rahul Raj Varla",
      "Rushikesh Satpute",
@@ -127,7 +131,8 @@
      "Divya Sharma",
      "Mirza Ameer Ali Baig",
      "Cara Cephus",
-     "Archita Srivastava"
+     "Archita Srivastava",
+     "Roozbeh Arshadi"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-24T04:41:38Z",
@@ -137,22 +142,22 @@
     "backlineEngaged": true,
     "recent": [
      {
-      "ts": "2026-11-24T05:03:58Z",
-      "author": "Prudhvi Donempudi",
+      "ts": "2026-11-24T08:06:26Z",
+      "author": "Jens Geschwandtner",
       "text": ""
      },
      {
-      "ts": "2026-11-24T05:01:45Z",
+      "ts": "2026-11-24T07:55:14Z",
       "author": "Maninder Singh Mistry",
       "text": ""
      },
      {
-      "ts": "2026-11-24T04:54:53Z",
-      "author": "Vin Rai",
+      "ts": "2026-11-24T07:45:14Z",
+      "author": "Maninder Singh Mistry",
       "text": ""
      }
     ],
-    "summary": "PG&E Dashboard: 6-day case. IsEscalated=true. Owner Pavan Kumar Boya (Rohit). Maninder Singh Mistry APAC CIC. Quiet since 10:33 IST. m30=0, m60=0.",
+    "summary": "PG&E Dashboard: 6d. EMEA CIC Jens Geschwandtner took over from Maninder. Load test on LA1 showed no improvement, rollback planned. Rushikesh awaiting customer results. Quiet since 13:36 IST. m30=0, m60=0.",
     "error": null
    }
   },
@@ -183,11 +188,11 @@
     "channelCreated": "2026-11-20T10:30:45Z",
     "cicCommander": "Vin Rai",
     "cicJoinedAt": "2026-11-23T17:59:17Z",
-    "lastHumanTs": "2026-11-24T01:41:06Z",
-    "lastCicTs": "2026-11-23T23:59:06Z",
+    "lastHumanTs": "2026-11-24T07:10:03Z",
+    "lastCicTs": "2026-11-24T00:59:06Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
-    "humanMsgLast24h": 40,
+    "humanMsgLast24h": 15,
     "participants": [
      "Vin Rai",
      "Alisha Dias",
@@ -200,7 +205,8 @@
      "Dima Statz",
      "Gil Cardenas",
      "Rachna Singh",
-     "Prateek Sharma"
+     "Prateek Sharma",
+     "Tandel Ferrao"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-24T00:03:11Z",
@@ -210,8 +216,8 @@
     "backlineEngaged": true,
     "recent": [
      {
-      "ts": "2026-11-24T01:41:06Z",
-      "author": "Ritu Dwivedi",
+      "ts": "2026-11-24T07:10:03Z",
+      "author": "Sanigdha Bhutani",
       "text": ""
      },
      {
@@ -220,34 +226,17 @@
       "text": ""
      },
      {
-      "ts": "2026-11-23T22:08:15Z",
+      "ts": "2026-11-23T22:55:46Z",
       "author": "Vin Rai",
       "text": ""
      }
     ],
-    "summary": "Air India: ECI delay, T&P bug fix. Eng call 11AM PST Nov 24 (00:30 IST Nov 25). Vin Rai CIC AMER. Quiet since 07:11 IST. m30=0, m60=0.",
+    "summary": "Air India: ECI delay, T&P bug fix. Vin Rai CIC AMER. Eng call 11AM PST Nov 24. Tandel Ferrao added 12:40 IST. Nagapavan re-added to channel 14:19 IST. Quiet since 12:40 IST. m30=0, m60=0.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T08:32:33+00:00",
-   "cases": {
-    "486765974": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": null,
-     "status": "Working"
-    },
-    "486751726": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-24T08:18:04Z",
-     "status": "Call/Meeting Scheduled"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T08:44:15+00:00",
    "cases": {
@@ -581,6 +570,29 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-24T01:41:06Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T10:26:05+00:00",
+   "cases": {
+    "486731196": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-24T09:34:29Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T08:06:26Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T07:10:03Z",
      "status": "Working"
     }
    }
