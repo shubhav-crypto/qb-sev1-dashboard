@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T10:52:22+00:00",
+  "generated": "2026-11-24T11:02:47+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 3,
@@ -20,7 +20,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T10:21:35Z",
+   "lastModified": "2026-11-24T10:53:09Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -88,8 +88,8 @@
   {
    "caseNum": "484884227",
    "subject": "Dashboard Latency occurred in Production and UAT",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
    "account": "Pacific Gas & Electric Company",
    "owner": "Pavan Kumar Boya",
    "manager": "Rohit",
@@ -98,7 +98,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T10:47:16Z",
+   "lastModified": "2026-11-24T10:55:55Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -237,41 +237,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T09:13:13+00:00",
-   "cases": {
-    "486773895": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": null,
-     "status": "New"
-    },
-    "486765974": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": null,
-     "status": "Need More Information"
-    },
-    "486751726": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-24T08:18:04Z",
-     "status": "Working"
-    },
-    "486731196": {
-     "m60": 5,
-     "m30": 2,
-     "lastHuman": "2026-11-24T08:40:57Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:41:06Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T09:23:20+00:00",
    "cases": {
@@ -570,6 +535,29 @@
      "m30": 0,
      "lastHuman": "2026-11-24T08:06:26Z",
      "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T07:10:03Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T11:02:47+00:00",
+   "cases": {
+    "486731196": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-24T09:34:29Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T08:06:26Z",
+     "status": "Need More Information"
     },
     "484691943": {
      "m60": 0,
