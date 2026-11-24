@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T08:23:09+00:00",
+  "generated": "2026-11-24T08:32:33+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 2,
@@ -13,14 +13,14 @@
    "status": "Working",
    "subStatus": "In Progress",
    "account": "Safeguard World International Limited",
-   "owner": "Prudhvi Donempudi",
-   "manager": "Rohit",
+   "owner": "Shubham Srivastava",
+   "manager": "Jyothirmayee",
    "created": "2026-11-24T08:21:02Z",
    "sev1Start": "2026-11-24T08:21:02Z",
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T08:21:49Z",
+   "lastModified": "2026-11-24T08:27:13Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -70,7 +70,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T08:17:15Z",
+   "lastModified": "2026-11-24T08:29:14Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -127,47 +127,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-23T15:12:57+00:00",
-   "cases": {
-    "486557577": {
-     "m60": 4,
-     "m30": 2,
-     "lastHuman": "2026-11-23T15:00:29Z",
-     "status": "Need More Information"
-    },
-    "486543831": {
-     "m60": 2,
-     "m30": 0,
-     "lastHuman": "2026-11-23T14:37:58Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "486018304": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T08:46:18Z",
-     "status": "Working"
-    },
-    "485474802": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-23T14:41:09Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T12:47:10Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T12:43:05Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T05:52:26+00:00",
    "cases": {
@@ -580,6 +539,23 @@
   },
   {
    "ts": "2026-11-24T08:23:09+00:00",
+   "cases": {
+    "486765974": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": null,
+     "status": "Working"
+    },
+    "486751726": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-24T08:18:04Z",
+     "status": "Call/Meeting Scheduled"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T08:32:33+00:00",
    "cases": {
     "486765974": {
      "m60": 0,
