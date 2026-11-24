@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T14:33:26+00:00",
+  "generated": "2026-11-24T14:42:59+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 4,
@@ -10,8 +10,8 @@
   {
    "caseNum": "486833470",
    "subject": "Request a Temporary Salesforce Daily API Request Limit Increase for Emergencies",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
+   "status": "Working",
+   "subStatus": "In Progress",
    "account": "Hughes Network Systems, LLC",
    "owner": "Shubham Srivastava",
    "manager": "Sai Vikram",
@@ -20,7 +20,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T14:26:19Z",
+   "lastModified": "2026-11-24T14:36:00Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -72,7 +72,7 @@
       "text": ""
      }
     ],
-    "summary": "Hughes Network Systems: API daily limit increase request. Status \u2192 Waiting on Customer. Quiet since 19:30 IST. No bridge. m30=0, m60=0.",
+    "summary": "Hughes Network Systems: API daily limit increase request. Status flipped back to Working at 20:06 IST. Quiet on Slack since 19:30 IST. No bridge. m30=0, m60=0.",
     "error": null
    }
   },
@@ -103,11 +103,11 @@
     "channelCreated": "2026-11-24T05:27:22Z",
     "cicCommander": "Fernanda Granado",
     "cicJoinedAt": "2026-11-24T08:53:13Z",
-    "lastHumanTs": "2026-11-24T14:29:27Z",
-    "lastCicTs": "2026-11-24T12:57:45Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 2,
-    "humanMsgLast24h": 48,
+    "lastHumanTs": "2026-11-24T14:34:56Z",
+    "lastCicTs": "2026-11-24T14:34:56Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 3,
+    "humanMsgLast24h": 49,
     "participants": [
      "Poorna Chander Chiliveri",
      "Sindhuja Vanamala",
@@ -136,6 +136,11 @@
     "backlineEngaged": true,
     "recent": [
      {
+      "ts": "2026-11-24T14:34:56Z",
+      "author": "Fernanda Granado",
+      "text": ""
+     },
+     {
       "ts": "2026-11-24T14:29:27Z",
       "author": "Balu Chennupati",
       "text": ""
@@ -144,14 +149,9 @@
       "ts": "2026-11-24T14:07:48Z",
       "author": "Shubha Vijayaraghavan",
       "text": ""
-     },
-     {
-      "ts": "2026-11-24T13:46:59Z",
-      "author": "Balu Chennupati",
-      "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare: VF remoting WAD. Internal bridge called 19:37 IST for customer checkpoint. Balu active 19:59 IST. Customer call in progress. m30=1, m60=2.",
+    "summary": "GE Precision Healthcare: VF remoting WAD. Internal bridge + customer checkpoint underway. Fernanda active 20:04 IST, Balu 19:59 IST. Active. m30=2, m60=3.",
     "error": null
    }
   },
@@ -307,29 +307,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T12:54:08+00:00",
-   "cases": {
-    "486731196": {
-     "m60": 2,
-     "m30": 0,
-     "lastHuman": "2026-11-24T12:17:10Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T08:06:26Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T07:10:03Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T13:03:30+00:00",
    "cases": {
@@ -603,6 +580,35 @@
      "m60": 2,
      "m30": 1,
      "lastHuman": "2026-11-24T14:29:27Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T12:59:33Z",
+     "status": "Need More Information"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T07:10:03Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T14:42:59+00:00",
+   "cases": {
+    "486833470": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T14:00:23Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 3,
+     "m30": 2,
+     "lastHuman": "2026-11-24T14:34:56Z",
      "status": "Working"
     },
     "484884227": {
