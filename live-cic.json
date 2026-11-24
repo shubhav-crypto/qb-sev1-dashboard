@@ -1,496 +1,132 @@
 {
  "meta": {
-  "generated": "2026-11-24T08:12:15+00:00",
+  "generated": "2026-11-24T08:23:09+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 6,
+  "totalCic": 2,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
   {
-   "caseNum": "486557577",
-   "subject": "Unable to disable PKCE for Collibra Connected App in LLESIT environment",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
-   "account": "Student Loans Company UK - LLE",
-   "owner": "Abid Ahmad",
-   "manager": "Jyothirmayee",
-   "created": "2026-11-23T14:57:06Z",
-   "sev1Start": "2026-11-23T14:57:06Z",
+   "caseNum": "486765974",
+   "subject": "Outbound Email Returns Undeliverable Message",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Safeguard World International Limited",
+   "owner": "Prudhvi Donempudi",
+   "manager": "Rohit",
+   "created": "2026-11-24T08:21:02Z",
+   "sev1Start": "2026-11-24T08:21:02Z",
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-23T22:16:17Z",
+   "lastModified": "2026-11-24T08:21:49Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.03,
+   "ageDays": 0.02,
    "hasBridge": false,
    "slack": {
     "found": true,
-    "channelId": "C0CL2AT0M2R",
-    "channelName": "sev1-486557577-student-loans-company-uk-lle-sig",
-    "channelCreated": "2026-11-23T14:57:14Z",
-    "cicCommander": "Kranti Bharath Tadipatri",
-    "cicJoinedAt": "2026-11-23T15:00:22Z",
-    "lastHumanTs": "2026-11-23T22:16:17Z",
-    "lastCicTs": "2026-11-23T22:16:17Z",
+    "channelId": "C0CLAQL207P",
+    "channelName": "sev1-486765974-safeguard-world-international-limited-sig",
+    "channelCreated": "2026-11-24T08:21:08Z",
+    "cicCommander": "Gianlucantonio Mastrogiacomo",
+    "cicJoinedAt": "2026-11-24T08:21:30Z",
+    "lastHumanTs": null,
+    "lastCicTs": "2026-11-24T08:21:30Z",
     "humanMsgLast30m": 0,
     "humanMsgLast60m": 0,
-    "humanMsgLast24h": 12,
+    "humanMsgLast24h": 0,
     "participants": [
-     "Kranti Bharath Tadipatri",
-     "Niten Thakor",
-     "Mirza Ameer Ali Baig",
-     "Shubham Srivastava",
-     "Abid Ahmad",
-     "Sudhakar Navuluri",
-     "Reddy Vikas Mallakunta",
-     "Jyothirmayee Ramineni",
-     "Dhiraj Ratawa",
-     "Balaji Lakshmanan",
-     "Waqqas Awan",
-     "Uzma Ahmed Munir",
-     "Zubair Salim"
+     "Gianlucantonio Mastrogiacomo",
+     "Donempudi Prudhvi",
+     "Abhishek Trivedi",
+     "Sam Bonomo",
+     "Balaji Lakshmanan"
     ],
     "bridgeMentioned": false,
     "lastBridgeTs": null,
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
+    "customerUpdateGiven": false,
+    "nextStepOrEtaStated": false,
     "csmPresent": true,
     "backlineEngaged": false,
-    "recent": [
-     {
-      "ts": "2026-11-23T22:16:17Z",
-      "author": "Kranti Bharath Tadipatri",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T17:48:07Z",
-      "author": "Abid Ahmad",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T17:25:52Z",
-      "author": "Kranti Bharath Tadipatri",
-      "text": ""
-     }
-    ],
-    "summary": "Student Loans UK: PKCE cannot be disabled for Collibra Connected App \u2014 newly created app, cannot disable. Kranti CIC disengaged 03:46 IST. Owner changed to Abid Ahmad. Waiting for customer to share next steps. Quiet >7h. m30=0, m60=0.",
+    "recent": [],
+    "summary": "Safeguard World: Outbound email returning undeliverable. Brand new case 13:51 IST. CIC EMEA Gianlucantonio Mastrogiacomo. No human conversation yet. m30=0, m60=0.",
     "error": null
    }
   },
   {
-   "caseNum": "486543831",
-   "subject": "SRM/17th Nov 2026/Unable to submit CSQ and stuck in Initiated status/the suggested resource role is different from the CSQ/WW/5406704570",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Hewlett Packard Enterprise Company",
-   "owner": "Deepanshi Munjal",
+   "caseNum": "486751726",
+   "subject": "Email-to-Case issue investigation",
+   "status": "Call/Meeting Scheduled",
+   "subStatus": "Manually Scheduled",
+   "account": "UPM-Kymmene Oyj (UPM Adhesive Materials)",
+   "owner": "Hari Pathak",
    "manager": "Jyothirmayee",
-   "created": "2026-11-23T13:49:59Z",
-   "sev1Start": "2026-11-23T13:49:59Z",
+   "created": "2026-11-24T07:10:55Z",
+   "sev1Start": "2026-11-24T07:10:55Z",
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T01:33:13Z",
+   "lastModified": "2026-11-24T08:17:15Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.08,
+   "ageDays": 0.1,
    "hasBridge": false,
    "slack": {
     "found": true,
-    "channelId": "C0CLAJQ44AG",
-    "channelName": "sev1-486543831-hewlett-packard-enterprise-company-sig",
-    "channelCreated": "2026-11-23T13:50:07Z",
-    "cicCommander": "Fernanda Granado",
-    "cicJoinedAt": "2026-11-23T15:17:30Z",
-    "lastHumanTs": "2026-11-24T01:33:13Z",
-    "lastCicTs": "2026-11-23T15:47:42Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 10,
+    "channelId": "C0CMACDEEQ0",
+    "channelName": "sev1-486751726-upm-kymmene-oyj-upm-adhesive-materials-sig",
+    "channelCreated": "2026-11-24T08:11:31Z",
+    "cicCommander": "Chandrackanth Kanchibhotla",
+    "cicJoinedAt": "2026-11-24T08:12:00Z",
+    "lastHumanTs": "2026-11-24T08:18:04Z",
+    "lastCicTs": "2026-11-24T08:12:00Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 3,
     "participants": [
-     "Myles Slevin",
-     "Fernanda Granado",
-     "Mirza Ameer Ali Baig",
+     "Chandrackanth Kanchibhotla",
      "Hari Pathak",
-     "Deepanshi Munjal",
-     "Ravi Sankar Kota",
-     "Santhosh Kathi",
-     "Sudhakar Navuluri",
-     "Balaji Lakshmanan",
-     "Syamala Mokrala",
-     "Nimit Vikrama",
-     "Aditi Kapoor",
-     "Surya Yeleti",
-     "David Evans"
+     "Sai Vikram Kinnera",
+     "Anusha Paritala",
+     "Marco Teulings",
+     "Mika-Matti Sorvali",
+     "Balaji Lakshmanan"
     ],
     "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-23T14:37:58Z",
-    "customerUpdateGiven": true,
+    "lastBridgeTs": "2026-11-24T08:18:04Z",
+    "customerUpdateGiven": false,
     "nextStepOrEtaStated": true,
     "csmPresent": true,
     "backlineEngaged": false,
     "recent": [
      {
-      "ts": "2026-11-24T01:33:13Z",
-      "author": "Deepanshi Munjal",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T15:40:57Z",
+      "ts": "2026-11-24T08:18:04Z",
       "author": "Hari Pathak",
       "text": ""
      },
      {
-      "ts": "2026-11-23T15:39:42Z",
-      "author": "Fernanda Granado",
+      "ts": "2026-11-24T08:15:57Z",
+      "author": "Sai Vikram Kinnera",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-24T08:15:22Z",
+      "author": "Sai Vikram Kinnera",
       "text": ""
      }
     ],
-    "summary": "HPE new: CSQ stuck \u2014 custom implementation issue confirmed post-call. CIC disengaged 21:16 IST (Hari requested). New owner Deepanshi Munjal 07:03 IST Nov 24. Quiet >4h. m30=0, m60=0.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "486018304",
-   "subject": "Login, Register and Guest bill page latency",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Pacific Gas & Electric Company",
-   "owner": "Sayantini Ganguly",
-   "manager": "Jyothirmayee",
-   "created": "2026-11-21T21:33:07Z",
-   "sev1Start": "2026-11-21T21:33:07Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-23T23:26:35Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 2.59,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CKYRTBNMP",
-    "channelName": "sev1-486018304-pacific-gas--electric-company-sig",
-    "channelCreated": "2026-11-21T21:33:07Z",
-    "cicCommander": "Petra Keller",
-    "cicJoinedAt": "2026-11-24T21:38:09Z",
-    "lastHumanTs": "2026-11-23T23:26:35Z",
-    "lastCicTs": "2026-11-23T23:26:35Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 30,
-    "participants": [
-     "Jens Geschwandtner",
-     "Madhurima Juyal",
-     "Petra Keller",
-     "Sayantini Ganguly",
-     "Shubham Srivastava",
-     "Roozbeh Arshadi",
-     "Shibani Sarkar",
-     "Patrick Mcclanahan",
-     "Praveen Kumar Thaduri",
-     "Henry Lau",
-     "Harshita Nalajala",
-     "Cara Cephus",
-     "Fernanda Granado"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-23T05:32:11Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-23T23:26:35Z",
-      "author": "Petra Keller",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T21:44:36Z",
-      "author": "Sayantini Ganguly",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T21:08:35Z",
-      "author": "Madhurima Juyal",
-      "text": ""
-     }
-    ],
-    "summary": "PG&E Login latency: 2-day case. GUS investigation linked. Sayantini Ganguly current owner. CIC disengaged 05:01 IST Nov 24 (Petra Keller). Awaiting customer response on product team findings. Quiet >6h. m30=0, m60=0.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "485474802",
-   "subject": "LAP request - Redirect Sandbox refresh to a healthy instance",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Schneider Electric Industries SAS.",
-   "owner": "Rushikesh Satpute",
-   "manager": "Rohit",
-   "created": "2026-11-20T02:15:09Z",
-   "sev1Start": "2026-11-20T02:15:09Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-23T20:47:05Z",
-   "activeSwarm": true,
-   "isEscalated": true,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 4.39,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CL23VB12R",
-    "channelName": "sev1-485474802-schneider-electric-industries-sas-sig",
-    "channelCreated": "2026-11-23T14:35:19Z",
-    "cicCommander": "Bharat Karira",
-    "cicJoinedAt": "2026-11-23T14:35:43Z",
-    "lastHumanTs": "2026-11-23T20:47:05Z",
-    "lastCicTs": "2026-11-23T20:47:05Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 25,
-    "participants": [
-     "Bharat Karira",
-     "Shubham Joshi",
-     "Suraj Thombre",
-     "Ananth Sivakumar",
-     "Sandhya Sharma",
-     "Manpreet Sareen",
-     "Harshvardhan Chauhan",
-     "Sapratibh Chatterjee",
-     "Rushikesh Satpute",
-     "Balaji Lakshmanan"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-23T18:20:35Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-23T20:47:05Z",
-      "author": "Bharat Karira",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T20:45:02Z",
-      "author": "Bharat Karira",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T20:11:30Z",
-      "author": "Bharat Karira",
-      "text": ""
-     }
-    ],
-    "summary": "Schneider Electric: Sandbox refresh successfully started on healthy instance. CIC disengaged 02:46 IST Nov 24 (Bharat). Support monitoring every 30-60min. Dec 4 activation deadline. New owner Rushikesh Satpute. Quiet >9h. m30=0, m60=0.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "484884227",
-   "subject": "Dashboard Latency occurred in Production and UAT",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Pacific Gas & Electric Company",
-   "owner": "Rushikesh Satpute",
-   "manager": "Rohit",
-   "created": "2026-11-18T01:24:10Z",
-   "sev1Start": "2026-11-18T01:24:10Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-24T05:03:58Z",
-   "activeSwarm": true,
-   "isEscalated": true,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 6.4,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CJH7C8E8K",
-    "channelName": "sev1-484884227-pacific-gas--electric-company-sig",
-    "channelCreated": "2026-11-18T01:24:10Z",
-    "cicCommander": "Maninder Singh Mistry",
-    "cicJoinedAt": "2026-11-24T00:46:30Z",
-    "lastHumanTs": "2026-11-24T05:03:58Z",
-    "lastCicTs": "2026-11-24T00:46:30Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 55,
-    "participants": [
-     "Jens Geschwandtner",
-     "Madhurima Juyal",
-     "Vin Rai",
-     "Maninder Singh Mistry",
-     "Pavan Kumar Boya",
-     "Rahul Raj Varla",
-     "Rushikesh Satpute",
-     "Himanshu Sharma",
-     "Aman Maheshwari",
-     "Divya Sharma",
-     "Mirza Ameer Ali Baig",
-     "Cara Cephus",
-     "Archita Srivastava"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-24T04:41:38Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-24T05:03:58Z",
-      "author": "Rushikesh Satpute",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-24T05:01:45Z",
-      "author": "Maninder Singh Mistry",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-24T04:54:53Z",
-      "author": "Vin Rai",
-      "text": ""
-     }
-    ],
-    "summary": "PG&E Dashboard latency: 6-day case. IsEscalated=true. Maninder Singh Mistry APAC CIC. Customer load test on LA1 \u2014 issue persists, rollback planned 6:30 PM PST. Rushikesh Satpute new owner. Last human 10:33 IST. m30=2, m60=5.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "484691943",
-   "subject": "Recurring Delays in Voice Call Einstein Conversation Insights Generation",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Air India Limited",
-   "owner": "Nagapavan Kumar Mulinti",
-   "manager": "Nikhil",
-   "created": "2026-11-17T09:19:36Z",
-   "sev1Start": "2026-11-20T10:30:38Z",
-   "cicFlag": true,
-   "cicSubstatus": "T&P - Waiting on Bug Fix",
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-24T01:41:06Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 7.09,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CKMFKV67K",
-    "channelName": "sev1-484691943-air-india-limited-sig",
-    "channelCreated": "2026-11-20T10:30:45Z",
-    "cicCommander": "Vin Rai",
-    "cicJoinedAt": "2026-11-23T17:59:17Z",
-    "lastHumanTs": "2026-11-24T01:41:06Z",
-    "lastCicTs": "2026-11-23T23:59:06Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 40,
-    "participants": [
-     "Vin Rai",
-     "Alisha Dias",
-     "Nagapavan Kumar Mulinti",
-     "Nikhil Srivastava",
-     "Sanigdha Bhutani",
-     "Ritu Dwivedi",
-     "Poorna Chander Chiliveri",
-     "Sai Vikram Kinnera",
-     "Dima Statz",
-     "Gil Cardenas",
-     "Rachna Singh",
-     "Prateek Sharma"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-24T00:03:11Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-24T01:41:06Z",
-      "author": "Ritu Dwivedi",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T23:59:06Z",
-      "author": "Vin Rai",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-23T22:08:15Z",
-      "author": "Vin Rai",
-      "text": ""
-     }
-    ],
-    "summary": "Air India: ECI delay, legacy ofek platform root cause confirmed \u2014 polls all 22k+ orgs. Manual reprocess option + core-side 2-3 day spike agreed. Follow-up Eng call 11AM PST Nov 24. Vin Rai CIC AMER. Last human 07:11 IST Nov 24. m30=0, m60=0.",
+    "summary": "UPM-Kymmene: Email-to-Case investigation. Owner reassigned to Hari Pathak (Sai Vikram). CIC Chandrackanth Kanchibhotla. Bridge shared for 1:50 PM IST call. lastHumanTs 13:48 IST. m30=1, m60=1.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-23T15:03:00+00:00",
-   "cases": {
-    "486557577": {
-     "m60": 4,
-     "m30": 2,
-     "lastHuman": "2026-11-23T15:00:29Z",
-     "status": "Working"
-    },
-    "486543831": {
-     "m60": 5,
-     "m30": 2,
-     "lastHuman": "2026-11-23T14:37:58Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "486018304": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T08:46:18Z",
-     "status": "Working"
-    },
-    "485474802": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-23T14:41:09Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T12:47:10Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T12:43:05Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-23T15:12:57+00:00",
    "cases": {
@@ -939,6 +575,23 @@
      "m30": 0,
      "lastHuman": "2026-11-24T01:41:06Z",
      "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T08:23:09+00:00",
+   "cases": {
+    "486765974": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": null,
+     "status": "Working"
+    },
+    "486751726": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-24T08:18:04Z",
+     "status": "Call/Meeting Scheduled"
     }
    }
   }
