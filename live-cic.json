@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-24T08:44:15+00:00",
+  "generated": "2026-11-24T08:53:05+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 3,
+  "totalCic": 4,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -70,7 +70,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T08:39:05Z",
+   "lastModified": "2026-11-24T08:44:49Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -86,7 +86,7 @@
     "cicJoinedAt": "2026-11-24T08:12:00Z",
     "lastHumanTs": "2026-11-24T08:18:04Z",
     "lastCicTs": "2026-11-24T08:12:00Z",
-    "humanMsgLast30m": 0,
+    "humanMsgLast30m": 1,
     "humanMsgLast60m": 1,
     "humanMsgLast24h": 3,
     "participants": [
@@ -138,7 +138,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T08:41:29Z",
+   "lastModified": "2026-11-24T08:51:42Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -198,50 +198,82 @@
     "summary": "GE Precision Healthcare: Security investigation \u2014 malicious user activity audit. DORA security case 486751623 created. Balu Chennupati new owner (Shubha V). Checkpoint call at 2 PM IST. EMEA CIC being sought. Last human 14:10 IST. m30=3, m60=8.",
     "error": null
    }
+  },
+  {
+   "caseNum": "484691943",
+   "subject": "Recurring Delays in Voice Call Einstein Conversation Insights Generation",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Air India Limited",
+   "owner": "Nagapavan Kumar Mulinti",
+   "manager": "Nikhil",
+   "created": "2026-11-17T09:19:36Z",
+   "sev1Start": "2026-11-20T10:30:38Z",
+   "cicFlag": true,
+   "cicSubstatus": "T&P - Waiting on Bug Fix",
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-24T08:49:26Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 7.21,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CKMFKV67K",
+    "channelName": "sev1-484691943-air-india-limited-sig",
+    "channelCreated": "2026-11-20T10:30:45Z",
+    "cicCommander": "Vin Rai",
+    "cicJoinedAt": "2026-11-23T17:59:17Z",
+    "lastHumanTs": "2026-11-24T01:41:06Z",
+    "lastCicTs": "2026-11-23T23:59:06Z",
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
+    "humanMsgLast24h": 40,
+    "participants": [
+     "Vin Rai",
+     "Alisha Dias",
+     "Nagapavan Kumar Mulinti",
+     "Nikhil Srivastava",
+     "Sanigdha Bhutani",
+     "Ritu Dwivedi",
+     "Poorna Chander Chiliveri",
+     "Sai Vikram Kinnera",
+     "Dima Statz",
+     "Gil Cardenas",
+     "Rachna Singh",
+     "Prateek Sharma"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-24T00:03:11Z",
+    "customerUpdateGiven": true,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": true,
+    "recent": [
+     {
+      "ts": "2026-11-24T01:41:06Z",
+      "author": "Ritu Dwivedi",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T23:59:06Z",
+      "author": "Vin Rai",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-23T22:08:15Z",
+      "author": "Vin Rai",
+      "text": ""
+     }
+    ],
+    "summary": "Air India: ECI delay, legacy ofek platform. Follow-up Eng call 11AM PST Nov 24 (00:30 IST Nov 25). Vin Rai CIC AMER. Quiet since 07:11 IST. OrgCS lastModified updated 14:19 IST. m30=0, m60=0.",
+    "error": null
+   }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T05:53:42+00:00",
-   "cases": {
-    "486557577": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T22:16:17Z",
-     "status": "Need More Information"
-    },
-    "486543831": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:33:13Z",
-     "status": "Working"
-    },
-    "486018304": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T23:26:35Z",
-     "status": "Working"
-    },
-    "485474802": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T20:47:05Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 5,
-     "m30": 0,
-     "lastHuman": "2026-11-24T05:03:58Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:41:06Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T06:11:31+00:00",
    "cases": {
@@ -623,6 +655,35 @@
      "m60": 8,
      "m30": 3,
      "lastHuman": "2026-11-24T08:40:57Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T08:53:05+00:00",
+   "cases": {
+    "486765974": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": null,
+     "status": "Working"
+    },
+    "486751726": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-24T08:18:04Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 8,
+     "m30": 3,
+     "lastHuman": "2026-11-24T08:40:57Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T01:41:06Z",
      "status": "Working"
     }
    }
