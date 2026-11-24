@@ -1,84 +1,12 @@
 {
  "meta": {
-  "generated": "2026-11-24T13:16:03+00:00",
+  "generated": "2026-11-24T13:23:10+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 4,
+  "totalCic": 3,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
-  {
-   "caseNum": "486823926",
-   "subject": "Problemas con permisos CODI/WINB2B",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Telecom Argentina S.A.",
-   "owner": "Aditi Dey",
-   "manager": "Sai Vikram",
-   "created": "2026-11-24T13:08:32Z",
-   "sev1Start": "2026-11-24T13:08:32Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-24T13:14:08Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.06,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CL355MS5V",
-    "channelName": "sev1-486823926-telecom-argentina-sa-sig",
-    "channelCreated": "2026-11-24T13:08:38Z",
-    "cicCommander": "Fernanda Granado",
-    "cicJoinedAt": "2026-11-24T13:13:01Z",
-    "lastHumanTs": "2026-11-24T13:14:52Z",
-    "lastCicTs": "2026-11-24T13:13:59Z",
-    "humanMsgLast30m": 4,
-    "humanMsgLast60m": 4,
-    "humanMsgLast24h": 4,
-    "participants": [
-     "Fernanda Granado",
-     "Esteban Benvenuto",
-     "Sai Vikram Kinnera",
-     "Aditi Dey",
-     "Shubham Srivastava",
-     "Pablo Gargano",
-     "Luciana Zorzi",
-     "Federico Culasso",
-     "Alfredo Gabriel Panciera",
-     "Donempudi Prudhvi",
-     "Balaji Lakshmanan"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-24T13:14:32Z",
-    "customerUpdateGiven": false,
-    "nextStepOrEtaStated": false,
-    "csmPresent": true,
-    "backlineEngaged": false,
-    "recent": [
-     {
-      "ts": "2026-11-24T13:14:52Z",
-      "author": "Esteban Benvenuto",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-24T13:13:59Z",
-      "author": "Fernanda Granado",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-24T13:12:03Z",
-      "author": "Esteban Benvenuto",
-      "text": ""
-     }
-    ],
-    "summary": "Telecom Argentina: Permissions issue \u2014 CODI unable to communicate with WINB2B (integration user perms). New 18:38 IST. Fernanda (EMEA CIC, also on GE). CSM Esteban Benvenuto requesting bridge urgently. Sai Vikram assigning. m30=4, m60=4.",
-    "error": null
-   }
-  },
   {
    "caseNum": "486731196",
    "subject": "Need all the activity done by the user with username = \"_academytest02@uberip.com\"",
@@ -92,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T12:23:52Z",
+   "lastModified": "2026-11-24T13:21:30Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.56,
+   "ageDays": 0.33,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -309,29 +237,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T11:32:15+00:00",
-   "cases": {
-    "486731196": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-24T09:34:29Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T08:06:26Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T07:10:03Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T11:47:33+00:00",
    "cases": {
@@ -571,6 +476,29 @@
      "lastHuman": "2026-11-24T13:14:52Z",
      "status": "Working"
     },
+    "486731196": {
+     "m60": 2,
+     "m30": 1,
+     "lastHuman": "2026-11-24T13:11:53Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-24T12:59:33Z",
+     "status": "Need More Information"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T07:10:03Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T13:23:10+00:00",
+   "cases": {
     "486731196": {
      "m60": 2,
      "m30": 1,
