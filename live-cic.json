@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T15:22:56+00:00",
+  "generated": "2026-11-24T15:36:18+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 4,
@@ -89,12 +89,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T15:09:43Z",
+   "lastModified": "2026-11-24T15:30:32Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.41,
+   "ageDays": 0.42,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -103,11 +103,11 @@
     "channelCreated": "2026-11-24T05:27:22Z",
     "cicCommander": "Fernanda Granado",
     "cicJoinedAt": "2026-11-24T08:53:13Z",
-    "lastHumanTs": "2026-11-24T15:07:20Z",
-    "lastCicTs": "2026-11-24T15:07:20Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 4,
-    "humanMsgLast24h": 52,
+    "lastHumanTs": "2026-11-24T15:29:46Z",
+    "lastCicTs": "2026-11-24T15:29:46Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 5,
+    "humanMsgLast24h": 54,
     "participants": [
      "Poorna Chander Chiliveri",
      "Sindhuja Vanamala",
@@ -136,22 +136,22 @@
     "backlineEngaged": true,
     "recent": [
      {
+      "ts": "2026-11-24T15:29:46Z",
+      "author": "Fernanda Granado",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-24T15:27:44Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     },
+     {
       "ts": "2026-11-24T15:07:20Z",
       "author": "Fernanda Granado",
       "text": ""
-     },
-     {
-      "ts": "2026-11-24T14:34:56Z",
-      "author": "Fernanda Granado",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-24T14:29:27Z",
-      "author": "Balu Chennupati",
-      "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare: VF remoting WAD. Fernanda paged Apex team 20:37 IST. Awaiting Apex response. m30=1, m60=4.",
+    "summary": "GE Precision Healthcare: VF remoting WAD. Apex paged 20:37 IST. Shubha+Fernanda active 20:57-20:59 IST. Active escalation. m30=2, m60=5.",
     "error": null
    }
   },
@@ -307,29 +307,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T13:33:12+00:00",
-   "cases": {
-    "486731196": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-24T13:11:53Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-24T12:59:33Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T07:10:03Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T13:42:53+00:00",
    "cases": {
@@ -627,6 +604,35 @@
      "m60": 4,
      "m30": 1,
      "lastHuman": "2026-11-24T15:07:20Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-24T14:34:06Z",
+     "status": "Need More Information"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T07:10:03Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T15:36:18+00:00",
+   "cases": {
+    "486833470": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T14:00:23Z",
+     "status": "Need More Information"
+    },
+    "486731196": {
+     "m60": 5,
+     "m30": 2,
+     "lastHuman": "2026-11-24T15:29:46Z",
      "status": "Working"
     },
     "484884227": {
