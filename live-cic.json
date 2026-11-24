@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T05:53:42+00:00",
+  "generated": "2026-11-24T06:11:31+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 6,
@@ -331,7 +331,7 @@
     "lastHumanTs": "2026-11-24T05:03:58Z",
     "lastCicTs": "2026-11-24T00:46:30Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 5,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 55,
     "participants": [
      "Jens Geschwandtner",
@@ -450,65 +450,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-23T10:33:43+00:00",
-   "cases": {
-    "486494645": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-23T10:32:17Z",
-     "status": "Working"
-    },
-    "486489495": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-23T10:16:20Z",
-     "status": "Working"
-    },
-    "486487907": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-23T10:09:53Z",
-     "status": "Working"
-    },
-    "486450668": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T08:43:34Z",
-     "status": "Working"
-    },
-    "486448925": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T09:22:03Z",
-     "status": "Need More Information"
-    },
-    "486018304": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T08:46:18Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T08:22:57Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T12:44:09Z",
-     "status": "Working"
-    },
-    "480445853": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-20T16:18:21Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-23T12:51:24+00:00",
    "cases": {
@@ -906,6 +847,47 @@
     },
     "484884227": {
      "m60": 5,
+     "m30": 0,
+     "lastHuman": "2026-11-24T05:03:58Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T01:41:06Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T06:11:31+00:00",
+   "cases": {
+    "486557577": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T22:16:17Z",
+     "status": "Need More Information"
+    },
+    "486543831": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T01:33:13Z",
+     "status": "Working"
+    },
+    "486018304": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T23:26:35Z",
+     "status": "Working"
+    },
+    "485474802": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-23T20:47:05Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-24T05:03:58Z",
      "status": "Working"
