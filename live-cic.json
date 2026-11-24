@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T09:23:20+00:00",
+  "generated": "2026-11-24T09:38:21+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 5,
@@ -20,7 +20,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T09:13:05Z",
+   "lastModified": "2026-11-24T09:23:24Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -70,7 +70,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T08:44:49Z",
+   "lastModified": "2026-11-24T09:26:57Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -138,7 +138,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T09:16:02Z",
+   "lastModified": "2026-11-24T09:34:00Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -155,7 +155,7 @@
     "lastHumanTs": "2026-11-24T08:40:57Z",
     "lastCicTs": "2026-11-24T07:07:18Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 2,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 20,
     "participants": [
      "Poorna Chander Chiliveri",
@@ -205,14 +205,14 @@
    "status": "Working",
    "subStatus": "In Progress",
    "account": "Pacific Gas & Electric Company",
-   "owner": "Prudhvi Donempudi",
+   "owner": "Pavan Kumar Boya",
    "manager": "Rohit",
    "created": "2026-11-18T01:24:10Z",
    "sev1Start": "2026-11-18T01:24:10Z",
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T09:20:10Z",
+   "lastModified": "2026-11-24T09:28:34Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
@@ -270,7 +270,7 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Dashboard: 6-day case. IsEscalated=true. Owner now Prudhvi Donempudi (Rohit). Maninder Singh Mistry APAC CIC. Customer load test on LA1, rollback planned. Channel quiet since 10:33 IST Nov 24. m30=0, m60=0.",
+    "summary": "PG&E Dashboard: 6-day case. IsEscalated=true. Owner now Pavan Kumar Boya (Rohit). Maninder Singh Mistry APAC CIC. Customer load test on LA1, rollback planned. Channel quiet since 10:33 IST Nov 24. m30=0, m60=0.",
     "error": null
    }
   },
@@ -349,47 +349,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T06:32:14+00:00",
-   "cases": {
-    "486557577": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T22:16:17Z",
-     "status": "Need More Information"
-    },
-    "486543831": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:33:13Z",
-     "status": "Working"
-    },
-    "486018304": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T23:26:35Z",
-     "status": "Working"
-    },
-    "485474802": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T20:47:05Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T05:03:58Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:41:06Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T06:42:16+00:00",
    "cases": {
@@ -727,6 +686,41 @@
     },
     "486731196": {
      "m60": 2,
+     "m30": 0,
+     "lastHuman": "2026-11-24T08:40:57Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T05:03:58Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T01:41:06Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T09:38:21+00:00",
+   "cases": {
+    "486765974": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": null,
+     "status": "Need More Information"
+    },
+    "486751726": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T08:18:04Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-24T08:40:57Z",
      "status": "Working"
