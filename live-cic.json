@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T14:03:22+00:00",
+  "generated": "2026-11-24T14:14:26+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 4,
@@ -103,11 +103,11 @@
     "channelCreated": "2026-11-24T05:27:22Z",
     "cicCommander": "Fernanda Granado",
     "cicJoinedAt": "2026-11-24T08:53:13Z",
-    "lastHumanTs": "2026-11-24T13:46:59Z",
+    "lastHumanTs": "2026-11-24T14:07:48Z",
     "lastCicTs": "2026-11-24T12:57:45Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 1,
-    "humanMsgLast24h": 45,
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 3,
+    "humanMsgLast24h": 47,
     "participants": [
      "Poorna Chander Chiliveri",
      "Sindhuja Vanamala",
@@ -125,15 +125,21 @@
      "Cheryl Troxel",
      "Arvind Kumar Attri",
      "Govind Singh",
-     "Riya Rathore"
+     "Riya Rathore",
+     "Sri Harshavardhan Chakravarthula"
     ],
     "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-24T09:01:50Z",
+    "lastBridgeTs": "2026-11-24T14:07:48Z",
     "customerUpdateGiven": true,
     "nextStepOrEtaStated": true,
     "csmPresent": true,
     "backlineEngaged": true,
     "recent": [
+     {
+      "ts": "2026-11-24T14:07:48Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     },
      {
       "ts": "2026-11-24T13:46:59Z",
       "author": "Balu Chennupati",
@@ -143,14 +149,9 @@
       "ts": "2026-11-24T13:11:53Z",
       "author": "Balu Chennupati",
       "text": ""
-     },
-     {
-      "ts": "2026-11-24T12:57:45Z",
-      "author": "Fernanda Granado",
-      "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare: VF remoting WAD. ECS paged. Fernanda posted CIC final post 18:27 IST but Balu still active \u2014 reproducing in customer sandbox (18:41 IST), new message 19:16 IST. Case ongoing. m30=1, m60=3.",
+    "summary": "GE Precision Healthcare: VF remoting WAD. Balu reproducing in sandbox. Internal bridge called at 19:37 IST \u2014 customer checkpoint in 25min with no updates yet. Active. m30=2, m60=3.",
     "error": null
    }
   },
@@ -184,7 +185,7 @@
     "lastHumanTs": "2026-11-24T12:59:33Z",
     "lastCicTs": "2026-11-24T12:59:33Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 1,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 21,
     "participants": [
      "Jens Geschwandtner",
@@ -226,7 +227,7 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Dashboard: 6d. EMEA CIC Jens Geschwandtner. Load test on LA1 no improvement, rollback planned. Rushikesh awaiting customer results. Jens active at 18:29 IST. m30=1, m60=1.",
+    "summary": "PG&E Dashboard: 6d. EMEA CIC Jens Geschwandtner. Load test on LA1 no improvement, rollback planned. Rushikesh awaiting customer results. Last activity 18:29 IST. Quiet. m30=0, m60=0.",
     "error": null
    }
   },
@@ -306,29 +307,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T12:29:05+00:00",
-   "cases": {
-    "486731196": {
-     "m60": 4,
-     "m30": 1,
-     "lastHuman": "2026-11-24T12:17:10Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T08:06:26Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T07:10:03Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T12:32:44+00:00",
    "cases": {
@@ -588,6 +566,35 @@
     },
     "484884227": {
      "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-24T12:59:33Z",
+     "status": "Need More Information"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T07:10:03Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T14:14:26+00:00",
+   "cases": {
+    "486833470": {
+     "m60": 4,
+     "m30": 4,
+     "lastHuman": "2026-11-24T14:00:23Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 3,
+     "m30": 2,
+     "lastHuman": "2026-11-24T14:07:48Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-24T12:59:33Z",
      "status": "Need More Information"
