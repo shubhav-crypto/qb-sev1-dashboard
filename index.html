@@ -169,6 +169,9 @@
   .cic-bars div{flex:1;background:var(--accent);border-radius:2px 2px 0 0;min-height:2px;opacity:.85}
   .cic-bars div.zero{background:var(--border);opacity:1}
   .cic-sum{font-size:12px;line-height:1.5;margin:8px 0}
+  .gho-btn{display:inline-flex;align-items:center;gap:6px;background:#0f172a;color:#fff;border:none;border-radius:7px;padding:6px 13px;font-size:12px;font-weight:600;cursor:pointer;letter-spacing:.01em;margin-left:auto;transition:background .15s;}
+  .gho-btn:hover{background:#1e3a5f;}
+  .gho-btn svg{flex-shrink:0}
 </style>
 </head>
 <body>
@@ -394,6 +397,10 @@
         <h3>🚨 CIC live monitor</h3>
         <span class="cic-pulse" id="cicPulse"><i></i><span id="cicPulseTxt">connecting…</span></span>
         <span class="lv-status" id="cicRules"></span>
+        <button class="gho-btn" onclick="downloadGho()" title="Download Geo Handover document for the next shift manager">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 1v9M4.5 6.5 8 10l3.5-3.5M2 12.5h12" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          GHO Doc
+        </button>
       </div>
       <div class="cic-grid" id="cicGrid"></div>
     </div>
@@ -1064,6 +1071,125 @@ function renderCic(){
     grid.appendChild(card);
   });
 }
+// ── GEO HANDOVER DOCUMENT ────────────────────────────────────────────────────
+function ghoNextShift(){
+  // Handover times in IST (UTC+5:30): APAC→EMEA 13:30, EMEA→AMER 20:30, AMER→APAC 05:30
+  const now=new Date();
+  const istOff=5.5*60; // minutes
+  const utcMin=now.getUTCHours()*60+now.getUTCMinutes();
+  const istMin=(utcMin+istOff)%(24*60);
+  const shifts=[
+    {from:'APAC',to:'EMEA',istMin:13*60+30},
+    {from:'EMEA',to:'AMER',istMin:20*60+30},
+    {from:'AMER',to:'APAC',istMin:5*60+30},
+  ];
+  // Find the next upcoming shift (or the first one after midnight)
+  let next=shifts.find(function(s){return s.istMin>istMin;});
+  if(!next)next=shifts[0]; // past all today → first tomorrow
+  return next;
+}
+function ghoFmtDate(){
+  const now=new Date();
+  return now.toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric',timeZone:'Asia/Kolkata'});
+}
+function ghoFmtTime(isoTs){
+  if(!isoTs)return '—';
+  return new Date(isoTs).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kolkata'})+' IST';
+}
+function ghoAgeStr(isoCreated,isoSev1){
+  const ref=isoSev1||isoCreated;if(!ref)return '';
+  const h=(Date.now()-new Date(ref).getTime())/3600000;
+  if(h<24)return Math.round(h)+'h';
+  return (h/24).toFixed(1)+'d';
+}
+function downloadGho(){
+  if(!CICDATA||!CICDATA.cases.length){alert('No CIC data loaded yet — wait for the monitor to connect.');return;}
+  const shift=ghoNextShift();
+  const date=ghoFmtDate();
+  const gen=new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kolkata'})+' IST, '+date;
+  const cases=CICDATA.cases;
+
+  let caseSections='';
+  cases.forEach(function(c,i){
+    const s=c.slack||{};
+    const e=cicEval(c);
+    const health={crit:'🔴 Needs Action',warn:'🟡 Watch',ok:'🟢 On Track'}[e.h]||'';
+    const age=ghoAgeStr(c.created,c.sev1Start);
+    const caseUrl='https://orgcs.lightning.force.com/'+c.caseNum;
+    const slackUrl=s.channelId?'https://salesforce-internal.slack.com/archives/'+s.channelId:'';
+    const flags=e.fl.map(function(f){return '<li style="color:'+(f.sev==='crit'?'#dc2626':'#d97706')+'">'+f.k+'</li>';}).join('');
+    const summary=s.summary||'No summary captured yet.';
+    // Build a structured current-status / next-steps section from the summary
+    // Split summary sentences into "current" (what has happened) and "next" (what's upcoming)
+    const sumSentences=(summary||'').split(/(?<=\.)\s+/);
+    const nextKeywords=/next|await|waiting|due|expected|pending|check|follow|scheduled|update due|plan/i;
+    const curSents=sumSentences.filter(function(s){return !nextKeywords.test(s);});
+    const nxSents=sumSentences.filter(function(s){return nextKeywords.test(s);});
+    const curHtml=curSents.length?curSents.map(function(s){return '<li>'+s+'</li>';}).join(''):'<li>'+summary+'</li>';
+    const nxHtml=nxSents.length?nxSents.map(function(s){return '<li>'+s+'</li>';}).join(''):'<li>Refer to channel for latest next steps.</li>';
+
+    caseSections+=`
+    <div style="margin-bottom:28px;border:1px solid #e2e8f0;border-radius:10px;overflow:hidden;">
+      <div style="background:#f8fafc;border-bottom:1px solid #e2e8f0;padding:12px 18px;display:flex;align-items:center;gap:10px;">
+        <span style="font-size:15px;font-weight:700;">${i+1}) ${c.account}</span>
+        <span style="font-size:12px;font-weight:600;padding:2px 9px;border-radius:5px;background:${e.h==='crit'?'rgba(220,38,38,.1)':e.h==='warn'?'rgba(217,119,6,.1)':'rgba(22,163,74,.1)'};color:${e.h==='crit'?'#dc2626':e.h==='warn'?'#d97706':'#16a34a'}">${health}</span>
+        <span style="margin-left:auto;font-size:12px;color:#64748b">Sev1 age: ${age}</span>
+      </div>
+      <div style="padding:14px 18px;">
+        <table style="font-size:13px;border-collapse:collapse;width:100%;margin-bottom:12px">
+          <tr><td style="color:#64748b;padding:2px 10px 2px 0;white-space:nowrap;width:110px">Case</td><td><strong>${c.caseNum}</strong> — ${c.owner} (${c.manager})</td></tr>
+          <tr><td style="color:#64748b;padding:2px 10px 2px 0">Subject</td><td>${c.subject}</td></tr>
+          <tr><td style="color:#64748b;padding:2px 10px 2px 0">Status</td><td>${c.status}${c.subStatus?' · '+c.subStatus:''}</td></tr>
+          ${c.cicSubstatus?'<tr><td style="color:#64748b;padding:2px 10px 2px 0">CIC Sub-status</td><td>'+c.cicSubstatus+'</td></tr>':''}
+          <tr><td style="color:#64748b;padding:2px 10px 2px 0">CIC Commander</td><td>${s.cicCommander||'Not assigned'}</td></tr>
+          <tr><td style="color:#64748b;padding:2px 10px 2px 0">Slack</td><td>${slackUrl?'#'+s.channelName:'No channel found'}</td></tr>
+          <tr><td style="color:#64748b;padding:2px 10px 2px 0">Last Slack activity</td><td>${ghoFmtTime(s.lastHumanTs)} · ${s.humanMsgLast60m??'?'} msgs/hr</td></tr>
+          <tr><td style="color:#64748b;padding:2px 10px 2px 0">Bridge</td><td>${s.bridgeMentioned?'Yes':'Not mentioned'} · CSM: ${s.csmPresent?'Yes':'No'} · Backline: ${s.backlineEngaged?'Yes':'No'}</td></tr>
+        </table>
+        ${flags?'<div style="margin-bottom:12px"><ul style="margin:0;padding-left:18px;font-size:12px">'+flags+'</ul></div>':''}
+        <div style="background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:12px 14px;margin-bottom:10px">
+          <div style="font-size:12px;font-weight:700;color:#92400e;margin-bottom:6px">Current Status — Stakeholder</div>
+          <ul style="margin:0;padding-left:18px;font-size:13px;line-height:1.7">${curHtml}</ul>
+        </div>
+        <div style="background:#f0fdf4;border:1px solid #bbf7d0;border-radius:8px;padding:12px 14px">
+          <div style="font-size:12px;font-weight:700;color:#166534;margin-bottom:6px">🔄 Next Steps — Stakeholder</div>
+          <ul style="margin:0;padding-left:18px;font-size:13px;line-height:1.7">${nxHtml}</ul>
+        </div>
+      </div>
+    </div>`;
+  });
+
+  const html=`<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>GHO ${shift.from} to ${shift.to} — ${date}</title>
+<style>
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#fff;color:#1e293b;max-width:860px;margin:0 auto;padding:32px 24px;}
+  h1{font-size:22px;font-weight:800;margin-bottom:2px}
+  .meta{font-size:13px;color:#64748b;margin-bottom:6px}
+  .divider{border:none;border-top:2px solid #e2e8f0;margin:20px 0}
+  .footer{font-size:11px;color:#94a3b8;margin-top:32px;text-align:center}
+</style>
+</head><body>
+<h1>${shift.from} to ${shift.to} — 📅 ${date}</h1>
+<div class="meta">Generated: ${gen} · ${cases.length} CIC-engaged Sev1${cases.length!==1?'s':''} · QB Sev1 Work Assurance Dashboard</div>
+<hr class="divider">
+<div style="background:#fef2f2;border:1px solid #fecaca;border-radius:8px;padding:10px 14px;margin-bottom:20px;font-size:13px">
+  <strong>⚡ Handover Note:</strong> Hot cases listed below require immediate attention by the incoming ${shift.to} shift manager. Please review CIC commander assignments and ensure continuity.
+</div>
+${cases.length===0?'<p style="color:#64748b">No CIC-engaged Sev1 cases at time of handover.</p>':caseSections}
+<hr class="divider">
+<div class="footer">Auto-generated from live-cic.json at ${gen} · QB Sev1 Work Assurance Dashboard<br>Handover times: APAC→EMEA 13:30 IST · EMEA→AMER 20:30 IST · AMER→APAC 05:30 IST</div>
+</body></html>`;
+
+  const blob=new Blob([html],{type:'text/html'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  const dateSlug=new Date().toISOString().slice(0,10);
+  a.download='GHO-'+shift.from+'-to-'+shift.to+'-'+dateSlug+'.html';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
 setInterval(loadCic,CIC.POLL_MS);
 setInterval(function(){if(CICDATA)renderCic();},30*1000);
 
