@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T09:03:01+00:00",
+  "generated": "2026-11-24T09:13:13+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 5,
@@ -13,14 +13,14 @@
    "status": "New",
    "subStatus": "New",
    "account": "TDC Brands",
-   "owner": "Prudhvi Donempudi",
+   "owner": "Ajay Kumar Boddu",
    "manager": "Rohit",
    "created": "2026-11-24T09:00:24Z",
    "sev1Start": "2026-11-24T09:00:24Z",
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T09:01:18Z",
+   "lastModified": "2026-11-24T09:10:04Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -60,8 +60,8 @@
   {
    "caseNum": "486765974",
    "subject": "Outbound Email Returns Undeliverable Message",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
    "account": "Safeguard World International Limited",
    "owner": "Shubham Srivastava",
    "manager": "Jyothirmayee",
@@ -70,7 +70,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T08:54:38Z",
+   "lastModified": "2026-11-24T09:08:11Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -136,7 +136,7 @@
     "cicJoinedAt": "2026-11-24T08:12:00Z",
     "lastHumanTs": "2026-11-24T08:18:04Z",
     "lastCicTs": "2026-11-24T08:12:00Z",
-    "humanMsgLast30m": 1,
+    "humanMsgLast30m": 0,
     "humanMsgLast60m": 1,
     "humanMsgLast24h": 3,
     "participants": [
@@ -188,7 +188,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T08:59:20Z",
+   "lastModified": "2026-11-24T09:06:28Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -204,8 +204,8 @@
     "cicJoinedAt": "2026-11-24T07:07:18Z",
     "lastHumanTs": "2026-11-24T08:40:57Z",
     "lastCicTs": "2026-11-24T07:07:18Z",
-    "humanMsgLast30m": 3,
-    "humanMsgLast60m": 8,
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 5,
     "humanMsgLast24h": 20,
     "participants": [
      "Poorna Chander Chiliveri",
@@ -324,47 +324,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T06:12:24+00:00",
-   "cases": {
-    "486557577": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T22:16:17Z",
-     "status": "Need More Information"
-    },
-    "486543831": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:33:13Z",
-     "status": "Working"
-    },
-    "486018304": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T23:26:35Z",
-     "status": "Working"
-    },
-    "485474802": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T20:47:05Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T05:03:58Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:41:06Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T06:22:18+00:00",
    "cases": {
@@ -721,6 +680,41 @@
     "486731196": {
      "m60": 8,
      "m30": 3,
+     "lastHuman": "2026-11-24T08:40:57Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T01:41:06Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T09:13:13+00:00",
+   "cases": {
+    "486773895": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": null,
+     "status": "New"
+    },
+    "486765974": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": null,
+     "status": "Need More Information"
+    },
+    "486751726": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-24T08:18:04Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 5,
+     "m30": 2,
      "lastHuman": "2026-11-24T08:40:57Z",
      "status": "Working"
     },
