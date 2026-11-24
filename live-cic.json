@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T14:52:59+00:00",
+  "generated": "2026-11-24T15:03:00+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 4,
@@ -20,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T14:36:00Z",
+   "lastModified": "2026-11-24T15:02:01Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.06,
+   "ageDays": 0.07,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -105,8 +105,8 @@
     "cicJoinedAt": "2026-11-24T08:53:13Z",
     "lastHumanTs": "2026-11-24T14:34:56Z",
     "lastCicTs": "2026-11-24T14:34:56Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 3,
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 2,
     "humanMsgLast24h": 49,
     "participants": [
      "Poorna Chander Chiliveri",
@@ -151,7 +151,7 @@
       "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare: VF remoting WAD. Internal bridge + customer checkpoint underway. Fernanda active 20:04 IST, Balu 19:59 IST. Active. m30=2, m60=3.",
+    "summary": "GE Precision Healthcare: VF remoting WAD. Internal bridge + customer checkpoint underway. Last activity Fernanda 20:04 IST. m30=1, m60=2.",
     "error": null
    }
   },
@@ -168,12 +168,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T14:43:11Z",
+   "lastModified": "2026-11-24T14:52:10Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 6.48,
+   "ageDays": 6.49,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -307,35 +307,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T13:16:03+00:00",
-   "cases": {
-    "486823926": {
-     "m60": 4,
-     "m30": 4,
-     "lastHuman": "2026-11-24T13:14:52Z",
-     "status": "Working"
-    },
-    "486731196": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-24T13:11:53Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-24T12:59:33Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T07:10:03Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T13:23:10+00:00",
    "cases": {
@@ -614,6 +585,35 @@
     "486731196": {
      "m60": 3,
      "m30": 2,
+     "lastHuman": "2026-11-24T14:34:56Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-24T14:34:06Z",
+     "status": "Need More Information"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T07:10:03Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T15:03:00+00:00",
+   "cases": {
+    "486833470": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T14:00:23Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 2,
+     "m30": 1,
      "lastHuman": "2026-11-24T14:34:56Z",
      "status": "Working"
     },
