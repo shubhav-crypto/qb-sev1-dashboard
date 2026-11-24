@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T16:11:11+00:00",
+  "generated": "2026-11-24T16:13:19+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 4,
@@ -105,7 +105,7 @@
     "cicJoinedAt": "2026-11-24T08:53:13Z",
     "lastHumanTs": "2026-11-24T16:09:17Z",
     "lastCicTs": "2026-11-24T15:38:10Z",
-    "humanMsgLast30m": 2,
+    "humanMsgLast30m": 1,
     "humanMsgLast60m": 4,
     "humanMsgLast24h": 56,
     "participants": [
@@ -168,12 +168,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T16:09:24Z",
+   "lastModified": "2026-11-24T16:11:42Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 6.56,
+   "ageDays": 6.57,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -307,35 +307,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T14:14:26+00:00",
-   "cases": {
-    "486833470": {
-     "m60": 4,
-     "m30": 4,
-     "lastHuman": "2026-11-24T14:00:23Z",
-     "status": "Working"
-    },
-    "486731196": {
-     "m60": 3,
-     "m30": 2,
-     "lastHuman": "2026-11-24T14:07:48Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T12:59:33Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T07:10:03Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T14:23:16+00:00",
    "cases": {
@@ -638,6 +609,35 @@
     "486731196": {
      "m60": 4,
      "m30": 2,
+     "lastHuman": "2026-11-24T16:09:17Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 3,
+     "m30": 2,
+     "lastHuman": "2026-11-24T15:30:26Z",
+     "status": "Need More Information"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T12:56:13Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T16:13:19+00:00",
+   "cases": {
+    "486833470": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T14:00:23Z",
+     "status": "Need More Information"
+    },
+    "486731196": {
+     "m60": 4,
+     "m30": 1,
      "lastHuman": "2026-11-24T16:09:17Z",
      "status": "Working"
     },
