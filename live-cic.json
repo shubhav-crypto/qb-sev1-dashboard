@@ -1,12 +1,81 @@
 {
  "meta": {
-  "generated": "2026-11-24T13:42:53+00:00",
+  "generated": "2026-11-24T13:53:44+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 3,
+  "totalCic": 4,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "486538266",
+   "subject": "SF Support for UK Go-Live",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Honeywell Building Technologies - GDM NEX",
+   "owner": "Shubham Srivastava",
+   "manager": "Sai Vikram",
+   "created": "2026-11-23T13:24:46Z",
+   "sev1Start": "2026-11-23T13:24:46Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-24T13:50:45Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 1.26,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CLDGHPX1T",
+    "channelName": "sev1-486538266-honeywell-building-technologies-gdm-nex-sig",
+    "channelCreated": "2026-11-24T13:41:36Z",
+    "cicCommander": "Sudha Rayaprolu",
+    "cicJoinedAt": "2026-11-24T13:42:38Z",
+    "lastHumanTs": "2026-11-24T13:51:05Z",
+    "lastCicTs": "2026-11-24T13:50:54Z",
+    "humanMsgLast30m": 3,
+    "humanMsgLast60m": 3,
+    "humanMsgLast24h": 3,
+    "participants": [
+     "Sudha Rayaprolu",
+     "Sai Vikram Kinnera",
+     "Shubham Srivastava",
+     "Vibhu Vyas",
+     "Kristi Nomm",
+     "Ravi Sankar Kota",
+     "Barbie Hunley",
+     "Balaji Lakshmanan"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": false,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-24T13:51:05Z",
+      "author": "Sai Vikram Kinnera",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-24T13:50:54Z",
+      "author": "Sudha Rayaprolu",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-24T13:50:30Z",
+      "author": "Shubham Srivastava",
+      "text": ""
+     }
+    ],
+    "summary": "Honeywell Building Technologies: UK Go-Live SF support, case re-escalated to Sev1 today. Sudha Rayaprolu (CIC-ET) assigned. Sai Vikram assigning Shubham Srivastava. No bridge yet, awaiting summary from owner. m30=3, m60=3.",
+    "error": null
+   }
+  },
   {
    "caseNum": "486731196",
    "subject": "Need all the activity done by the user with username = \"_academytest02@uberip.com\"",
@@ -34,11 +103,11 @@
     "channelCreated": "2026-11-24T05:27:22Z",
     "cicCommander": "Fernanda Granado",
     "cicJoinedAt": "2026-11-24T08:53:13Z",
-    "lastHumanTs": "2026-11-24T13:11:53Z",
+    "lastHumanTs": "2026-11-24T13:46:59Z",
     "lastCicTs": "2026-11-24T12:57:45Z",
     "humanMsgLast30m": 1,
-    "humanMsgLast60m": 2,
-    "humanMsgLast24h": 44,
+    "humanMsgLast60m": 3,
+    "humanMsgLast24h": 45,
     "participants": [
      "Poorna Chander Chiliveri",
      "Sindhuja Vanamala",
@@ -66,6 +135,11 @@
     "backlineEngaged": true,
     "recent": [
      {
+      "ts": "2026-11-24T13:46:59Z",
+      "author": "Balu Chennupati",
+      "text": ""
+     },
+     {
       "ts": "2026-11-24T13:11:53Z",
       "author": "Balu Chennupati",
       "text": ""
@@ -74,14 +148,9 @@
       "ts": "2026-11-24T12:57:45Z",
       "author": "Fernanda Granado",
       "text": ""
-     },
-     {
-      "ts": "2026-11-24T12:17:10Z",
-      "author": "Fernanda Granado",
-      "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare: VF remoting WAD. ECS paged. Fernanda posted CIC final post 18:27 IST but Balu still reproducing in customer sandbox at 18:41 IST \u2014 case still live. m30=1, m60=2.",
+    "summary": "GE Precision Healthcare: VF remoting WAD. ECS paged. Fernanda posted CIC final post 18:27 IST but Balu still active \u2014 reproducing in customer sandbox (18:41 IST), new message 19:16 IST. Case ongoing. m30=1, m60=3.",
     "error": null
    }
   },
@@ -98,7 +167,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T13:36:16Z",
+   "lastModified": "2026-11-24T13:51:25Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -237,29 +306,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T12:12:22+00:00",
-   "cases": {
-    "486731196": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-24T09:34:29Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T08:06:26Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T07:10:03Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T12:22:16+00:00",
    "cases": {
@@ -503,6 +549,35 @@
      "m60": 2,
      "m30": 1,
      "lastHuman": "2026-11-24T13:11:53Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-24T12:59:33Z",
+     "status": "Need More Information"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T07:10:03Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T13:53:44+00:00",
+   "cases": {
+    "486538266": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-24T13:51:05Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 3,
+     "m30": 1,
+     "lastHuman": "2026-11-24T13:46:59Z",
      "status": "Working"
     },
     "484884227": {
