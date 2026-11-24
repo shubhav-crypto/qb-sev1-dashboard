@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-24T09:38:21+00:00",
+  "generated": "2026-11-24T09:43:59+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 5,
+  "totalCic": 6,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -346,50 +346,77 @@
     "summary": "Air India: ECI delay, legacy ofek platform. Follow-up Eng call 11AM PST Nov 24 (00:30 IST Nov 25). Vin Rai CIC AMER. Quiet since 07:11 IST. OrgCS lastModified updated 14:51 IST. m30=0, m60=0.",
     "error": null
    }
+  },
+  {
+   "caseNum": "484963471",
+   "subject": "Appointment Booking Slow and Failing - 30% Error Rate",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Bank of America, N.A.",
+   "owner": "Baji Shaik",
+   "manager": null,
+   "created": "2026-11-18T08:01:02Z",
+   "sev1Start": "2026-11-18T08:01:02Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-24T09:38:36Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 6.07,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CLA0XFX19",
+    "channelName": "sev1-484963471-bank-of-america-na-sig",
+    "channelCreated": "2026-11-24T08:36:37Z",
+    "cicCommander": "Gianlucantonio Mastrogiacomo",
+    "cicJoinedAt": "2026-11-24T08:37:39Z",
+    "lastHumanTs": "2026-11-24T09:42:16Z",
+    "lastCicTs": "2026-11-24T08:37:39Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 3,
+    "participants": [
+     "Gianlucantonio Mastrogiacomo",
+     "Shantanu Mishra",
+     "Baji Shaik",
+     "Sai Vikram Kinnera",
+     "Alisha Dias",
+     "Balaji Lakshmanan",
+     "Ajay Gangavarapu"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": true,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-24T09:42:16Z",
+      "author": "Sai Vikram Kinnera",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-24T09:25:32Z",
+      "author": "Shantanu Mishra",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-24T08:52:33Z",
+      "author": "Gianlucantonio Mastrogiacomo",
+      "text": ""
+     }
+    ],
+    "summary": "BofA: Appointment booking 30% failure rate, slow API responses. Sev1 since Nov 18. CIC EMEA Gianlucantonio. Owner Baji Shaik (null manager). Case being reviewed for SFS team handoff. lastHumanTs 15:12 IST. m30=1, m60=1.",
+    "error": null
+   }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T06:42:16+00:00",
-   "cases": {
-    "486557577": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T22:16:17Z",
-     "status": "Need More Information"
-    },
-    "486543831": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:33:13Z",
-     "status": "Working"
-    },
-    "486018304": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T23:26:35Z",
-     "status": "Working"
-    },
-    "485474802": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T20:47:05Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T05:03:58Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:41:06Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T08:05:17+00:00",
    "cases": {
@@ -735,6 +762,47 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-24T01:41:06Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T09:43:59+00:00",
+   "cases": {
+    "486765974": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": null,
+     "status": "Need More Information"
+    },
+    "486751726": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T08:18:04Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T08:40:57Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T05:03:58Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T01:41:06Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-24T09:42:16Z",
      "status": "Working"
     }
    }
