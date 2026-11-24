@@ -1,62 +1,12 @@
 {
  "meta": {
-  "generated": "2026-11-24T09:13:13+00:00",
+  "generated": "2026-11-24T09:23:20+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 5,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
-  {
-   "caseNum": "486773895",
-   "subject": "Need to Remove the Phishing Resistant MFA on my Staging Sandbox",
-   "status": "New",
-   "subStatus": "New",
-   "account": "TDC Brands",
-   "owner": "Ajay Kumar Boddu",
-   "manager": "Rohit",
-   "created": "2026-11-24T09:00:24Z",
-   "sev1Start": "2026-11-24T09:00:24Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-24T09:10:04Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.02,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CL12NL3JT",
-    "channelName": "sev1-486773895-tdc-brands-sig",
-    "channelCreated": "2026-11-24T09:00:30Z",
-    "cicCommander": "Bharath Reddy Chitreddy",
-    "cicJoinedAt": "2026-11-24T09:01:19Z",
-    "lastHumanTs": null,
-    "lastCicTs": "2026-11-24T09:01:19Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 0,
-    "participants": [
-     "Bharath Reddy Chitreddy",
-     "Donempudi Prudhvi",
-     "Charlotte Kristina Brix",
-     "John Bruun de Neergaard",
-     "Balaji Lakshmanan"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": false,
-    "nextStepOrEtaStated": false,
-    "csmPresent": true,
-    "backlineEngaged": false,
-    "recent": [],
-    "summary": "TDC Brands: MFA phishing-resistant removal on staging sandbox. Brand new 14:30 IST. CIC EMEA Bharath Reddy Chitreddy. No human conversation yet. m30=0, m60=0.",
-    "error": null
-   }
-  },
   {
    "caseNum": "486765974",
    "subject": "Outbound Email Returns Undeliverable Message",
@@ -70,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T09:08:11Z",
+   "lastModified": "2026-11-24T09:13:05Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.25,
+   "ageDays": 0.5,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -137,7 +87,7 @@
     "lastHumanTs": "2026-11-24T08:18:04Z",
     "lastCicTs": "2026-11-24T08:12:00Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 1,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 3,
     "participants": [
      "Chandrackanth Kanchibhotla",
@@ -188,7 +138,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T09:06:28Z",
+   "lastModified": "2026-11-24T09:16:02Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -204,8 +154,8 @@
     "cicJoinedAt": "2026-11-24T07:07:18Z",
     "lastHumanTs": "2026-11-24T08:40:57Z",
     "lastCicTs": "2026-11-24T07:07:18Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 5,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 2,
     "humanMsgLast24h": 20,
     "participants": [
      "Poorna Chander Chiliveri",
@@ -250,6 +200,81 @@
    }
   },
   {
+   "caseNum": "484884227",
+   "subject": "Dashboard Latency occurred in Production and UAT",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Pacific Gas & Electric Company",
+   "owner": "Prudhvi Donempudi",
+   "manager": "Rohit",
+   "created": "2026-11-18T01:24:10Z",
+   "sev1Start": "2026-11-18T01:24:10Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-24T09:20:10Z",
+   "activeSwarm": true,
+   "isEscalated": true,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 6.56,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CJH7C8E8K",
+    "channelName": "sev1-484884227-pacific-gas--electric-company-sig",
+    "channelCreated": "2026-11-18T01:24:10Z",
+    "cicCommander": "Maninder Singh Mistry",
+    "cicJoinedAt": "2026-11-24T00:46:30Z",
+    "lastHumanTs": "2026-11-24T05:03:58Z",
+    "lastCicTs": "2026-11-24T00:46:30Z",
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
+    "humanMsgLast24h": 55,
+    "participants": [
+     "Jens Geschwandtner",
+     "Madhurima Juyal",
+     "Vin Rai",
+     "Maninder Singh Mistry",
+     "Pavan Kumar Boya",
+     "Rahul Raj Varla",
+     "Rushikesh Satpute",
+     "Prudhvi Donempudi",
+     "Himanshu Sharma",
+     "Aman Maheshwari",
+     "Divya Sharma",
+     "Mirza Ameer Ali Baig",
+     "Cara Cephus",
+     "Archita Srivastava"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-24T04:41:38Z",
+    "customerUpdateGiven": true,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": true,
+    "recent": [
+     {
+      "ts": "2026-11-24T05:03:58Z",
+      "author": "Prudhvi Donempudi",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-24T05:01:45Z",
+      "author": "Maninder Singh Mistry",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-24T04:54:53Z",
+      "author": "Vin Rai",
+      "text": ""
+     }
+    ],
+    "summary": "PG&E Dashboard: 6-day case. IsEscalated=true. Owner now Prudhvi Donempudi (Rohit). Maninder Singh Mistry APAC CIC. Customer load test on LA1, rollback planned. Channel quiet since 10:33 IST Nov 24. m30=0, m60=0.",
+    "error": null
+   }
+  },
+  {
    "caseNum": "484691943",
    "subject": "Recurring Delays in Voice Call Einstein Conversation Insights Generation",
    "status": "Working",
@@ -262,12 +287,12 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting on Bug Fix",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T08:58:20Z",
+   "lastModified": "2026-11-24T09:21:50Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 7.21,
+   "ageDays": 7.23,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -318,53 +343,12 @@
       "text": ""
      }
     ],
-    "summary": "Air India: ECI delay, legacy ofek platform. Follow-up Eng call 11AM PST Nov 24 (00:30 IST Nov 25). Vin Rai CIC AMER. Quiet since 07:11 IST. OrgCS lastModified updated 14:19 IST. m30=0, m60=0.",
+    "summary": "Air India: ECI delay, legacy ofek platform. Follow-up Eng call 11AM PST Nov 24 (00:30 IST Nov 25). Vin Rai CIC AMER. Quiet since 07:11 IST. OrgCS lastModified updated 14:51 IST. m30=0, m60=0.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T06:22:18+00:00",
-   "cases": {
-    "486557577": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T22:16:17Z",
-     "status": "Need More Information"
-    },
-    "486543831": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:33:13Z",
-     "status": "Working"
-    },
-    "486018304": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T23:26:35Z",
-     "status": "Working"
-    },
-    "485474802": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-23T20:47:05Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T05:03:58Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T01:41:06Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T06:32:14+00:00",
    "cases": {
@@ -716,6 +700,41 @@
      "m60": 5,
      "m30": 2,
      "lastHuman": "2026-11-24T08:40:57Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T01:41:06Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T09:23:20+00:00",
+   "cases": {
+    "486765974": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": null,
+     "status": "Need More Information"
+    },
+    "486751726": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T08:18:04Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 2,
+     "m30": 0,
+     "lastHuman": "2026-11-24T08:40:57Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T05:03:58Z",
      "status": "Working"
     },
     "484691943": {
