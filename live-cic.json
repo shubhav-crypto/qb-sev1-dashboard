@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-24T13:53:44+00:00",
+  "generated": "2026-11-24T14:03:22+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 4,
@@ -8,46 +8,46 @@
  },
  "cases": [
   {
-   "caseNum": "486538266",
-   "subject": "SF Support for UK Go-Live",
+   "caseNum": "486833470",
+   "subject": "Request a Temporary Salesforce Daily API Request Limit Increase for Emergencies",
    "status": "Working",
    "subStatus": "In Progress",
-   "account": "Honeywell Building Technologies - GDM NEX",
+   "account": "Hughes Network Systems, LLC",
    "owner": "Shubham Srivastava",
    "manager": "Sai Vikram",
-   "created": "2026-11-23T13:24:46Z",
-   "sev1Start": "2026-11-23T13:24:46Z",
+   "created": "2026-11-24T13:56:34Z",
+   "sev1Start": "2026-11-24T13:56:34Z",
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T13:50:45Z",
+   "lastModified": "2026-11-24T13:59:27Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 1.26,
+   "ageDays": 0.06,
    "hasBridge": false,
    "slack": {
     "found": true,
-    "channelId": "C0CLDGHPX1T",
-    "channelName": "sev1-486538266-honeywell-building-technologies-gdm-nex-sig",
-    "channelCreated": "2026-11-24T13:41:36Z",
-    "cicCommander": "Sudha Rayaprolu",
-    "cicJoinedAt": "2026-11-24T13:42:38Z",
-    "lastHumanTs": "2026-11-24T13:51:05Z",
-    "lastCicTs": "2026-11-24T13:50:54Z",
-    "humanMsgLast30m": 3,
-    "humanMsgLast60m": 3,
-    "humanMsgLast24h": 3,
+    "channelId": "C0CL3J3MX2T",
+    "channelName": "sev1-486833470-hughes-network-systems-llc-sig",
+    "channelCreated": "2026-11-24T13:56:41Z",
+    "cicCommander": "Bharat Karira",
+    "cicJoinedAt": "2026-11-24T13:57:22Z",
+    "lastHumanTs": "2026-11-24T14:00:23Z",
+    "lastCicTs": "2026-11-24T13:57:32Z",
+    "humanMsgLast30m": 4,
+    "humanMsgLast60m": 4,
+    "humanMsgLast24h": 4,
     "participants": [
-     "Sudha Rayaprolu",
-     "Sai Vikram Kinnera",
-     "Shubham Srivastava",
-     "Vibhu Vyas",
-     "Kristi Nomm",
+     "Bharat Karira",
      "Ravi Sankar Kota",
-     "Barbie Hunley",
-     "Balaji Lakshmanan"
+     "Shubham Srivastava",
+     "Sai Vikram Kinnera",
+     "Van Sneed",
+     "Toi Mitchem",
+     "David Church",
+     "Paul Campetella"
     ],
     "bridgeMentioned": false,
     "lastBridgeTs": null,
@@ -57,22 +57,22 @@
     "backlineEngaged": false,
     "recent": [
      {
-      "ts": "2026-11-24T13:51:05Z",
-      "author": "Sai Vikram Kinnera",
+      "ts": "2026-11-24T14:00:23Z",
+      "author": "Ravi Sankar Kota",
       "text": ""
      },
      {
-      "ts": "2026-11-24T13:50:54Z",
-      "author": "Sudha Rayaprolu",
+      "ts": "2026-11-24T13:57:32Z",
+      "author": "Bharat Karira",
       "text": ""
      },
      {
-      "ts": "2026-11-24T13:50:30Z",
+      "ts": "2026-11-24T13:58:59Z",
       "author": "Shubham Srivastava",
       "text": ""
      }
     ],
-    "summary": "Honeywell Building Technologies: UK Go-Live SF support, case re-escalated to Sev1 today. Sudha Rayaprolu (CIC-ET) assigned. Sai Vikram assigning Shubham Srivastava. No bridge yet, awaiting summary from owner. m30=3, m60=3.",
+    "summary": "Hughes Network Systems: API daily limit increase request \u2014 urgent. New 19:26 IST. Bharat Karira (CIC). Ravi assigning Shubham Srivastava. Sai Vikram joined 19:30 IST. No bridge yet. m30=4, m60=4.",
     "error": null
    }
   },
@@ -106,7 +106,7 @@
     "lastHumanTs": "2026-11-24T13:46:59Z",
     "lastCicTs": "2026-11-24T12:57:45Z",
     "humanMsgLast30m": 1,
-    "humanMsgLast60m": 3,
+    "humanMsgLast60m": 1,
     "humanMsgLast24h": 45,
     "participants": [
      "Poorna Chander Chiliveri",
@@ -306,29 +306,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T12:22:16+00:00",
-   "cases": {
-    "486731196": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-24T09:34:29Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T08:06:26Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T07:10:03Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T12:29:05+00:00",
    "cases": {
@@ -576,6 +553,35 @@
     },
     "486731196": {
      "m60": 3,
+     "m30": 1,
+     "lastHuman": "2026-11-24T13:46:59Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-24T12:59:33Z",
+     "status": "Need More Information"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T07:10:03Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24T14:03:22+00:00",
+   "cases": {
+    "486833470": {
+     "m60": 4,
+     "m30": 4,
+     "lastHuman": "2026-11-24T14:00:23Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 1,
      "m30": 1,
      "lastHuman": "2026-11-24T13:46:59Z",
      "status": "Working"
