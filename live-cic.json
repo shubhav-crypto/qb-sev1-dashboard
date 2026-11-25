@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-25T06:02:20+00:00",
+  "generated": "2026-11-25T06:13:03+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 3,
@@ -20,7 +20,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-25T05:59:45Z",
+   "lastModified": "2026-11-25T06:06:25Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -191,8 +191,8 @@
     "cicJoinedAt": "2026-11-25T00:56:49Z",
     "lastHumanTs": "2026-11-25T05:30:00Z",
     "lastCicTs": "2026-11-25T00:56:49Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 2,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 1,
     "humanMsgLast24h": 28,
     "participants": [
      "Vin Rai",
@@ -232,41 +232,12 @@
       "text": ""
      }
     ],
-    "summary": "Air India: ECI delay, job running. CIC APAC Hanain Hafeez. Dima Statz: job completes in 2-3h. Sanigdha seeking root cause 10:41 IST. m30=1, m60=2.",
+    "summary": "Air India: ECI delay, job running. CIC APAC Hanain Hafeez. Dima Statz: job completes in 2-3h (from 09:14 IST). Last human 11:00 IST. m30=0, m60=1.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T15:12:50+00:00",
-   "cases": {
-    "486833470": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T14:00:23Z",
-     "status": "Working"
-    },
-    "486731196": {
-     "m60": 5,
-     "m30": 4,
-     "lastHuman": "2026-11-24T15:07:20Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-24T14:34:06Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T07:10:03Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T15:22:56+00:00",
    "cases": {
@@ -569,6 +540,29 @@
     "484691943": {
      "m60": 2,
      "m30": 1,
+     "lastHuman": "2026-11-25T05:30:00Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-25T06:13:03+00:00",
+   "cases": {
+    "486731196": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T04:57:07Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T03:09:24Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 1,
+     "m30": 0,
      "lastHuman": "2026-11-25T05:30:00Z",
      "status": "Working"
     }
