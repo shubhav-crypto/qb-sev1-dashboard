@@ -1117,20 +1117,64 @@ function downloadMho(){
     const age=ghoAgeStr(c.created,c.sev1Start);
     const slackUrl=s.channelId?'https://salesforce-internal.slack.com/archives/'+s.channelId:'';
     const flags=e.fl.map(function(f){return '<li style="color:'+(f.sev==='crit'?'#dc2626':'#d97706')+'">'+f.k+'</li>';}).join('');
-    // Strip monitor-internal noise before rendering in handover doc
-    const summary=(s.summary||'No summary captured yet.')
-      .replace(/\bm30=\d+,?\s*m60=\d+\.?/gi,'')
+
+    // ── Build rich "what happened" bullets from structured data ──────────────
+    const happened=[];
+    // Issue context
+    happened.push('Issue: '+c.subject+(c.cicSubstatus?' ['+c.cicSubstatus+']':''));
+    // Case age and status at handover
+    happened.push('Status at handover: '+c.status+(c.subStatus?' / '+c.subStatus:'')
+      +' — open '+age+(c.ageDays>=1?' ('+Math.floor(c.ageDays)+'d '+Math.round((c.ageDays%1)*24)+'h)':' (<24h)'));
+    // CIC engagement this geo
+    if(s.cicCommander)happened.push(shift.from+' CIC commander: '+s.cicCommander
+      +(s.cicJoinedAt?' (joined '+ghoFmtTime(s.cicJoinedAt)+')':''));
+    // Bridge / customer engagement
+    const bridgeLine=s.bridgeMentioned
+      ?('Bridge was active'+(s.lastBridgeTs?' — last bridge mention '+ghoFmtTime(s.lastBridgeTs):''))
+      :'No customer bridge established this geo';
+    happened.push(bridgeLine);
+    // Customer update and next steps
+    if(s.customerUpdateGiven!==null&&s.customerUpdateGiven!==undefined)
+      happened.push('Customer update given: '+(s.customerUpdateGiven?'Yes':'No'));
+    if(s.nextStepOrEtaStated!==null&&s.nextStepOrEtaStated!==undefined)
+      happened.push('Next step / ETA stated in channel: '+(s.nextStepOrEtaStated?'Yes':'No'));
+    // Backline
+    if(s.backlineEngaged)happened.push('Backline / engineering engaged: Yes');
+    // Channel activity level
+    happened.push('Slack activity this geo: '
+      +(s.humanMsgLast24h||0)+' msgs in 24h — last human message '+ghoFmtTime(s.lastHumanTs));
+    // Participants (truncated)
+    if(s.participants&&s.participants.length)
+      happened.push('Active participants ('+s.participants.length+'): '
+        +s.participants.slice(0,6).join(', ')+(s.participants.length>6?' + '+(s.participants.length-6)+' more':''));
+    // Monitor narrative (stripped of noise) as final context line
+    const narrative=(s.summary||'').replace(/\bm30=\d+,?\s*m60=\d+\.?/gi,'')
       .replace(/Last human \d{1,2}:\d{2} IST\.?/gi,'')
       .replace(/Quiet since \d{1,2}:\d{2} IST\.?/gi,'')
-      .replace(/\s{2,}/g,' ').trim().replace(/\.\s*$/,'')+'.'
-      .replace(/^\.$/,'No summary captured yet.');
-    // Split summary into "what happened this geo" vs "pending/next action"
-    const sumSentences=summary.split(/(?<=\.)\s+/);
-    const pendingKeywords=/next|await|waiting|due|expected|pending|check|follow|scheduled|update due|plan|receiving/i;
-    const happenedSents=sumSentences.filter(function(s){return !pendingKeywords.test(s);});
-    const pendingSents=sumSentences.filter(function(s){return pendingKeywords.test(s);});
-    const happenedHtml=happenedSents.length?happenedSents.map(function(s){return '<li>'+s+'</li>';}).join(''):'<li>'+summary+'</li>';
-    const pendingHtml=pendingSents.length?pendingSents.map(function(s){return '<li>'+s+'</li>';}).join(''):'<li>Review channel for open action items and confirm next steps with incoming CIC commander.</li>';
+      .replace(/\s{2,}/g,' ').trim();
+    if(narrative)happened.push('Monitor context: '+narrative);
+
+    const happenedHtml=happened.map(function(h){return '<li>'+h+'</li>';}).join('');
+
+    // ── Build "pending action" for receiving geo ─────────────────────────────
+    const pending=[];
+    pending.push('Assign a '+shift.to+' CIC commander to this case if not already done');
+    if(!s.cicCommander||s.cicCommander==='Not assigned')
+      pending.push('⚠️ No CIC commander was assigned at handover — assign immediately');
+    if(!s.customerUpdateGiven)
+      pending.push('Share a customer-facing status update — none confirmed given this geo');
+    if(!s.nextStepOrEtaStated)
+      pending.push('Define and communicate next steps / ETA to customer');
+    if(s.bridgeMentioned&&s.lastBridgeTs){
+      const bridgeAgeH=(Date.now()-new Date(s.lastBridgeTs).getTime())/3600000;
+      if(bridgeAgeH>2)pending.push('Bridge was last mentioned '+Math.round(bridgeAgeH)+'h ago — confirm whether a new call is needed');
+    }
+    if(!s.backlineEngaged&&(c.ageDays>1||c.cicSubstatus))
+      pending.push('Evaluate whether backline / engineering engagement is needed');
+    if(c.status==='Need More Information'||c.subStatus==='Waiting on Customer')
+      pending.push('Follow up with customer for pending information / response');
+    pending.push('Review Slack channel for any unresolved threads or questions from '+shift.from+' geo');
+    const pendingHtml=pending.map(function(p){return '<li>'+p+'</li>';}).join('');
 
     caseSections+=`
     <div style="margin-bottom:28px;border:1px solid #e2e8f0;border-radius:10px;overflow:hidden;">
@@ -1142,22 +1186,17 @@ function downloadMho(){
       <div style="padding:14px 18px;">
         <table style="font-size:13px;border-collapse:collapse;width:100%;margin-bottom:12px">
           <tr><td style="color:#64748b;padding:2px 10px 2px 0;white-space:nowrap;width:130px">Case</td><td><strong>${c.caseNum}</strong> — ${c.owner} (mgr: ${c.manager})</td></tr>
-          <tr><td style="color:#64748b;padding:2px 10px 2px 0">Subject</td><td>${c.subject}</td></tr>
-          <tr><td style="color:#64748b;padding:2px 10px 2px 0">Status</td><td>${c.status}${c.subStatus?' · '+c.subStatus:''}</td></tr>
-          ${c.cicSubstatus?'<tr><td style="color:#64748b;padding:2px 10px 2px 0">CIC Sub-status</td><td>'+c.cicSubstatus+'</td></tr>':''}
-          <tr><td style="color:#64748b;padding:2px 10px 2px 0">Outgoing CIC</td><td>${s.cicCommander||'Not assigned'} (${shift.from})</td></tr>
+          <tr><td style="color:#64748b;padding:2px 10px 2px 0">Outgoing CIC</td><td>${s.cicCommander||'⚠️ Not assigned'} (${shift.from})</td></tr>
           <tr><td style="color:#64748b;padding:2px 10px 2px 0">Slack channel</td><td>${slackUrl?'#'+s.channelName:'No channel found'}</td></tr>
-          <tr><td style="color:#64748b;padding:2px 10px 2px 0">Last Slack activity</td><td>${ghoFmtTime(s.lastHumanTs)} · ${s.humanMsgLast60m??'?'} msg/hr</td></tr>
-          <tr><td style="color:#64748b;padding:2px 10px 2px 0">Bridge / CSM / Backline</td><td>${s.bridgeMentioned?'Bridge active':'No bridge'} · CSM: ${s.csmPresent?'✓':'✗'} · Backline: ${s.backlineEngaged?'✓':'✗'}</td></tr>
         </table>
         ${flags?'<div style="margin-bottom:12px"><ul style="margin:0;padding-left:18px;font-size:12px">'+flags+'</ul></div>':''}
         <div style="background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:12px 14px;margin-bottom:10px">
           <div style="font-size:12px;font-weight:700;color:#92400e;margin-bottom:6px">📋 What happened this geo (${shift.from})</div>
-          <ul style="margin:0;padding-left:18px;font-size:13px;line-height:1.7">${happenedHtml}</ul>
+          <ul style="margin:0;padding-left:18px;font-size:13px;line-height:1.9">${happenedHtml}</ul>
         </div>
         <div style="background:#f0fdf4;border:1px solid #bbf7d0;border-radius:8px;padding:12px 14px">
           <div style="font-size:12px;font-weight:700;color:#166534;margin-bottom:6px">⏭️ Pending action from receiving geo (${shift.to})</div>
-          <ul style="margin:0;padding-left:18px;font-size:13px;line-height:1.7">${pendingHtml}</ul>
+          <ul style="margin:0;padding-left:18px;font-size:13px;line-height:1.9">${pendingHtml}</ul>
         </div>
       </div>
     </div>`;
