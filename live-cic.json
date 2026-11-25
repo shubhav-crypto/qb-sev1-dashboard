@@ -1,81 +1,12 @@
 {
  "meta": {
-  "generated": "2026-11-24T16:35:42+00:00",
+  "generated": "2026-11-25T05:59:23+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 4,
+  "totalCic": 3,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
-  {
-   "caseNum": "486833470",
-   "subject": "Request a Temporary Salesforce Daily API Request Limit Increase for Emergencies",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
-   "account": "Hughes Network Systems, LLC",
-   "owner": "Shubham Srivastava",
-   "manager": "Sai Vikram",
-   "created": "2026-11-24T13:56:34Z",
-   "sev1Start": "2026-11-24T13:56:34Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-24T16:19:06Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.1,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CL3J3MX2T",
-    "channelName": "sev1-486833470-hughes-network-systems-llc-sig",
-    "channelCreated": "2026-11-24T13:56:41Z",
-    "cicCommander": "Bharat Karira",
-    "cicJoinedAt": "2026-11-24T13:57:22Z",
-    "lastHumanTs": "2026-11-24T14:00:23Z",
-    "lastCicTs": "2026-11-24T13:57:32Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 4,
-    "participants": [
-     "Bharat Karira",
-     "Ravi Sankar Kota",
-     "Shubham Srivastava",
-     "Sai Vikram Kinnera",
-     "Van Sneed",
-     "Toi Mitchem",
-     "David Church",
-     "Paul Campetella"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": false,
-    "nextStepOrEtaStated": false,
-    "csmPresent": true,
-    "backlineEngaged": false,
-    "recent": [
-     {
-      "ts": "2026-11-24T14:00:23Z",
-      "author": "Ravi Sankar Kota",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-24T13:57:32Z",
-      "author": "Bharat Karira",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-24T13:58:59Z",
-      "author": "Shubham Srivastava",
-      "text": ""
-     }
-    ],
-    "summary": "Hughes Network Systems: API limit increase. Status \u2192 Waiting on Customer (again). Slack quiet since 19:30 IST. No bridge. m30=0, m60=0.",
-    "error": null
-   }
-  },
   {
    "caseNum": "486731196",
    "subject": "Need all the activity done by the user with username = \"_academytest02@uberip.com\"",
@@ -89,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T16:29:29Z",
+   "lastModified": "2026-11-24T16:45:17Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.43,
+   "ageDays": 0.47,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -103,11 +34,11 @@
     "channelCreated": "2026-11-24T05:27:22Z",
     "cicCommander": "Petra Keller",
     "cicJoinedAt": "2026-11-24T16:28:51Z",
-    "lastHumanTs": "2026-11-24T16:29:16Z",
+    "lastHumanTs": "2026-11-24T16:46:25Z",
     "lastCicTs": "2026-11-24T16:28:51Z",
-    "humanMsgLast30m": 4,
-    "humanMsgLast60m": 7,
-    "humanMsgLast24h": 60,
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 4,
+    "humanMsgLast24h": 62,
     "participants": [
      "Poorna Chander Chiliveri",
      "Sindhuja Vanamala",
@@ -136,22 +67,22 @@
     "backlineEngaged": true,
     "recent": [
      {
-      "ts": "2026-11-24T16:29:16Z",
+      "ts": "2026-11-24T16:46:25Z",
       "author": "Balu Chennupati",
       "text": ""
      },
      {
-      "ts": "2026-11-24T16:28:51Z",
-      "author": "Petra Keller",
+      "ts": "2026-11-24T16:39:20Z",
+      "author": "Balu Chennupati",
       "text": ""
      },
      {
-      "ts": "2026-11-24T16:25:56Z",
-      "author": "Fernanda Granado",
+      "ts": "2026-11-24T16:29:16Z",
+      "author": "Balu Chennupati",
       "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare: VF remoting WAD. CIC handover EMEA\u2192AMER: Petra Keller joined 21:58 IST. Balu active 21:59 IST. m30=4, m60=7.",
+    "summary": "GE Precision Healthcare: VF remoting WAD. CIC AMER Petra Keller. Balu shared update with customer 22:16 IST. m30=2, m60=4.",
     "error": null
    }
   },
@@ -168,12 +99,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-24T16:16:11Z",
+   "lastModified": "2026-11-24T17:03:52Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 6.57,
+   "ageDays": 6.59,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -249,7 +180,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 4.49,
+   "ageDays": 7.56,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -260,8 +191,8 @@
     "cicJoinedAt": "2026-11-23T17:59:17Z",
     "lastHumanTs": "2026-11-24T16:27:40Z",
     "lastCicTs": "2026-11-24T00:59:06Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 1,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 18,
     "participants": [
      "Vin Rai",
@@ -301,41 +232,12 @@
       "text": ""
      }
     ],
-    "summary": "Air India: ECI delay, T&P bug fix. Vin Rai CIC AMER. Nagapavan active 21:57 IST. m30=1, m60=1.",
+    "summary": "Air India: ECI delay, T&P bug fix. Vin Rai CIC AMER. Nagapavan active 21:57 IST. Quiet since. m30=0, m60=0.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T14:52:59+00:00",
-   "cases": {
-    "486833470": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T14:00:23Z",
-     "status": "Working"
-    },
-    "486731196": {
-     "m60": 3,
-     "m30": 2,
-     "lastHuman": "2026-11-24T14:34:56Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-24T14:34:06Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T07:10:03Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T15:03:00+00:00",
    "cases": {
@@ -650,6 +552,29 @@
     "484691943": {
      "m60": 1,
      "m30": 1,
+     "lastHuman": "2026-11-24T16:27:40Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-25T05:59:23+00:00",
+   "cases": {
+    "486731196": {
+     "m60": 4,
+     "m30": 2,
+     "lastHuman": "2026-11-24T16:46:25Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-24T15:30:26Z",
+     "status": "Need More Information"
+    },
+    "484691943": {
+     "m60": 0,
+     "m30": 0,
      "lastHuman": "2026-11-24T16:27:40Z",
      "status": "Working"
     }
