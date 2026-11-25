@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-25T07:55:02+00:00",
+  "generated": "2026-11-25T08:02:47+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 3,
+  "totalCic": 4,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -232,35 +232,84 @@
       "text": ""
      }
     ],
-    "summary": "Air India: ECI delay, job running. CIC APAC Hanain Hafeez. Dima Statz: job completes in 2-3h (from 09:14 IST). Last human 11:00 IST. m30=0, m60=1.",
+    "summary": "Air India: ECI delay, job running. CIC APAC Hanain Hafeez. Dima Statz: job completes in 2-3h (from 09:14 IST). Last human 11:00 IST.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "484963471",
+   "subject": "Repeated instance as of #481055367",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Bank of America, N.A.",
+   "owner": "Venkata Ravi chand Repalle",
+   "manager": "Arvind",
+   "created": "2026-11-18T08:01:02Z",
+   "sev1Start": "2026-11-24T08:36:32Z",
+   "cicFlag": true,
+   "cicSubstatus": "Support - Internal Troubleshooting",
+   "lastPublicActivity": "2026-11-24T22:22:58Z",
+   "lastModified": "2026-11-25T07:47:00Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 7,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CLA0XFX19",
+    "channelName": "sev1-484963471-bank-of-america-na-sig",
+    "channelCreated": "2026-11-24T08:01:19Z",
+    "cicCommander": "Gianlucantonio Mastrogiacomo",
+    "cicJoinedAt": "2026-11-25T07:46:51Z",
+    "lastHumanTs": "2026-11-25T07:56:34Z",
+    "lastCicTs": "2026-11-25T07:46:51Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 5,
+    "humanMsgLast24h": 22,
+    "participants": [
+     "Gianlucantonio Mastrogiacomo",
+     "Mallikarjuna Burra",
+     "Venkata Ravi chand Repalle",
+     "Suman Pal",
+     "Michael Lacey",
+     "Kunal Vaidya",
+     "Vaishali Jaiswal",
+     "Vishwajit Kumar",
+     "Ravindra Ejjada",
+     "Saqlain Afrid Rahman",
+     "Justin Katikmutyan"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-24T22:30:43Z",
+    "customerUpdateGiven": true,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": true,
+    "recent": [
+     {
+      "ts": "2026-11-25T07:56:34Z",
+      "author": "Gianlucantonio Mastrogiacomo",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-25T07:51:29Z",
+      "author": "Mallikarjuna Burra",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-25T07:46:51Z",
+      "author": "Gianlucantonio Mastrogiacomo",
+      "text": ""
+     }
+    ],
+    "summary": "Bank of America: outbound callout slowness, investigating Salesforce\u2192MuleSoft path and public proxy. CIC EMEA Gianlucantonio Mastrogiacomo just joined. Engineering (Michael Lacey, Kunal Vaidya) engaged. Customer bridge was active.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-25T05:59:23+00:00",
-   "cases": {
-    "486731196": {
-     "m60": 4,
-     "m30": 2,
-     "lastHuman": "2026-11-24T16:46:25Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T15:30:26Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T16:27:40Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-25T06:02:20+00:00",
    "cases": {
@@ -510,6 +559,35 @@
      "m60": 1,
      "m30": 0,
      "lastHuman": "2026-11-25T05:30:00Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-25T08:02:47+00:00",
+   "cases": {
+    "486731196": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T04:57:07Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T03:09:24Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-25T05:30:00Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 5,
+     "m30": 2,
+     "lastHuman": "2026-11-25T07:56:34Z",
      "status": "Working"
     }
    }
