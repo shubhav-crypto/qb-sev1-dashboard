@@ -1,110 +1,31 @@
 {
  "meta": {
-  "generated": "2026-11-25T10:22:28+00:00",
+  "generated": "2026-11-25T10:34:48+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 3,
+  "totalCic": 2,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
-  {
-   "caseNum": "486731196",
-   "subject": "Need all the activity done by the user with username = \"_academytest02@uberip.com\"",
-   "status": "Working",
-   "subStatus": "Waiting on Internal",
-   "account": "GE Precision Healthcare LLC",
-   "owner": "Balu Chennupati",
-   "manager": "Shubha",
-   "created": "2026-11-24T05:27:15Z",
-   "sev1Start": "2026-11-24T05:27:15Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-25T09:55:43Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 1.26,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CLELDCS82",
-    "channelName": "sev1-486731196-ge-precision-healthcare-llc-sig",
-    "channelCreated": "2026-11-24T05:27:22Z",
-    "cicCommander": "Sindhuja Vanamala",
-    "cicJoinedAt": "2026-11-25T01:03:11Z",
-    "lastHumanTs": "2026-11-25T04:57:07Z",
-    "lastCicTs": "2026-11-25T01:03:11Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 68,
-    "participants": [
-     "Poorna Chander Chiliveri",
-     "Sindhuja Vanamala",
-     "Fernanda Granado",
-     "Balu Chennupati",
-     "Vamsi Krishna Settipalli",
-     "Ritika Das",
-     "Jagadeesh Adaveni",
-     "Meghana Prakash",
-     "Ashutosh Mandelia",
-     "Sai Vikram Kinnera",
-     "Rohit Kala",
-     "Shubha Vijayaraghavan",
-     "Divya Sharma",
-     "Cheryl Troxel",
-     "Arvind Kumar Attri",
-     "Govind Singh",
-     "Riya Rathore",
-     "Sri Harshavardhan Chakravarthula"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-24T14:07:48Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-25T04:57:07Z",
-      "author": "Arvind Kumar Attri",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-25T01:13:07Z",
-      "author": "Sindhuja Vanamala",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-25T01:07:21Z",
-      "author": "Arvind Kumar Attri",
-      "text": ""
-     }
-    ],
-    "summary": "GE Precision Healthcare: VF remoting WAD. CIC APAC Sindhuja Vanamala. Status\u2192Waiting on Internal. Last human 10:27 IST. m30=0, m60=0.",
-    "error": null
-   }
-  },
   {
    "caseNum": "484884227",
    "subject": "Dashboard Latency occurred in Production and UAT",
    "status": "Need More Information",
    "subStatus": "Waiting on Customer",
    "account": "Pacific Gas & Electric Company",
-   "owner": "Rahul Raj Varla",
+   "owner": "Pavan Kumar Boya",
    "manager": "Rohit",
    "created": "2026-11-18T01:24:10Z",
-   "sev1Start": "2026-11-18T01:24:10Z",
+   "sev1Start": "2026-11-18T01:24:11Z",
    "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
+   "cicSubstatus": "T&P - Waiting for Resolution",
+   "lastPublicActivity": "2026-11-24T21:32:46Z",
    "lastModified": "2026-11-25T10:15:17Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 7.42,
+   "ageDays": 7.38,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -133,7 +54,8 @@
      "Mirza Ameer Ali Baig",
      "Cara Cephus",
      "Archita Srivastava",
-     "Roozbeh Arshadi"
+     "Roozbeh Arshadi",
+     "Naveen Salutagi"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-24T04:41:38Z",
@@ -158,7 +80,7 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Dashboard: 7d. CIC APAC Maninder Singh Mistry. Rollback done, latency persists. Status\u2192Working/In Progress. Last human 08:39 IST. m30=0, m60=0.",
+    "summary": "PG&E Dashboard: 7d. CIC APAC Maninder Singh Mistry. T&P Waiting for Resolution. Status\u2192Need More Information / Waiting on Customer. Last human 08:39 IST. m30=0, m60=0.",
     "error": null
    }
   },
@@ -173,14 +95,14 @@
    "created": "2026-11-17T09:19:36Z",
    "sev1Start": "2026-11-20T10:30:38Z",
    "cicFlag": true,
-   "cicSubstatus": "T&P - Waiting on Bug Fix",
+   "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-25T05:54:02Z",
+   "lastModified": "2026-11-25T09:04:47Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 7.09,
+   "ageDays": 8.05,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -192,7 +114,7 @@
     "lastHumanTs": "2026-11-25T05:30:00Z",
     "lastCicTs": "2026-11-25T00:56:49Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 1,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 28,
     "participants": [
      "Vin Rai",
@@ -207,7 +129,9 @@
      "Gil Cardenas",
      "Rachna Singh",
      "Prateek Sharma",
-     "Tandel Ferrao"
+     "Tandel Ferrao",
+     "Hanain Hafeez",
+     "Venkata S Rudraraju"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-24T00:03:11Z",
@@ -232,41 +156,12 @@
       "text": ""
      }
     ],
-    "summary": "Air India: ECI delay, job running. CIC APAC Hanain Hafeez. Dima Statz: job completes in 2-3h (from 09:14 IST). Last human 11:00 IST. m30=0, m60=1.",
+    "summary": "Air India: ECI delay. CIC APAC Hanain Hafeez. Working/In Progress. Last human 11:00 IST. m30=0, m60=0.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-25T08:42:33+00:00",
-   "cases": {
-    "486731196": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-25T08:07:47Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T03:09:24Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-25T05:30:00Z",
-     "status": "Working"
-    },
-    "484963471": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-25T07:56:34Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-25T08:52:26+00:00",
    "cases": {
@@ -562,6 +457,23 @@
     },
     "484691943": {
      "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-25T05:30:00Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-25T10:34:48+00:00",
+   "cases": {
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T03:09:24Z",
+     "status": "Need More Information"
+    },
+    "484691943": {
+     "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-25T05:30:00Z",
      "status": "Working"
