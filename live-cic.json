@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-25T16:52:14+00:00",
+  "generated": "2026-11-25T17:42:52+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 1,
@@ -13,19 +13,19 @@
    "status": "Need More Information",
    "subStatus": "Waiting on Customer",
    "account": "Pacific Gas & Electric Company",
-   "owner": "GHO Queue",
+   "owner": "Rahul Raj Varla",
    "manager": "Rohit",
    "created": "2026-11-18T01:24:10Z",
    "sev1Start": "2026-11-18T01:24:11Z",
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting for Resolution",
    "lastPublicActivity": "2026-11-24T21:32:46Z",
-   "lastModified": "2026-11-25T16:21:05Z",
+   "lastModified": "2026-11-25T17:06:59Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 7.64,
+   "ageDays": 7.67,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -86,17 +86,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-25T15:02:23+00:00",
-   "cases": {
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T03:09:24Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-25T15:12:14+00:00",
    "cases": {
@@ -209,6 +198,17 @@
   },
   {
    "ts": "2026-11-25T16:52:14+00:00",
+   "cases": {
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T03:09:24Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-25T17:42:52+00:00",
    "cases": {
     "484884227": {
      "m60": 0,
