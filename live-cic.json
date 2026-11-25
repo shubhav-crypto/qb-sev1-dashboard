@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-25T13:22:25+00:00",
+  "generated": "2026-11-25T13:32:18+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 1,
@@ -25,7 +25,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 7.5,
+   "ageDays": 7.51,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -86,23 +86,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-25T10:42:31+00:00",
-   "cases": {
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T03:09:24Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T05:30:00Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-25T10:52:14+00:00",
    "cases": {
@@ -239,6 +222,17 @@
   },
   {
    "ts": "2026-11-25T13:22:25+00:00",
+   "cases": {
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T03:09:24Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-25T13:32:18+00:00",
    "cases": {
     "484884227": {
      "m60": 0,
