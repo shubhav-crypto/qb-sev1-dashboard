@@ -1,12 +1,86 @@
 {
  "meta": {
-  "generated": "2026-11-25T17:45:01+00:00",
+  "generated": "2026-11-25T18:53:12+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 1,
+  "totalCic": 4,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "487064776",
+   "subject": "Increased number in chats being abruptly ended by the customers",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Autodesk, Inc.",
+   "owner": "Faizan Ahmed",
+   "manager": "Prakash",
+   "created": "2026-11-25T09:20:36Z",
+   "sev1Start": "2026-11-25T09:20:37Z",
+   "cicFlag": true,
+   "cicSubstatus": "T&P - Waiting for Resolution",
+   "lastPublicActivity": "2026-11-25T14:54:21Z",
+   "lastModified": "2026-11-25T18:28:22Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": true,
+   "serviceRestored": false,
+   "ageDays": 0.62,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CLWELGH41",
+    "channelName": "sev1-487064776-autodesk-inc-sig",
+    "channelCreated": "2026-11-25T09:20:42Z",
+    "cicCommander": "Rahul Chauhan",
+    "cicJoinedAt": "2026-11-25T16:37:19Z",
+    "lastHumanTs": "2026-11-25T17:38:22Z",
+    "lastCicTs": "2026-11-25T16:37:19Z",
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 15,
+    "participants": [
+     "Srinivas Vully",
+     "Jyothirmayee Ramineni",
+     "MOHAMMADARBAZ PATEL",
+     "Meghana Rao Ravula",
+     "Rahul Chauhan",
+     "Faizan Ahmed",
+     "Akshay Dikare",
+     "Subash Gutala",
+     "Kevin Lin",
+     "Ravi Sankar Kota",
+     "Pramod Kumar Dattatreya",
+     "Balaji Lakshmanan",
+     "Sai Kiran Aravelly"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-25T09:38:47Z",
+    "customerUpdateGiven": true,
+    "nextStepOrEtaStated": true,
+    "csmPresent": false,
+    "backlineEngaged": true,
+    "recent": [
+     {
+      "ts": "2026-11-25T17:38:22Z",
+      "author": "Subash Gutala",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-25T17:14:21Z",
+      "author": "Rahul Chauhan",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-25T17:00:57Z",
+      "author": "Rahul Chauhan",
+      "text": ""
+     }
+    ],
+    "summary": "Autodesk: 0.6d. CIC AMER Rahul Chauhan. T&P Waiting for Resolution. Status\u2192Working / In Progress. Last human 23:08 IST. m30=0, m60=1. Red account.",
+    "error": null
+   }
+  },
   {
    "caseNum": "484884227",
    "subject": "Dashboard Latency occurred in Production and UAT",
@@ -20,12 +94,12 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting for Resolution",
    "lastPublicActivity": "2026-11-24T21:32:46Z",
-   "lastModified": "2026-11-25T17:28:09Z",
+   "lastModified": "2026-11-25T18:00:32Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 7.68,
+   "ageDays": 7.73,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -80,23 +154,152 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Dashboard: 7d. CIC APAC Maninder Singh Mistry. T&P Waiting for Resolution. Status\u2192Need More Information / Waiting on Customer. Last human 08:39 IST. m30=0, m60=0.",
+    "summary": "PG&E Dashboard: 7.7d. CIC APAC Maninder Singh Mistry. T&P Waiting for Resolution. Status\u2192Need More Information / Waiting on Customer. Last human 08:39 IST. m30=0, m60=0.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "482712784",
+   "subject": "Apex Continuation calls fail with 401 and truncated response (ERR_HTTP2_PROTOCOL_ERROR) when Experience Cloud site is served through a third-party WAF (Imperva)",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Enel Global Services S.r.l.",
+   "owner": "Akshay Dikare",
+   "manager": "Aditya",
+   "created": "2026-11-10T14:17:29Z",
+   "sev1Start": "2026-11-25T15:52:44Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": "2026-11-25T17:35:12Z",
+   "lastModified": "2026-11-25T18:38:29Z",
+   "activeSwarm": true,
+   "isEscalated": true,
+   "redAccount": false,
+   "serviceRestored": true,
+   "ageDays": 15.19,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CLSSF27SR",
+    "channelName": "sev1-482712784-enel-global-services-srl-enel-distribuzione-sig",
+    "channelCreated": "2026-11-25T15:52:52Z",
+    "cicCommander": "Sudha Rayaprolu",
+    "cicJoinedAt": "2026-11-25T15:54:23Z",
+    "lastHumanTs": "2026-11-25T18:29:57Z",
+    "lastCicTs": "2026-11-25T15:54:23Z",
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 20,
+    "participants": [
+     "Sudha Rayaprolu",
+     "Akshay Dikare",
+     "Pramod Kumar Dattatreya",
+     "Stephen Stokes",
+     "Saverio Guardato",
+     "Balaji Lakshmanan",
+     "Silvia Di Gregorio"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-25T16:11:14Z",
+    "customerUpdateGiven": true,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": true,
+    "recent": [
+     {
+      "ts": "2026-11-25T18:29:57Z",
+      "author": "Akshay Dikare",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-25T18:24:10Z",
+      "author": "Akshay Dikare",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-25T18:01:15Z",
+      "author": "Akshay Dikare",
+      "text": ""
+     }
+    ],
+    "summary": "Enel WAF/Imperva: 15d (sev1 0.3d). CIC AMER Sudha Rayaprolu. Status\u2192Working / In Progress. Last human 23:59 IST. m30=0, m60=2. Service restored, escalated.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "477628114",
+   "subject": "Unable to Activate WhatsApp and Facebook Messaging Channels After Deployment",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
+   "account": "The Coca-Cola Company",
+   "owner": "Rajendra Patil",
+   "manager": "Prakash",
+   "created": "2026-10-30T08:40:55Z",
+   "sev1Start": "2026-11-25T14:57:04Z",
+   "cicFlag": true,
+   "cicSubstatus": "Initial Impact Assessment",
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-25T18:17:13Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 26.42,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CLVJ13BM4",
+    "channelName": "sev1-477628114-the-coca-cola-company-sig",
+    "channelCreated": "2026-11-25T14:57:09Z",
+    "cicCommander": "Kaya Cook",
+    "cicJoinedAt": "2026-11-25T16:38:53Z",
+    "lastHumanTs": "2026-11-25T18:50:27Z",
+    "lastCicTs": "2026-11-25T16:38:53Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 25,
+    "participants": [
+     "Sonia Notani Notani",
+     "Kaya Cook",
+     "Rakesh Marka",
+     "Hafiza Ramzah Rehman",
+     "Maria Victoria Basanta",
+     "Jyothirmayee Ramineni",
+     "Manpreet Sareen",
+     "Patrick Schanze",
+     "Molly Ross",
+     "Sudhakar Navuluri",
+     "Daryl Kurtz"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-25T15:52:10Z",
+    "customerUpdateGiven": true,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": true,
+    "recent": [
+     {
+      "ts": "2026-11-25T18:50:27Z",
+      "author": "Hafiza Ramzah Rehman",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-25T18:33:43Z",
+      "author": "Hafiza Ramzah Rehman",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-25T17:53:42Z",
+      "author": "Hafiza Ramzah Rehman",
+      "text": ""
+     }
+    ],
+    "summary": "Coca-Cola Messaging Channels: 26d (sev1 0.4d). CIC AMER Kaya Cook. Initial Impact Assessment. Status\u2192Need More Information / Waiting on Customer. Last human 00:20 IST. m30=1, m60=2.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-25T15:32:24+00:00",
-   "cases": {
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T03:09:24Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-25T15:42:23+00:00",
    "cases": {
@@ -214,6 +417,35 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-25T03:09:24Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-25T18:53:12+00:00",
+   "cases": {
+    "487064776": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T03:09:24Z",
+     "status": "Need More Information"
+    },
+    "482712784": {
+     "m60": 2,
+     "m30": 0,
+     "lastHuman": "2026-11-25T18:29:57Z",
+     "status": "Working"
+    },
+    "477628114": {
+     "m60": 2,
+     "m30": 1,
+     "lastHuman": "2026-11-25T18:50:27Z",
      "status": "Need More Information"
     }
    }
