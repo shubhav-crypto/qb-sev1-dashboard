@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-25T11:22:22+00:00",
+  "generated": "2026-11-25T12:30:25+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 2,
+  "totalCic": 1,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -20,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting for Resolution",
    "lastPublicActivity": "2026-11-24T21:32:46Z",
-   "lastModified": "2026-11-25T10:36:00Z",
+   "lastModified": "2026-11-25T12:07:31Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 7.42,
+   "ageDays": 7.46,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -83,114 +83,9 @@
     "summary": "PG&E Dashboard: 7d. CIC APAC Maninder Singh Mistry. T&P Waiting for Resolution. Status\u2192Need More Information / Waiting on Customer. Last human 08:39 IST. m30=0, m60=0.",
     "error": null
    }
-  },
-  {
-   "caseNum": "484691943",
-   "subject": "Recurring Delays in Voice Call Einstein Conversation Insights Generation",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Air India Limited",
-   "owner": "Nagapavan Kumar Mulinti",
-   "manager": "Nikhil",
-   "created": "2026-11-17T09:19:36Z",
-   "sev1Start": "2026-11-20T10:30:38Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-25T10:38:32Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 8.09,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CKMFKV67K",
-    "channelName": "sev1-484691943-air-india-limited-sig",
-    "channelCreated": "2026-11-20T10:30:45Z",
-    "cicCommander": "Hanain Hafeez",
-    "cicJoinedAt": "2026-11-25T00:56:49Z",
-    "lastHumanTs": "2026-11-25T05:30:00Z",
-    "lastCicTs": "2026-11-25T00:56:49Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 28,
-    "participants": [
-     "Vin Rai",
-     "Alisha Dias",
-     "Nagapavan Kumar Mulinti",
-     "Nikhil Srivastava",
-     "Sanigdha Bhutani",
-     "Ritu Dwivedi",
-     "Poorna Chander Chiliveri",
-     "Sai Vikram Kinnera",
-     "Dima Statz",
-     "Gil Cardenas",
-     "Rachna Singh",
-     "Prateek Sharma",
-     "Tandel Ferrao",
-     "Hanain Hafeez",
-     "Venkata S Rudraraju"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-24T00:03:11Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-25T05:30:00Z",
-      "author": "Hanain Hafeez",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-25T05:22:22Z",
-      "author": "Hanain Hafeez",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-25T05:11:14Z",
-      "author": "Sanigdha Bhutani",
-      "text": ""
-     }
-    ],
-    "summary": "Air India: ECI delay. CIC APAC Hanain Hafeez. Working/In Progress. Last human 11:00 IST. m30=0, m60=0.",
-    "error": null
-   }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-25T09:42:48+00:00",
-   "cases": {
-    "486731196": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-25T08:07:47Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T03:09:24Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-25T05:30:00Z",
-     "status": "Working"
-    },
-    "484963471": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-25T07:56:34Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-25T09:52:43+00:00",
    "cases": {
@@ -417,6 +312,17 @@
      "m30": 0,
      "lastHuman": "2026-11-25T05:30:00Z",
      "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-25T12:30:25+00:00",
+   "cases": {
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T03:09:24Z",
+     "status": "Need More Information"
     }
    }
   }
