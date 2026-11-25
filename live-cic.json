@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-25T08:04:36+00:00",
+  "generated": "2026-11-25T08:12:52+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 4,
@@ -32,13 +32,13 @@
     "channelId": "C0CLELDCS82",
     "channelName": "sev1-486731196-ge-precision-healthcare-llc-sig",
     "channelCreated": "2026-11-24T05:27:22Z",
-    "cicCommander": "Sindhuja Vanamala",
-    "cicJoinedAt": "2026-11-25T01:03:11Z",
-    "lastHumanTs": "2026-11-25T04:57:07Z",
-    "lastCicTs": "2026-11-25T01:03:11Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 68,
+    "cicCommander": "Shubha Vijayaraghavan",
+    "cicJoinedAt": "2026-11-25T08:07:47Z",
+    "lastHumanTs": "2026-11-25T08:07:47Z",
+    "lastCicTs": "2026-11-25T08:07:47Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 69,
     "participants": [
      "Poorna Chander Chiliveri",
      "Sindhuja Vanamala",
@@ -67,6 +67,11 @@
     "backlineEngaged": true,
     "recent": [
      {
+      "ts": "2026-11-25T08:07:47Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     },
+     {
       "ts": "2026-11-25T04:57:07Z",
       "author": "Arvind Kumar Attri",
       "text": ""
@@ -75,14 +80,9 @@
       "ts": "2026-11-25T01:13:07Z",
       "author": "Sindhuja Vanamala",
       "text": ""
-     },
-     {
-      "ts": "2026-11-25T01:07:21Z",
-      "author": "Arvind Kumar Attri",
-      "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare: VF remoting WAD. CIC APAC Sindhuja Vanamala. Status\u2192Waiting on Internal. Last human 10:27 IST. m30=0, m60=0.",
+    "summary": "GE Precision Healthcare: VF remoting WAD (Apex system-mode in API v65). ECS team confirmed WAD, P2 downgrade. Workaround shared: update to API v67 or use 'insert as user'. Customer update given. CIC EMEA Shubha Vijayaraghavan joined 13:37 IST.",
     "error": null
    }
   },
@@ -99,7 +99,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-25T07:02:40Z",
+   "lastModified": "2026-11-25T08:11:55Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -310,29 +310,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-25T06:13:03+00:00",
-   "cases": {
-    "486731196": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T04:57:07Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T03:09:24Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-25T05:30:00Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-25T06:22:25+00:00",
    "cases": {
@@ -576,6 +553,35 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-25T04:57:07Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T03:09:24Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-25T05:30:00Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 2,
+     "m30": 1,
+     "lastHuman": "2026-11-25T07:56:34Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-25T08:12:52+00:00",
+   "cases": {
+    "486731196": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-25T08:07:47Z",
      "status": "Working"
     },
     "484884227": {
