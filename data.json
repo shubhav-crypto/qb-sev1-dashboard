@@ -29626,6 +29626,109 @@
           "bridgeNA": false
         }
       ]
+    },
+    {
+      "date": "2026-11-25",
+      "label": "Nov 25",
+      "dayOfWeek": "Tue",
+      "isWeekend": false,
+      "manager": "Jyothirmayee",
+      "canvasId": null,
+      "eodDone": true,
+      "callouts": [],
+      "cases": [
+        {
+          "caseNum": "487064776",
+          "account": "Autodesk, Inc.",
+          "product": "Digital Engagement",
+          "timeIST": "2:50 PM",
+          "manager": "Jyothirmayee",
+          "isRed": false,
+          "ack": null,
+          "resolve": "43s",
+          "channelEngage": "16m 48s",
+          "bridgeWithin15m": false,
+          "bridgeNA": false
+        },
+        {
+          "caseNum": "487068934",
+          "account": "Emerson FLMC",
+          "product": "Email Delivery & Desktop Integrations",
+          "timeIST": "3:10 PM",
+          "manager": "Jyothirmayee",
+          "isRed": false,
+          "ack": null,
+          "resolve": "20s",
+          "channelEngage": "6m 55s",
+          "bridgeWithin15m": true,
+          "bridgeNA": false
+        },
+        {
+          "caseNum": "487071965",
+          "account": "Autodesk, Inc.",
+          "product": "Developer Support",
+          "timeIST": "3:25 PM",
+          "manager": "Jyothirmayee",
+          "isRed": false,
+          "ack": null,
+          "resolve": "19s",
+          "channelEngage": "6m 29s",
+          "bridgeWithin15m": true,
+          "bridgeNA": false
+        },
+        {
+          "caseNum": "487085436",
+          "account": "Autodesk, Inc.",
+          "product": "Digital Engagement",
+          "timeIST": "4:32 PM",
+          "manager": "Jyothirmayee",
+          "isRed": false,
+          "ack": null,
+          "resolve": "20s",
+          "channelEngage": "52s",
+          "bridgeWithin15m": true,
+          "bridgeNA": false
+        },
+        {
+          "caseNum": "476153774",
+          "account": "Philips Electronics Nederland B.V (M2O)",
+          "product": "How-to, Setup, Configuration, Data Management",
+          "timeIST": "4:45 PM",
+          "manager": "Jyothirmayee",
+          "isRed": false,
+          "ack": "29s",
+          "resolve": "35s",
+          "channelEngage": "1m 53s",
+          "bridgeWithin15m": true,
+          "bridgeNA": false
+        },
+        {
+          "caseNum": "487116971",
+          "account": "Randstad B.V. - R-One Northern European org",
+          "product": "Developer Support",
+          "timeIST": "7:08 PM",
+          "manager": "Jyothirmayee",
+          "isRed": false,
+          "ack": null,
+          "resolve": "25s",
+          "channelEngage": "1m 17s",
+          "bridgeWithin15m": true,
+          "bridgeNA": false
+        },
+        {
+          "caseNum": "479917920",
+          "account": "Sirius XM Radio LLC",
+          "product": "Service Cloud Voice",
+          "timeIST": "7:12 PM",
+          "manager": "Jyothirmayee",
+          "isRed": false,
+          "ack": null,
+          "resolve": "43s",
+          "channelEngage": "2m 21s",
+          "bridgeWithin15m": true,
+          "bridgeNA": false
+        }
+      ]
     }
   ],
   "generated": "2026-11-20T00:00:00+05:30"
