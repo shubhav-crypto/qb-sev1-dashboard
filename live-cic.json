@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-25T08:02:47+00:00",
+  "generated": "2026-11-25T08:04:36+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 4,
@@ -249,7 +249,7 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-24T22:22:58Z",
-   "lastModified": "2026-11-25T07:47:00Z",
+   "lastModified": "2026-11-25T08:03:22Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -265,9 +265,9 @@
     "cicJoinedAt": "2026-11-25T07:46:51Z",
     "lastHumanTs": "2026-11-25T07:56:34Z",
     "lastCicTs": "2026-11-25T07:46:51Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 5,
-    "humanMsgLast24h": 22,
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 23,
     "participants": [
      "Gianlucantonio Mastrogiacomo",
      "Mallikarjuna Burra",
@@ -310,29 +310,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-25T06:02:20+00:00",
-   "cases": {
-    "486731196": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T04:57:07Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T03:09:24Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-25T05:30:00Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-25T06:13:03+00:00",
    "cases": {
@@ -587,6 +564,35 @@
     "484963471": {
      "m60": 5,
      "m30": 2,
+     "lastHuman": "2026-11-25T07:56:34Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-25T08:04:36+00:00",
+   "cases": {
+    "486731196": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T04:57:07Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T03:09:24Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-25T05:30:00Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 2,
+     "m30": 1,
      "lastHuman": "2026-11-25T07:56:34Z",
      "status": "Working"
     }
