@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-25T07:32:25+00:00",
+  "generated": "2026-11-25T07:34:49+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 3,
@@ -20,7 +20,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-25T06:41:27Z",
+   "lastModified": "2026-11-25T06:57:48Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -99,7 +99,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-25T06:25:29Z",
+   "lastModified": "2026-11-25T07:02:40Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -238,35 +238,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-24T16:11:11+00:00",
-   "cases": {
-    "486833470": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T14:00:23Z",
-     "status": "Need More Information"
-    },
-    "486731196": {
-     "m60": 4,
-     "m30": 2,
-     "lastHuman": "2026-11-24T16:09:17Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 3,
-     "m30": 2,
-     "lastHuman": "2026-11-24T15:30:26Z",
-     "status": "Need More Information"
-    },
-    "484691943": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-24T12:56:13Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-24T16:13:19+00:00",
    "cases": {
@@ -523,6 +494,29 @@
   },
   {
    "ts": "2026-11-25T07:32:25+00:00",
+   "cases": {
+    "486731196": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T04:57:07Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T03:09:24Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-25T05:30:00Z",
+     "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-25T07:34:49+00:00",
    "cases": {
     "486731196": {
      "m60": 0,
