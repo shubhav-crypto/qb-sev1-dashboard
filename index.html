@@ -1117,9 +1117,15 @@ function downloadMho(){
     const age=ghoAgeStr(c.created,c.sev1Start);
     const slackUrl=s.channelId?'https://salesforce-internal.slack.com/archives/'+s.channelId:'';
     const flags=e.fl.map(function(f){return '<li style="color:'+(f.sev==='crit'?'#dc2626':'#d97706')+'">'+f.k+'</li>';}).join('');
-    const summary=s.summary||'No summary captured yet.';
+    // Strip monitor-internal noise before rendering in handover doc
+    const summary=(s.summary||'No summary captured yet.')
+      .replace(/\bm30=\d+,?\s*m60=\d+\.?/gi,'')
+      .replace(/Last human \d{1,2}:\d{2} IST\.?/gi,'')
+      .replace(/Quiet since \d{1,2}:\d{2} IST\.?/gi,'')
+      .replace(/\s{2,}/g,' ').trim().replace(/\.\s*$/,'')+'.'
+      .replace(/^\.$/,'No summary captured yet.');
     // Split summary into "what happened this geo" vs "pending/next action"
-    const sumSentences=(summary||'').split(/(?<=\.)\s+/);
+    const sumSentences=summary.split(/(?<=\.)\s+/);
     const pendingKeywords=/next|await|waiting|due|expected|pending|check|follow|scheduled|update due|plan|receiving/i;
     const happenedSents=sumSentences.filter(function(s){return !pendingKeywords.test(s);});
     const pendingSents=sumSentences.filter(function(s){return pendingKeywords.test(s);});
