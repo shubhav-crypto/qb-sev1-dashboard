@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-25T10:02:27+00:00",
+  "generated": "2026-11-25T10:08:50+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 4,
+  "totalCic": 3,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -20,7 +20,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-25T09:55:43Z",
+   "lastModified": "2026-11-25T07:52:41Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -32,13 +32,13 @@
     "channelId": "C0CLELDCS82",
     "channelName": "sev1-486731196-ge-precision-healthcare-llc-sig",
     "channelCreated": "2026-11-24T05:27:22Z",
-    "cicCommander": "Shubha Vijayaraghavan",
-    "cicJoinedAt": "2026-11-25T08:07:47Z",
-    "lastHumanTs": "2026-11-25T08:07:47Z",
-    "lastCicTs": "2026-11-25T08:07:47Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 1,
-    "humanMsgLast24h": 69,
+    "cicCommander": "Sindhuja Vanamala",
+    "cicJoinedAt": "2026-11-25T01:03:11Z",
+    "lastHumanTs": "2026-11-25T04:57:07Z",
+    "lastCicTs": "2026-11-25T01:03:11Z",
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
+    "humanMsgLast24h": 68,
     "participants": [
      "Poorna Chander Chiliveri",
      "Sindhuja Vanamala",
@@ -67,11 +67,6 @@
     "backlineEngaged": true,
     "recent": [
      {
-      "ts": "2026-11-25T08:07:47Z",
-      "author": "Shubha Vijayaraghavan",
-      "text": ""
-     },
-     {
       "ts": "2026-11-25T04:57:07Z",
       "author": "Arvind Kumar Attri",
       "text": ""
@@ -80,17 +75,22 @@
       "ts": "2026-11-25T01:13:07Z",
       "author": "Sindhuja Vanamala",
       "text": ""
+     },
+     {
+      "ts": "2026-11-25T01:07:21Z",
+      "author": "Arvind Kumar Attri",
+      "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare: VF remoting WAD (Apex system-mode in API v65). ECS team confirmed WAD, P2 downgrade. Workaround shared: update to API v67 or use 'insert as user'. Customer update given. CIC EMEA Shubha Vijayaraghavan joined 13:37 IST.",
+    "summary": "GE Precision Healthcare: VF remoting WAD. CIC APAC Sindhuja Vanamala. Status\u2192Waiting on Internal. Last human 10:27 IST. m30=0, m60=0.",
     "error": null
    }
   },
   {
    "caseNum": "484884227",
    "subject": "Dashboard Latency occurred in Production and UAT",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
+   "status": "Working",
+   "subStatus": "In Progress",
    "account": "Pacific Gas & Electric Company",
    "owner": "Rahul Raj Varla",
    "manager": "Rohit",
@@ -99,7 +99,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-25T09:42:13Z",
+   "lastModified": "2026-11-25T07:02:40Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -158,7 +158,7 @@
       "text": ""
      }
     ],
-    "summary": "PG&E Dashboard: 7d. CIC APAC Maninder Singh Mistry. Rollback done, latency persists. Status\u2192Need More Information / Waiting on Customer.",
+    "summary": "PG&E Dashboard: 7d. CIC APAC Maninder Singh Mistry. Rollback done, latency persists. Status\u2192Working/In Progress. Last human 08:39 IST. m30=0, m60=0.",
     "error": null
    }
   },
@@ -175,7 +175,7 @@
    "cicFlag": true,
    "cicSubstatus": "T&P - Waiting on Bug Fix",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-25T09:04:47Z",
+   "lastModified": "2026-11-25T05:54:02Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -232,113 +232,12 @@
       "text": ""
      }
     ],
-    "summary": "Air India: ECI delay, job running. CIC APAC Hanain Hafeez. Dima Statz: job completes in 2-3h (from 09:14 IST). Last human 11:00 IST.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "484963471",
-   "subject": "Repeated instance as of #481055367",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
-   "account": "Bank of America, N.A.",
-   "owner": "Venkata Ravi chand Repalle",
-   "manager": "Arvind",
-   "created": "2026-11-18T08:01:02Z",
-   "sev1Start": "2026-11-24T08:36:32Z",
-   "cicFlag": true,
-   "cicSubstatus": "Support - Internal Troubleshooting",
-   "lastPublicActivity": "2026-11-24T22:22:58Z",
-   "lastModified": "2026-11-25T09:45:20Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 7,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CLA0XFX19",
-    "channelName": "sev1-484963471-bank-of-america-na-sig",
-    "channelCreated": "2026-11-24T08:01:19Z",
-    "cicCommander": "Gianlucantonio Mastrogiacomo",
-    "cicJoinedAt": "2026-11-25T07:46:51Z",
-    "lastHumanTs": "2026-11-25T07:56:34Z",
-    "lastCicTs": "2026-11-25T07:46:51Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 2,
-    "humanMsgLast24h": 23,
-    "participants": [
-     "Gianlucantonio Mastrogiacomo",
-     "Mallikarjuna Burra",
-     "Venkata Ravi chand Repalle",
-     "Suman Pal",
-     "Michael Lacey",
-     "Kunal Vaidya",
-     "Vaishali Jaiswal",
-     "Vishwajit Kumar",
-     "Ravindra Ejjada",
-     "Saqlain Afrid Rahman",
-     "Justin Katikmutyan"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-24T22:30:43Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-25T07:56:34Z",
-      "author": "Gianlucantonio Mastrogiacomo",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-25T07:51:29Z",
-      "author": "Mallikarjuna Burra",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-25T07:46:51Z",
-      "author": "Gianlucantonio Mastrogiacomo",
-      "text": ""
-     }
-    ],
-    "summary": "Bank of America: outbound callout slowness, Salesforce\u2192MuleSoft path investigated. Status\u2192Need More Information / Waiting on Customer. CIC EMEA Gianlucantonio Mastrogiacomo.",
+    "summary": "Air India: ECI delay, job running. CIC APAC Hanain Hafeez. Dima Statz: job completes in 2-3h (from 09:14 IST). Last human 11:00 IST. m30=0, m60=1.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-25T08:12:52+00:00",
-   "cases": {
-    "486731196": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-25T08:07:47Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T03:09:24Z",
-     "status": "Working"
-    },
-    "484691943": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-25T05:30:00Z",
-     "status": "Working"
-    },
-    "484963471": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-25T07:56:34Z",
-     "status": "Working"
-    }
-   }
-  },
   {
    "ts": "2026-11-25T08:22:36+00:00",
    "cases": {
@@ -655,6 +554,29 @@
      "m30": 1,
      "lastHuman": "2026-11-25T07:56:34Z",
      "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-25T10:08:50+00:00",
+   "cases": {
+    "486731196": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T04:57:07Z",
+     "status": "Working"
+    },
+    "484884227": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T03:09:24Z",
+     "status": "Working"
+    },
+    "484691943": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-25T05:30:00Z",
+     "status": "Working"
     }
    }
   }
