@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-26T08:12:50+00:00",
+  "generated": "2026-11-26T08:24:14+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 5,
+  "totalCic": 4,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -25,7 +25,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.02,
+   "ageDays": 0.03,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -88,12 +88,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T05:49:31Z",
-   "lastModified": "2026-11-26T07:56:19Z",
+   "lastModified": "2026-11-26T08:16:56Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.2,
+   "ageDays": 0.21,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -153,93 +153,24 @@
    }
   },
   {
-   "caseNum": "487220855",
-   "subject": "Experience Cloud User Email Change returns Insufficient Privileges for standard users",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "eBay - IRIS Main",
-   "owner": "Rushikesh Satpute",
-   "manager": "Vamsi",
-   "created": "2026-11-25T22:22:14Z",
-   "sev1Start": "2026-11-25T22:22:15Z",
-   "cicFlag": true,
-   "cicSubstatus": "Support - Internal Troubleshooting",
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-26T07:31:22Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.39,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CLZG3J3LN",
-    "channelName": "sev1-487220855-ebay-iris-main-sig",
-    "channelCreated": "2026-11-25T22:22:20Z",
-    "cicCommander": "Hugo Chan",
-    "cicJoinedAt": "2026-11-25T22:22:48Z",
-    "lastHumanTs": "2026-11-26T01:42:35Z",
-    "lastCicTs": "2026-11-25T22:22:48Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 12,
-    "participants": [
-     "Hugo Chan",
-     "Harshita Saxena",
-     "Rushikesh Satpute",
-     "Ritu Dwivedi",
-     "Maninder Singh Mistry",
-     "Scott Gilbert",
-     "Sushma Mallikarjunaiah",
-     "Nishitha Mittapally"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-25T22:31:15Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": false,
-    "recent": [
-     {
-      "ts": "2026-11-26T01:42:35Z",
-      "author": "Rushikesh Satpute",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T01:41:20Z",
-      "author": "Hugo Chan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T00:27:03Z",
-      "author": "Hugo Chan",
-      "text": ""
-     }
-    ],
-    "summary": "eBay Exp Cloud email change: 0.4d. CIC APAC Hugo Chan. Support-Internal Troubleshooting. Working/In Progress. Last human 07:12 IST. m30=0, m60=0.",
-    "error": null
-   }
-  },
-  {
    "caseNum": "487064776",
    "subject": "Increased number in chats being abruptly ended by the customers",
    "status": "Working",
    "subStatus": "In Progress",
    "account": "Autodesk, Inc.",
-   "owner": "Parthivi Srivastava",
-   "manager": "Arvind",
+   "owner": "MOHAMMADARBAZ PATEL",
+   "manager": "Mirza",
    "created": "2026-11-25T09:20:36Z",
    "sev1Start": "2026-11-25T09:20:37Z",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-26T07:12:35Z",
-   "lastModified": "2026-11-26T07:38:43Z",
+   "lastPublicActivity": "2026-11-26T08:15:42Z",
+   "lastModified": "2026-11-26T08:20:27Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.93,
+   "ageDays": 0.96,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -292,7 +223,7 @@
       "text": ""
      }
     ],
-    "summary": "Autodesk chats abruptly ended: 0.9d. CIC AMER Rahul Chauhan. Working/In Progress. Last human 23:08 IST. m30=0, m60=0. Red account.",
+    "summary": "Autodesk chats abruptly ended: 0.96d. CIC AMER Rahul Chauhan. Working/In Progress. Last human 23:08 IST. m30=0, m60=0. Red account. Owner reassigned to MOHAMMADARBAZ PATEL.",
     "error": null
    }
   },
@@ -309,12 +240,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-25T10:31:24Z",
-   "lastModified": "2026-11-26T07:59:04Z",
+   "lastModified": "2026-11-26T08:17:09Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 8.0,
+   "ageDays": 8.01,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -371,17 +302,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-25T16:42:18+00:00",
-   "cases": {
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T03:09:24Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-25T16:52:14+00:00",
    "cases": {
@@ -649,6 +569,35 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-26T01:42:35Z",
+     "status": "Working"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T08:24:14+00:00",
+   "cases": {
+    "487331548": {
+     "m60": 4,
+     "m30": 2,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Working"
+    },
+    "487279308": {
+     "m60": 5,
+     "m30": 2,
+     "lastHuman": "2026-11-26T07:12:41Z",
      "status": "Working"
     },
     "487064776": {
