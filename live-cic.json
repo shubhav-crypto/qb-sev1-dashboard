@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-26T09:59:26+00:00",
+  "generated": "2026-11-26T10:10:00+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 10,
@@ -19,13 +19,13 @@
    "sev1Start": "2026-11-26T09:49:42Z",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-26T09:56:05Z",
+   "lastPublicActivity": "2026-11-26T10:08:54Z",
+   "lastModified": "2026-11-26T10:08:55Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0,
+   "ageDays": 0.01,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -77,8 +77,8 @@
   {
    "caseNum": "487355673",
    "subject": "Conga Connected Applications",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Call/Meeting Scheduled",
+   "subStatus": "Manually Scheduled",
    "account": "British American Shared Services (GSD) Limited",
    "owner": "Saurabh Khandagale",
    "manager": "Shubha",
@@ -87,12 +87,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T09:56:00Z",
+   "lastModified": "2026-11-26T09:57:20Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.01,
+   "ageDays": 0.02,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -155,7 +155,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.07,
+   "ageDays": 0.08,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -221,12 +221,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T09:04:53Z",
+   "lastModified": "2026-11-26T10:08:41Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.09,
+   "ageDays": 0.1,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -373,7 +373,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.48,
+   "ageDays": 0.49,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -429,8 +429,8 @@
   {
    "caseNum": "487166860",
    "subject": "Reseller Community Spain - Service Contact and Contact Not Populated After Case Creation",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Call/Meeting Scheduled",
+   "subStatus": "Manually Scheduled",
    "account": "Wolters Kluwer Tax & Accounting EU",
    "owner": "Saipriya Madithati",
    "manager": "Sai Vikram",
@@ -439,12 +439,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T09:53:31Z",
-   "lastModified": "2026-11-26T09:53:32Z",
+   "lastModified": "2026-11-26T10:01:41Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.67,
+   "ageDays": 0.68,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -514,12 +514,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T08:15:42Z",
-   "lastModified": "2026-11-26T09:52:02Z",
+   "lastModified": "2026-11-26T10:03:34Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 1.02,
+   "ageDays": 1.03,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -587,14 +587,14 @@
    "created": "2026-11-24T05:27:15Z",
    "sev1Start": "2026-11-24T05:27:16Z",
    "cicFlag": true,
-   "cicSubstatus": null,
+   "cicSubstatus": "Initial Impact Assessment",
    "lastPublicActivity": "2026-11-26T07:13:28Z",
-   "lastModified": "2026-11-26T09:46:56Z",
+   "lastModified": "2026-11-26T09:58:38Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 2.19,
+   "ageDays": 2.2,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -660,12 +660,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-25T10:31:24Z",
-   "lastModified": "2026-11-26T09:39:24Z",
+   "lastModified": "2026-11-26T10:02:04Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 8.08,
+   "ageDays": 8.09,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -722,47 +722,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-26T08:02:51+00:00",
-   "cases": {
-    "487331548": {
-     "m60": 4,
-     "m30": 2,
-     "lastHuman": "2026-11-26T07:51:23Z",
-     "status": "Working"
-    },
-    "487279308": {
-     "m60": 5,
-     "m30": 2,
-     "lastHuman": "2026-11-26T07:12:41Z",
-     "status": "Working"
-    },
-    "487220855": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T01:42:35Z",
-     "status": "Working"
-    },
-    "487166860": {
-     "m60": 5,
-     "m30": 3,
-     "lastHuman": "2026-11-26T07:41:05Z",
-     "status": "Working"
-    },
-    "487064776": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T17:38:22Z",
-     "status": "Working"
-    },
-    "484963471": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T02:42:23Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-26T08:12:50+00:00",
    "cases": {
@@ -1217,6 +1176,71 @@
      "m30": 0,
      "lastHuman": "2026-11-26T09:15:32Z",
      "status": "Working"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:18:03Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T10:10:00+00:00",
+   "cases": {
+    "487356172": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T09:58:05Z",
+     "status": "Working"
+    },
+    "487355673": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T09:56:38Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "487336670": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:59Z",
+     "status": "Working"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Working"
+    },
+    "487279308": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487220855": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:32Z",
+     "status": "Call/Meeting Scheduled"
     },
     "487064776": {
      "m60": 0,
