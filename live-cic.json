@@ -1,77 +1,86 @@
 {
  "meta": {
-  "generated": "2026-11-26T03:54:42+00:00",
+  "generated": "2026-11-26T07:44:04+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 4,
+  "totalCic": 5,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
   {
-   "caseNum": "487265975",
-   "subject": "Omni Outage in Production",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
-   "account": "Great Wolf Lodge",
-   "owner": "Sheeldarshi Shakya",
-   "manager": "Arvind",
-   "created": "2026-11-26T02:11:43Z",
-   "sev1Start": "2026-11-26T02:11:44Z",
+   "caseNum": "487279308",
+   "subject": "AI feature is missing in Case AI",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Public Service Division, Singapore",
+   "owner": "Stanley Kandaswamy",
+   "manager": "Vamsi",
+   "created": "2026-11-26T03:19:41Z",
+   "sev1Start": "2026-11-26T03:19:43Z",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-26T03:14:16Z",
+   "lastPublicActivity": "2026-11-26T05:49:31Z",
+   "lastModified": "2026-11-26T06:49:39Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.07,
+   "ageDays": 0.18,
    "hasBridge": false,
    "slack": {
     "found": true,
-    "channelId": "C0CLMEJHJGP",
-    "channelName": "sev1-487265975-great-wolf-lodge-sig",
-    "channelCreated": "2026-11-26T02:11:48Z",
-    "cicCommander": "Praveen Kumar Thaduri",
-    "cicJoinedAt": "2026-11-26T02:12:39Z",
-    "lastHumanTs": "2026-11-26T02:56:15Z",
-    "lastCicTs": "2026-11-26T02:12:39Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 2,
-    "humanMsgLast24h": 8,
+    "channelId": "C0CM6UFL9DJ",
+    "channelName": "sev1-487279308-public-service-division-singapore-sig",
+    "channelCreated": "2026-11-26T03:19:48Z",
+    "cicCommander": "Jens Geschwandtner",
+    "cicJoinedAt": "2026-11-26T06:49:42Z",
+    "lastHumanTs": "2026-11-26T07:12:41Z",
+    "lastCicTs": "2026-11-26T06:49:42Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 5,
+    "humanMsgLast24h": 15,
     "participants": [
      "Praveen Kumar Thaduri",
-     "Sheeldarshi Shakya",
-     "Arvind Kumar Attri",
+     "Jens Geschwandtner",
+     "Stanley Kandaswamy",
+     "Vinamra Vishal",
+     "Bhoomika Reddy",
+     "Venkata Ravi chand Repalle",
      "Ritu Dwivedi",
      "Vivek Sharma",
-     "Donna Wehan",
-     "Karen Walker"
+     "Monika Kumari",
+     "Sasi Anjani Kumar Tirumalasetti",
+     "Akhil John",
+     "Zaheer Mohammed",
+     "Derrick Tan",
+     "Arvind Kumar Attri",
+     "Neelkant Vinykant",
+     "Sumit Kumar"
     ],
     "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-26T02:15:37Z",
+    "lastBridgeTs": "2026-11-26T04:06:19Z",
     "customerUpdateGiven": true,
     "nextStepOrEtaStated": true,
     "csmPresent": true,
-    "backlineEngaged": false,
+    "backlineEngaged": true,
     "recent": [
      {
-      "ts": "2026-11-26T02:56:15Z",
-      "author": "Arvind Kumar Attri",
+      "ts": "2026-11-26T07:12:41Z",
+      "author": "Stanley Kandaswamy",
       "text": ""
      },
      {
-      "ts": "2026-11-26T02:54:47Z",
-      "author": "Sheeldarshi Shakya",
+      "ts": "2026-11-26T07:01:55Z",
+      "author": "Vinamra Vishal",
       "text": ""
      },
      {
-      "ts": "2026-11-26T02:54:42Z",
-      "author": "Sheeldarshi Shakya",
+      "ts": "2026-11-26T06:58:39Z",
+      "author": "Vinamra Vishal",
       "text": ""
      }
     ],
-    "summary": "Great Wolf Lodge Omni: 0.1d. CIC APAC Praveen Kumar Thaduri. NMI/WoC. Last human 08:26 IST. m30=0, m60=2. CIC disengaging.",
+    "summary": "Singapore PSD AI feature missing: 0.2d. CIC EMEA Jens Geschwandtner. Working/In Progress. Last human 12:42 IST. m30=2, m60=5.",
     "error": null
    }
   },
@@ -88,12 +97,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T03:08:08Z",
+   "lastModified": "2026-11-26T07:31:22Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.23,
+   "ageDays": 0.39,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -140,7 +149,156 @@
       "text": ""
      }
     ],
-    "summary": "eBay Exp Cloud email change: 0.2d. CIC APAC Hugo Chan. Support-Internal Troubleshooting. Working/In Progress. Last human 07:12 IST. m30=0, m60=0.",
+    "summary": "eBay Exp Cloud email change: 0.4d. CIC APAC Hugo Chan. Support-Internal Troubleshooting. Working/In Progress. Last human 07:12 IST. m30=0, m60=0.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "487166860",
+   "subject": "Reseller Community Spain - Service Contact and Contact Not Populated After Case Creation",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Wolters Kluwer Tax & Accounting EU",
+   "owner": "RAJASHREE DAS",
+   "manager": "Vamsi",
+   "created": "2026-11-25T17:49:56Z",
+   "sev1Start": "2026-11-26T06:01:34Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": "2026-11-26T07:20:36Z",
+   "lastModified": "2026-11-26T07:34:01Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.58,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CLNQDGC1M",
+    "channelName": "sev1-487166860-wolters-kluwer-tax--accounting-eu-sig",
+    "channelCreated": "2026-11-26T06:01:39Z",
+    "cicCommander": "Poorna Chander Chiliveri",
+    "cicJoinedAt": "2026-11-26T06:02:18Z",
+    "lastHumanTs": "2026-11-26T07:41:05Z",
+    "lastCicTs": "2026-11-26T06:02:18Z",
+    "humanMsgLast30m": 3,
+    "humanMsgLast60m": 5,
+    "humanMsgLast24h": 20,
+    "participants": [
+     "Poorna Chander Chiliveri",
+     "RAJASHREE DAS",
+     "Arvind Kumar Attri",
+     "Ritu Dwivedi",
+     "Vivek Sharma",
+     "Jagadeesh Adaveni",
+     "Ravindra Ejjada",
+     "William Tse",
+     "Lindsay Cirne",
+     "Sean Chen",
+     "Madhuri Revuri",
+     "Dennis Scholten",
+     "Stijn Braspennincx"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-26T06:04:54Z",
+    "customerUpdateGiven": false,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": true,
+    "recent": [
+     {
+      "ts": "2026-11-26T07:41:05Z",
+      "author": "Poorna Chander Chiliveri",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T07:40:44Z",
+      "author": "RAJASHREE DAS",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T07:40:24Z",
+      "author": "Poorna Chander Chiliveri",
+      "text": ""
+     }
+    ],
+    "summary": "Wolters Kluwer Reseller Community: 0.6d. CIC EMEA Poornachander Chiliveri. Working/In Progress. Last human 13:11 IST. m30=3, m60=5.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "487064776",
+   "subject": "Increased number in chats being abruptly ended by the customers",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Autodesk, Inc.",
+   "owner": "Parthivi Srivastava",
+   "manager": "Arvind",
+   "created": "2026-11-25T09:20:36Z",
+   "sev1Start": "2026-11-25T09:20:37Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": "2026-11-26T07:12:35Z",
+   "lastModified": "2026-11-26T07:38:43Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": true,
+   "serviceRestored": false,
+   "ageDays": 0.93,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CLWELGH41",
+    "channelName": "sev1-487064776-autodesk-inc-sig",
+    "channelCreated": "2026-11-25T09:20:42Z",
+    "cicCommander": "Rahul Chauhan",
+    "cicJoinedAt": "2026-11-25T16:37:19Z",
+    "lastHumanTs": "2026-11-25T17:38:22Z",
+    "lastCicTs": "2026-11-25T16:37:19Z",
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
+    "humanMsgLast24h": 15,
+    "participants": [
+     "Srinivas Vully",
+     "Jyothirmayee Ramineni",
+     "MOHAMMADARBAZ PATEL",
+     "Meghana Rao Ravula",
+     "Rahul Chauhan",
+     "Faizan Ahmed",
+     "Akshay Dikare",
+     "Subash Gutala",
+     "Kevin Lin",
+     "Ravi Sankar Kota",
+     "Pramod Kumar Dattatreya",
+     "Parthivi Srivastava",
+     "Balaji Lakshmanan",
+     "Sai Kiran Aravelly"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-25T09:38:47Z",
+    "customerUpdateGiven": true,
+    "nextStepOrEtaStated": true,
+    "csmPresent": false,
+    "backlineEngaged": true,
+    "recent": [
+     {
+      "ts": "2026-11-25T17:38:22Z",
+      "author": "Subash Gutala",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-25T17:14:21Z",
+      "author": "Rahul Chauhan",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-25T17:00:57Z",
+      "author": "Rahul Chauhan",
+      "text": ""
+     }
+    ],
+    "summary": "Autodesk chats abruptly ended: 0.9d. CIC AMER Rahul Chauhan. Working/In Progress. Last human 23:08 IST. m30=0, m60=0. Red account.",
     "error": null
    }
   },
@@ -157,12 +315,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-25T10:31:24Z",
-   "lastModified": "2026-11-26T02:40:30Z",
+   "lastModified": "2026-11-26T07:32:05Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 7.83,
+   "ageDays": 7.99,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -173,8 +331,8 @@
     "cicJoinedAt": "2026-11-25T23:30:30Z",
     "lastHumanTs": "2026-11-26T02:42:23Z",
     "lastCicTs": "2026-11-25T23:30:30Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 1,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 30,
     "participants": [
      "Bharat Karira",
@@ -213,95 +371,12 @@
       "text": ""
      }
     ],
-    "summary": "BofA scheduling callout slow: 7.8d (sev1 2d). CIC APAC Hugo Chan. Support-Internal Troubleshooting. NMI/WoC. Last human 08:12 IST. m30=1, m60=1.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "484954572",
-   "subject": "Sandbox refresh (UAT & SIT) - gack error on partial copy",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Ferguson Enterprises, LLC",
-   "owner": "RAJASHREE DAS",
-   "manager": "Vamsi",
-   "created": "2026-11-18T07:17:05Z",
-   "sev1Start": "2026-11-26T02:32:28Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-26T03:33:41Z",
-   "lastModified": "2026-11-26T03:37:41Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": true,
-   "serviceRestored": false,
-   "ageDays": 7.86,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CM2PRP7NE",
-    "channelName": "sev1-484954572-ferguson-enterprises-llc-sig",
-    "channelCreated": "2026-11-26T02:32:33Z",
-    "cicCommander": "Hanain Hafeez",
-    "cicJoinedAt": "2026-11-26T02:37:50Z",
-    "lastHumanTs": "2026-11-26T03:28:04Z",
-    "lastCicTs": "2026-11-26T02:37:50Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 2,
-    "humanMsgLast24h": 10,
-    "participants": [
-     "Hanain Hafeez",
-     "RAJASHREE DAS",
-     "Arvind Kumar Attri",
-     "Ritu Dwivedi",
-     "Vivek Sharma",
-     "Efrilyn Tejano",
-     "Stephen Congdon",
-     "Elizabeth Music",
-     "Julia Chapman",
-     "Nick Bruni",
-     "Vinay Pratap Singh"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-26T02:50:17Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-26T03:28:04Z",
-      "author": "RAJASHREE DAS",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T03:08:44Z",
-      "author": "Hanain Hafeez",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T02:50:17Z",
-      "author": "RAJASHREE DAS",
-      "text": ""
-     }
-    ],
-    "summary": "Ferguson sandbox refresh gack: 7.9d (sev1 0.3d). CIC APAC Hanain Hafeez. Working/In Progress. Red acct. Last human 08:58 IST. m30=1, m60=2.",
+    "summary": "BofA scheduling callout slow: 8d (sev1 2d). CIC APAC Hugo Chan. Support-Internal Troubleshooting. NMI/WoC. Last human 08:12 IST. m30=0, m60=0.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-25T16:02:20+00:00",
-   "cases": {
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T03:09:24Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-25T16:12:18+00:00",
    "cases": {
@@ -474,6 +549,41 @@
      "m30": 1,
      "lastHuman": "2026-11-26T03:28:04Z",
      "status": "Working"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T07:44:04+00:00",
+   "cases": {
+    "487279308": {
+     "m60": 5,
+     "m30": 2,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487220855": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T01:42:35Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 5,
+     "m30": 3,
+     "lastHuman": "2026-11-26T07:41:05Z",
+     "status": "Working"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
     }
    }
   }
