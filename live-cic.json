@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-26T11:27:23+00:00",
+  "generated": "2026-11-26T11:37:10+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 11,
+  "totalCic": 10,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -25,7 +25,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.03,
+   "ageDays": 0.04,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -95,7 +95,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.04,
+   "ageDays": 0.05,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -147,73 +147,6 @@
    }
   },
   {
-   "caseNum": "487356172",
-   "subject": "Clarification Required on Salesforce Notification Regarding Conga Connected App",
-   "status": "Solution Provided",
-   "subStatus": "Solution Provided",
-   "account": "SP Power Systems Limited",
-   "owner": "Hari Pathak",
-   "manager": "Jyothi",
-   "created": "2026-11-26T09:49:40Z",
-   "sev1Start": "2026-11-26T09:49:42Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-26T10:08:54Z",
-   "lastModified": "2026-11-26T11:16:34Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": true,
-   "ageDays": 0.07,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CM9M2EHFW",
-    "channelName": "sev1-487356172-sp-power-systems-limited-sig",
-    "channelCreated": "2026-11-26T09:49:47Z",
-    "cicCommander": "David Ryan",
-    "cicJoinedAt": "2026-11-26T09:50:18Z",
-    "lastHumanTs": "2026-11-26T09:58:05Z",
-    "lastCicTs": "2026-11-26T09:50:18Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 2,
-    "humanMsgLast24h": 3,
-    "participants": [
-     "David Ryan",
-     "Hari Pathak",
-     "Shubha Vijayaraghavan",
-     "Abdullahi Abdillahi",
-     "Jamie Dunnett",
-     "Divya Sharma"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": false,
-    "nextStepOrEtaStated": false,
-    "csmPresent": true,
-    "backlineEngaged": false,
-    "recent": [
-     {
-      "ts": "2026-11-26T09:58:05Z",
-      "author": "Hari Pathak",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T09:51:33Z",
-      "author": "Shubha Vijayaraghavan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T09:51:21Z",
-      "author": "David Ryan",
-      "text": ""
-     }
-    ],
-    "summary": "SP Power Systems Conga Connected App: 0d. CIC EMEA David Ryan. Working/In Progress. Owner Hari Pathak. Very new case. Conga security advisory.",
-    "error": null
-   }
-  },
-  {
    "caseNum": "487355673",
    "subject": "Conga Connected Applications",
    "status": "Need More Information",
@@ -231,7 +164,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.07,
+   "ageDays": 0.08,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -294,7 +227,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 0.15,
+   "ageDays": 0.16,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -441,7 +374,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.54,
+   "ageDays": 0.55,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -512,7 +445,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.73,
+   "ageDays": 0.74,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -662,7 +595,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 2.25,
+   "ageDays": 2.26,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -733,7 +666,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 8.14,
+   "ageDays": 8.15,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -790,59 +723,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-26T09:27:29+00:00",
-   "cases": {
-    "487336670": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-26T09:15:59Z",
-     "status": "Working"
-    },
-    "487331548": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:51:23Z",
-     "status": "Working"
-    },
-    "487279308": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:12:41Z",
-     "status": "Working"
-    },
-    "487220855": {
-     "m60": 4,
-     "m30": 3,
-     "lastHuman": "2026-11-26T09:13:09Z",
-     "status": "Working"
-    },
-    "487166860": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-26T09:15:32Z",
-     "status": "Working"
-    },
-    "487064776": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T17:38:22Z",
-     "status": "Working"
-    },
-    "486731196": {
-     "m60": 3,
-     "m30": 1,
-     "lastHuman": "2026-11-26T09:18:03Z",
-     "status": "Working"
-    },
-    "484963471": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T02:42:23Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-26T09:36:49+00:00",
    "cases": {
@@ -1561,6 +1441,71 @@
      "m30": 2,
      "lastHuman": "2026-11-26T09:58:05Z",
      "status": "Solution Provided"
+    },
+    "487355673": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T09:56:38Z",
+     "status": "Need More Information"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Working"
+    },
+    "487279308": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487220855": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:32Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:18:03Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T11:37:10+00:00",
+   "cases": {
+    "487367238": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:46:23Z",
+     "status": "Working"
+    },
+    "487363074": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:30:17Z",
+     "status": "Need More Information"
     },
     "487355673": {
      "m60": 1,
