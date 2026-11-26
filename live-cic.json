@@ -1,12 +1,76 @@
 {
  "meta": {
-  "generated": "2026-11-26T12:20:01+00:00",
+  "generated": "2026-11-26T12:32:22+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 11,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "487383890",
+   "subject": "Need help on figuring out which automation closed the case in the system for Case number: 08217011",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "American Honda Motor Co., Inc.",
+   "owner": "Abhimanyu Mandal",
+   "manager": "Shubha",
+   "created": "2026-11-26T12:06:40Z",
+   "sev1Start": "2026-11-26T12:06:42Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-26T12:27:25Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.02,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CM1QB7TEZ",
+    "channelName": "sev1-487383890-american-honda-motor-co-inc-sig",
+    "channelCreated": "2026-11-26T12:06:49Z",
+    "cicCommander": "Srinivas Vully",
+    "cicJoinedAt": "2026-11-26T12:07:15Z",
+    "lastHumanTs": "2026-11-26T12:26:32Z",
+    "lastCicTs": "2026-11-26T12:26:32Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 1,
+    "participants": [
+     "Srinivas Vully",
+     "Abhimanyu Mandal",
+     "Shubha Vijayaraghavan",
+     "Naga Yasaswini D S",
+     "Feyissa Dalu",
+     "Julieth Macias",
+     "Richard Harrington",
+     "Divya Sharma"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": false,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-26T12:26:32Z",
+      "author": "Srinivas Vully",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T12:07:38Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     }
+    ],
+    "summary": "American Honda automation closed case: 0.02d. CIC EMEA Srinivas Vully. Working/In Progress. Owner Abhimanyu Mandal. Very new.",
+    "error": null
+   }
+  },
   {
    "caseNum": "487378223",
    "subject": "Security alert - SFSC access without secure authentication",
@@ -25,7 +89,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.03,
+   "ageDays": 0.04,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -95,7 +159,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 0.04,
+   "ageDays": 0.07,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -165,7 +229,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.08,
+   "ageDays": 0.09,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -217,69 +281,6 @@
    }
   },
   {
-   "caseNum": "487355673",
-   "subject": "Conga Connected Applications",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
-   "account": "British American Shared Services (GSD) Limited",
-   "owner": "Saurabh Khandagale",
-   "manager": "Shubha",
-   "created": "2026-11-26T09:47:16Z",
-   "sev1Start": "2026-11-26T09:47:17Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-26T10:14:25Z",
-   "lastModified": "2026-11-26T12:03:36Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.11,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CM40TCHKQ",
-    "channelName": "sev1-487355673-british-american-shared-services-gsd-limited-sig",
-    "channelCreated": "2026-11-26T09:47:25Z",
-    "cicCommander": "Srinivas Vully",
-    "cicJoinedAt": "2026-11-26T09:48:01Z",
-    "lastHumanTs": "2026-11-26T09:56:38Z",
-    "lastCicTs": "2026-11-26T09:56:38Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 1,
-    "humanMsgLast24h": 2,
-    "participants": [
-     "Srinivas Vully",
-     "Saurabh Khandagale",
-     "Divya Sharma",
-     "Emer Walsh",
-     "Anusha Avula",
-     "James Hickinbottom",
-     "Naga Yasaswini D S"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": false,
-    "nextStepOrEtaStated": false,
-    "csmPresent": true,
-    "backlineEngaged": false,
-    "recent": [
-     {
-      "ts": "2026-11-26T09:56:38Z",
-      "author": "Srinivas Vully",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T09:55:32Z",
-      "author": "Saurabh Khandagale",
-      "text": ""
-     }
-    ],
-    "summary": "British American Shared Services Conga Connected App: 0d. CIC EMEA Srinivas Vully. Working/In Progress. Owner Saurabh Khandagale. Conga security advisory - SF disabled Conga connected app.",
-    "error": null
-   }
-  },
-  {
    "caseNum": "487331548",
    "subject": "LLM_GATEKEEPER 429 rate limit exceeded on Einstein prompt template calls",
    "status": "Need More Information",
@@ -292,12 +293,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T12:16:19Z",
+   "lastModified": "2026-11-26T12:20:23Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 0.19,
+   "ageDays": 0.2,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -366,7 +367,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.35,
+   "ageDays": 0.38,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -444,7 +445,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.58,
+   "ageDays": 0.59,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -515,7 +516,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.77,
+   "ageDays": 0.78,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -585,12 +586,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T12:08:07Z",
-   "lastModified": "2026-11-26T12:15:13Z",
+   "lastModified": "2026-11-26T12:28:55Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 1.12,
+   "ageDays": 1.13,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -736,7 +737,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 8.18,
+   "ageDays": 8.19,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -793,77 +794,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-26T10:20:27+00:00",
-   "cases": {
-    "487360736": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-26T10:17:11Z",
-     "status": "Working"
-    },
-    "487356172": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-26T09:58:05Z",
-     "status": "Working"
-    },
-    "487355673": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-26T09:56:38Z",
-     "status": "Working"
-    },
-    "487336670": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:15:59Z",
-     "status": "Working"
-    },
-    "487331548": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:51:23Z",
-     "status": "Working"
-    },
-    "487279308": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:12:41Z",
-     "status": "Working"
-    },
-    "487220855": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:13:09Z",
-     "status": "Working"
-    },
-    "487166860": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:15:32Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "487064776": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T17:38:22Z",
-     "status": "Working"
-    },
-    "486731196": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:18:03Z",
-     "status": "Working"
-    },
-    "484963471": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T02:42:23Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-26T10:32:33+00:00",
    "cases": {
@@ -1629,6 +1559,77 @@
      "m60": 1,
      "m30": 1,
      "lastHuman": "2026-11-26T09:56:38Z",
+     "status": "Need More Information"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Need More Information"
+    },
+    "487279308": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487220855": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:32Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:18:03Z",
+     "status": "Need More Information"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T12:32:22+00:00",
+   "cases": {
+    "487383890": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T12:26:32Z",
+     "status": "Working"
+    },
+    "487378223": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T11:43:17Z",
+     "status": "Need More Information"
+    },
+    "487367238": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:46:23Z",
+     "status": "Working"
+    },
+    "487363074": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:30:17Z",
      "status": "Need More Information"
     },
     "487331548": {
