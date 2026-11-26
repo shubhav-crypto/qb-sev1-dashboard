@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-26T15:04:12+00:00",
+  "generated": "2026-11-26T15:16:07+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 9,
+  "totalCic": 8,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -82,7 +82,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T13:33:20Z",
-   "lastModified": "2026-11-26T14:44:06Z",
+   "lastModified": "2026-11-26T15:03:23Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
@@ -151,7 +151,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 0.3,
+   "ageDays": 0.31,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -215,12 +215,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T14:27:24Z",
+   "lastModified": "2026-11-26T15:02:34Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.69,
+   "ageDays": 0.7,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -286,12 +286,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-25T16:07:48Z",
-   "lastModified": "2026-11-26T14:56:41Z",
+   "lastModified": "2026-11-26T15:05:38Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.98,
+   "ageDays": 0.99,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -352,7 +352,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.88,
+   "ageDays": 0.89,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -422,12 +422,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T13:57:01Z",
-   "lastModified": "2026-11-26T14:39:00Z",
+   "lastModified": "2026-11-26T15:08:03Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 1.24,
+   "ageDays": 1.25,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -485,77 +485,6 @@
    }
   },
   {
-   "caseNum": "486731196",
-   "subject": "Need all the activity done by the user with username = academytest02@uberip.com",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
-   "account": "GE Precision Healthcare LLC",
-   "owner": "Balu Chennupati",
-   "manager": "Shubha",
-   "created": "2026-11-24T05:27:15Z",
-   "sev1Start": "2026-11-24T05:27:16Z",
-   "cicFlag": true,
-   "cicSubstatus": "Initial Impact Assessment",
-   "lastPublicActivity": "2026-11-26T11:09:00Z",
-   "lastModified": "2026-11-26T14:30:56Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 2.4,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CLELDCS82",
-    "channelName": "sev1-486731196-ge-precision-healthcare-llc-sig",
-    "channelCreated": "2026-11-24T05:27:22Z",
-    "cicCommander": "Srinivas Vully",
-    "cicJoinedAt": "2026-11-26T09:17:05Z",
-    "lastHumanTs": "2026-11-26T09:18:03Z",
-    "lastCicTs": "2026-11-26T09:17:05Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 1,
-    "humanMsgLast24h": 20,
-    "participants": [
-     "Srinivas Vully",
-     "Balu Chennupati",
-     "Meghana Prakash",
-     "Jyothirmayee Ramineni",
-     "Shubha Vijayaraghavan",
-     "Sai Sankar Padamata",
-     "Arvind Kumar Attri",
-     "Ritu Dwivedi",
-     "Lokesh Verma",
-     "Abid Ahmad"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": false,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-26T09:18:03Z",
-      "author": "Balu Chennupati",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T08:41:31Z",
-      "author": "Balu Chennupati",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T08:34:41Z",
-      "author": "Balu Chennupati",
-      "text": ""
-     }
-    ],
-    "summary": "GE Precision Healthcare user activity audit: 2.19d. CIC EMEA Srinivas Vully. Working/In Progress. Owner Balu Chennupati. Last human 14:48 IST. m30=0, m60=1.",
-    "error": null
-   }
-  },
-  {
    "caseNum": "484963471",
    "subject": "Repeated instance as of #481055367",
    "status": "Need More Information",
@@ -573,7 +502,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 8.29,
+   "ageDays": 8.3,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -630,77 +559,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-26T13:03:34+00:00",
-   "cases": {
-    "487388690": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-26T12:49:24Z",
-     "status": "Working"
-    },
-    "487367238": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-26T10:46:23Z",
-     "status": "Working"
-    },
-    "487363074": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-26T10:30:17Z",
-     "status": "Working"
-    },
-    "487331548": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:51:23Z",
-     "status": "Need More Information"
-    },
-    "487279308": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:12:41Z",
-     "status": "Working"
-    },
-    "487220855": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:13:09Z",
-     "status": "Working"
-    },
-    "487140583": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-26T12:40:29Z",
-     "status": "Working"
-    },
-    "487166860": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:15:32Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "487064776": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T17:38:22Z",
-     "status": "Working"
-    },
-    "486731196": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:18:03Z",
-     "status": "Need More Information"
-    },
-    "484963471": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T02:42:23Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-26T13:14:26+00:00",
    "cases": {
@@ -1419,6 +1277,59 @@
      "m30": 0,
      "lastHuman": "2026-11-26T09:18:03Z",
      "status": "Need More Information"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T15:16:07+00:00",
+   "cases": {
+    "487397336": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T13:23:59Z",
+     "status": "Working"
+    },
+    "487388690": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T12:49:24Z",
+     "status": "Working"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Need More Information"
+    },
+    "487220855": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Need More Information"
+    },
+    "487140583": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T12:40:29Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:32Z",
+     "status": "Need More Information"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
     },
     "484963471": {
      "m60": 0,
