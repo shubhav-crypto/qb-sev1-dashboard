@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-26T13:38:43+00:00",
+  "generated": "2026-11-26T13:50:02+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 11,
+  "totalCic": 10,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -82,7 +82,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T13:33:20Z",
-   "lastModified": "2026-11-26T13:33:22Z",
+   "lastModified": "2026-11-26T13:46:04Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
@@ -146,12 +146,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T13:35:10Z",
+   "lastModified": "2026-11-26T13:39:15Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 0.12,
+   "ageDays": 0.13,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -221,7 +221,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 0.24,
+   "ageDays": 0.25,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -273,84 +273,6 @@
    }
   },
   {
-   "caseNum": "487279308",
-   "subject": "AI feature is missing in Case AI",
-   "status": "Working",
-   "subStatus": "Waiting on Internal",
-   "account": "Public Service Division, Singapore",
-   "owner": "Ali Arquam Ansari",
-   "manager": "Mirza",
-   "created": "2026-11-26T03:19:41Z",
-   "sev1Start": "2026-11-26T03:19:43Z",
-   "cicFlag": true,
-   "cicSubstatus": "Support - Internal Troubleshooting",
-   "lastPublicActivity": "2026-11-26T05:49:31Z",
-   "lastModified": "2026-11-26T13:33:20Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.43,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CM6UFL9DJ",
-    "channelName": "sev1-487279308-public-service-division-singapore-sig",
-    "channelCreated": "2026-11-26T03:19:48Z",
-    "cicCommander": "Jens Geschwandtner",
-    "cicJoinedAt": "2026-11-26T06:49:42Z",
-    "lastHumanTs": "2026-11-26T07:12:41Z",
-    "lastCicTs": "2026-11-26T06:49:42Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 15,
-    "participants": [
-     "Praveen Kumar Thaduri",
-     "Jens Geschwandtner",
-     "Stanley Kandaswamy",
-     "Vinamra Vishal",
-     "Bhoomika Reddy",
-     "Venkata Ravi chand Repalle",
-     "Ritu Dwivedi",
-     "Vivek Sharma",
-     "Monika Kumari",
-     "Sasi Anjani Kumar Tirumalasetti",
-     "Akhil John",
-     "Zaheer Mohammed",
-     "Derrick Tan",
-     "Arvind Kumar Attri",
-     "Neelkant Vinykant",
-     "Sumit Kumar",
-     "Ali Arquam Ansari"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-26T04:06:19Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-26T07:12:41Z",
-      "author": "Stanley Kandaswamy",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T07:01:55Z",
-      "author": "Vinamra Vishal",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T06:58:39Z",
-      "author": "Vinamra Vishal",
-      "text": ""
-     }
-    ],
-    "summary": "Singapore PSD AI feature missing: 0.28d. CIC EMEA Jens Geschwandtner. Working/In Progress. cicSubstatus: Support-Internal Troubleshooting. Owner Ali Arquam Ansari. Last human 12:42 IST. m30=0, m60=0.",
-    "error": null
-   }
-  },
-  {
    "caseNum": "487220855",
    "subject": "Experience Cloud User Email Change returns Insufficient Privileges for standard users",
    "status": "Need More Information",
@@ -368,7 +290,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.63,
+   "ageDays": 0.64,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -439,7 +361,7 @@
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.92,
+   "ageDays": 0.93,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -495,12 +417,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T09:53:31Z",
-   "lastModified": "2026-11-26T13:32:19Z",
+   "lastModified": "2026-11-26T13:44:56Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.82,
+   "ageDays": 0.83,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -570,12 +492,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T13:19:09Z",
-   "lastModified": "2026-11-26T13:33:46Z",
+   "lastModified": "2026-11-26T13:39:00Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 1.18,
+   "ageDays": 1.19,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -650,7 +572,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 2.34,
+   "ageDays": 2.35,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -721,7 +643,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 8.23,
+   "ageDays": 8.24,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -778,71 +700,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-26T11:37:10+00:00",
-   "cases": {
-    "487367238": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-26T10:46:23Z",
-     "status": "Working"
-    },
-    "487363074": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-26T10:30:17Z",
-     "status": "Need More Information"
-    },
-    "487355673": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-26T09:56:38Z",
-     "status": "Need More Information"
-    },
-    "487331548": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:51:23Z",
-     "status": "Working"
-    },
-    "487279308": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:12:41Z",
-     "status": "Working"
-    },
-    "487220855": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:13:09Z",
-     "status": "Working"
-    },
-    "487166860": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:15:32Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "487064776": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T17:38:22Z",
-     "status": "Working"
-    },
-    "486731196": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:18:03Z",
-     "status": "Working"
-    },
-    "484963471": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T02:42:23Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-26T11:47:39+00:00",
    "cases": {
@@ -1597,6 +1454,71 @@
      "m30": 0,
      "lastHuman": "2026-11-26T07:12:41Z",
      "status": "Working"
+    },
+    "487220855": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Need More Information"
+    },
+    "487140583": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T12:40:29Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:32Z",
+     "status": "Need More Information"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:18:03Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T13:50:02+00:00",
+   "cases": {
+    "487397336": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T13:23:59Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "487388690": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T12:49:24Z",
+     "status": "Working"
+    },
+    "487367238": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:46:23Z",
+     "status": "Working"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Need More Information"
     },
     "487220855": {
      "m60": 3,
