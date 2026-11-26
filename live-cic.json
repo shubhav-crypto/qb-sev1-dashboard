@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-26T09:06:35+00:00",
+  "generated": "2026-11-26T09:17:53+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 5,
+  "totalCic": 7,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -19,13 +19,13 @@
    "sev1Start": "2026-11-26T08:11:33Z",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-26T09:04:55Z",
+   "lastPublicActivity": "2026-11-26T09:07:11Z",
+   "lastModified": "2026-11-26T09:07:12Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.04,
+   "ageDays": 0.05,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -34,11 +34,11 @@
     "channelCreated": "2026-11-26T08:11:40Z",
     "cicCommander": "Sindhuja Vanamala",
     "cicJoinedAt": "2026-11-26T08:13:33Z",
-    "lastHumanTs": "2026-11-26T08:25:59Z",
+    "lastHumanTs": "2026-11-26T09:15:59Z",
     "lastCicTs": "2026-11-26T08:13:33Z",
-    "humanMsgLast30m": 3,
-    "humanMsgLast60m": 3,
-    "humanMsgLast24h": 5,
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 6,
     "participants": [
      "Sindhuja Vanamala",
      "Baji Shaik",
@@ -59,6 +59,11 @@
     "backlineEngaged": false,
     "recent": [
      {
+      "ts": "2026-11-26T09:15:59Z",
+      "author": "Baji Shaik",
+      "text": ""
+     },
+     {
       "ts": "2026-11-26T08:25:59Z",
       "author": "Shubha Vijayaraghavan",
       "text": ""
@@ -67,14 +72,9 @@
       "ts": "2026-11-26T08:14:44Z",
       "author": "Sindhuja Vanamala",
       "text": ""
-     },
-     {
-      "ts": "2026-11-26T08:14:29Z",
-      "author": "Sindhuja Vanamala",
-      "text": ""
      }
     ],
-    "summary": "LogicMonitor managed package uninstall: 0d. CIC EMEA Sindhuja Vanamala. Working/In Progress. Last human 13:55 IST. m30=3, m60=3. Very fresh.",
+    "summary": "LogicMonitor managed package uninstall: 0.05d. CIC EMEA Sindhuja Vanamala. Working/In Progress. First public activity 09:07Z. Last human 14:45 IST. m30=1, m60=2.",
     "error": null
    }
   },
@@ -143,7 +143,7 @@
       "text": ""
      }
     ],
-    "summary": "Bajaj Finserv Einstein rate limit 429: 0d. CIC EMEA Gianlucantonio Mastrogiacomo. Working/In Progress. Owner\u2192Parag Taluka. Last human 13:21 IST. m30=0, m60=0.",
+    "summary": "Bajaj Finserv Einstein rate limit 429: 0.06d. CIC EMEA Gianlucantonio Mastrogiacomo. Working/In Progress. Owner Parag Taluka. Last human 13:21 IST. m30=0, m60=0. Silent since 13:21.",
     "error": null
    }
   },
@@ -160,12 +160,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T05:49:31Z",
-   "lastModified": "2026-11-26T09:05:04Z",
+   "lastModified": "2026-11-26T09:07:02Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.22,
+   "ageDays": 0.25,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -195,7 +195,8 @@
      "Derrick Tan",
      "Arvind Kumar Attri",
      "Neelkant Vinykant",
-     "Sumit Kumar"
+     "Sumit Kumar",
+     "Ali Arquam Ansari"
     ],
     "bridgeMentioned": true,
     "lastBridgeTs": "2026-11-26T04:06:19Z",
@@ -220,7 +221,153 @@
       "text": ""
      }
     ],
-    "summary": "Singapore PSD AI feature missing: 0.24d. CIC EMEA Jens Geschwandtner. Working/In Progress. Owner\u2192Ali Arquam Ansari. Last human 12:42 IST. m30=0, m60=0.",
+    "summary": "Singapore PSD AI feature missing: 0.25d. CIC EMEA Jens Geschwandtner. Working/In Progress. Owner Ali Arquam Ansari. Last human 12:42 IST. m30=0, m60=0.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "487220855",
+   "subject": "Experience Cloud User Email Change returns Insufficient Privileges for standard users",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "eBay - IRIS Main",
+   "owner": "Baji Shaik",
+   "manager": "Jyothi",
+   "created": "2026-11-25T22:22:14Z",
+   "sev1Start": "2026-11-25T22:22:15Z",
+   "cicFlag": true,
+   "cicSubstatus": "Support - Internal Troubleshooting",
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-26T09:13:24Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.45,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CLZG3J3LN",
+    "channelName": "sev1-487220855-ebay-iris-main-sig",
+    "channelCreated": "2026-11-25T22:22:20Z",
+    "cicCommander": "Dominika Barrett",
+    "cicJoinedAt": "2026-11-26T08:45:23Z",
+    "lastHumanTs": "2026-11-26T09:13:09Z",
+    "lastCicTs": "2026-11-26T08:45:23Z",
+    "humanMsgLast30m": 3,
+    "humanMsgLast60m": 4,
+    "humanMsgLast24h": 20,
+    "participants": [
+     "Hugo Chan",
+     "Dominika Barrett",
+     "Baji Shaik",
+     "Harshita Saxena",
+     "Rushikesh Satpute",
+     "Ritu Dwivedi",
+     "Maninder Singh Mistry",
+     "Scott Gilbert",
+     "Sushma Mallikarjunaiah",
+     "Nishitha Mittapally"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-26T04:01:15Z",
+    "customerUpdateGiven": true,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-26T09:13:09Z",
+      "author": "Baji Shaik",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T08:46:19Z",
+      "author": "Dominika Barrett",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T05:18:00Z",
+      "author": "Hugo Chan",
+      "text": ""
+     }
+    ],
+    "summary": "eBay Exp Cloud email change: 0.45d. CIC EMEA Dominika Barrett (handover from Hugo Chan). Support-Internal Troubleshooting. Owner Baji Shaik. Last human 14:43 IST. m30=3, m60=4.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "487166860",
+   "subject": "Reseller Community Spain - Service Contact and Contact Not Populated After Case Creation",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Wolters Kluwer Tax & Accounting EU",
+   "owner": "Saipriya Madithati",
+   "manager": "Sai Vikram",
+   "created": "2026-11-25T17:49:56Z",
+   "sev1Start": "2026-11-26T06:01:34Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": "2026-11-26T07:20:36Z",
+   "lastModified": "2026-11-26T09:15:51Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.64,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CLNQDGC1M",
+    "channelName": "sev1-487166860-wolters-kluwer-tax--accounting-eu-sig",
+    "channelCreated": "2026-11-26T06:01:39Z",
+    "cicCommander": "Raj Lakshman",
+    "cicJoinedAt": "2026-11-26T08:46:15Z",
+    "lastHumanTs": "2026-11-26T09:15:32Z",
+    "lastCicTs": "2026-11-26T08:46:15Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 15,
+    "participants": [
+     "Raj Lakshman",
+     "Poorna Chander Chiliveri",
+     "Saipriya Madithati",
+     "Ravindra Ejjada",
+     "Jagadeesh Adaveni",
+     "RAJASHREE DAS",
+     "Arvind Kumar Attri",
+     "William Tse",
+     "Dennis Scholten",
+     "Vivek Sharma",
+     "Lindsay Cirne",
+     "Sean Chen",
+     "Madhuri Revuri",
+     "Ritu Dwivedi"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-26T06:04:54Z",
+    "customerUpdateGiven": true,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": true,
+    "recent": [
+     {
+      "ts": "2026-11-26T09:15:32Z",
+      "author": "Saipriya Madithati",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T08:27:48Z",
+      "author": "Poorna Chander Chiliveri",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T07:55:54Z",
+      "author": "Poorna Chander Chiliveri",
+      "text": ""
+     }
+    ],
+    "summary": "Wolters Kluwer reseller community Spain: 0.64d (sev1 0.13d). CIC EMEA Raj Lakshman. Working/In Progress. Last human 14:45 IST. m30=1, m60=1. Active investigation.",
     "error": null
    }
   },
@@ -242,7 +389,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.99,
+   "ageDays": 1.0,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -295,7 +442,7 @@
       "text": ""
      }
     ],
-    "summary": "Autodesk chats abruptly ended: 0.97d. CIC AMER Rahul Chauhan. Working/In Progress. Last human 23:08 IST. m30=0, m60=0. Red account.",
+    "summary": "Autodesk chats abruptly ended: 1d. CIC AMER Rahul Chauhan. Working/In Progress. Last human 23:08 IST. m30=0, m60=0. Red account. Silent >21h.",
     "error": null
    }
   },
@@ -317,7 +464,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 8.02,
+   "ageDays": 8.05,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -368,41 +515,12 @@
       "text": ""
      }
     ],
-    "summary": "BofA scheduling callout slow: 8d (sev1 2d). CIC APAC Hugo Chan. Owner\u2192Chiya Sharnagat. NMI/WoC. Last human 08:12 IST. m30=0, m60=0.",
+    "summary": "BofA scheduling callout slow: 8d (sev1 2d). CIC APAC Hugo Chan. Owner Chiya Sharnagat. NMI/WoC. Last human 08:12 IST. m30=0, m60=0.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-25T18:53:12+00:00",
-   "cases": {
-    "487064776": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-25T17:38:22Z",
-     "status": "Working"
-    },
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T03:09:24Z",
-     "status": "Need More Information"
-    },
-    "482712784": {
-     "m60": 2,
-     "m30": 0,
-     "lastHuman": "2026-11-25T18:29:57Z",
-     "status": "Working"
-    },
-    "477628114": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-25T18:50:27Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-25T19:02:27+00:00",
    "cases": {
@@ -766,6 +884,53 @@
      "m60": 0,
      "m30": 0,
      "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T09:17:53+00:00",
+   "cases": {
+    "487336670": {
+     "m60": 2,
+     "m30": 1,
+     "lastHuman": "2026-11-26T09:15:59Z",
+     "status": "Working"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Working"
+    },
+    "487279308": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487220855": {
+     "m60": 4,
+     "m30": 3,
+     "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T09:15:32Z",
      "status": "Working"
     },
     "487064776": {
