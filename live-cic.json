@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-26T08:55:48+00:00",
+  "generated": "2026-11-26T09:06:35+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 5,
@@ -20,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T08:54:32Z",
+   "lastModified": "2026-11-26T09:04:55Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.03,
+   "ageDays": 0.04,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -91,12 +91,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T08:26:01Z",
+   "lastModified": "2026-11-26T09:04:53Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.03,
+   "ageDays": 0.06,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -153,14 +153,14 @@
    "status": "Working",
    "subStatus": "In Progress",
    "account": "Public Service Division, Singapore",
-   "owner": "Stanley Kandaswamy",
-   "manager": "Vamsi",
+   "owner": "Ali Arquam Ansari",
+   "manager": "Mirza",
    "created": "2026-11-26T03:19:41Z",
    "sev1Start": "2026-11-26T03:19:43Z",
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T05:49:31Z",
-   "lastModified": "2026-11-26T08:24:19Z",
+   "lastModified": "2026-11-26T09:05:04Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -220,7 +220,7 @@
       "text": ""
      }
     ],
-    "summary": "Singapore PSD AI feature missing: 0.22d. CIC EMEA Jens Geschwandtner. Working/In Progress. Last human 12:42 IST. m30=0, m60=0.",
+    "summary": "Singapore PSD AI feature missing: 0.24d. CIC EMEA Jens Geschwandtner. Working/In Progress. Owner\u2192Ali Arquam Ansari. Last human 12:42 IST. m30=0, m60=0.",
     "error": null
    }
   },
@@ -237,12 +237,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T08:15:42Z",
-   "lastModified": "2026-11-26T08:49:42Z",
+   "lastModified": "2026-11-26T08:59:33Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.98,
+   "ageDays": 0.99,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -374,17 +374,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-25T17:45:01+00:00",
-   "cases": {
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T03:09:24Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-25T18:53:12+00:00",
    "cases": {
@@ -725,6 +714,41 @@
   },
   {
    "ts": "2026-11-26T08:55:48+00:00",
+   "cases": {
+    "487336670": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-26T08:25:59Z",
+     "status": "Working"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Working"
+    },
+    "487279308": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T09:06:35+00:00",
    "cases": {
     "487336670": {
      "m60": 3,
