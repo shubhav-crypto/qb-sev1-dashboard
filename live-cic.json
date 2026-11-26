@@ -1,12 +1,142 @@
 {
  "meta": {
-  "generated": "2026-11-26T09:47:14+00:00",
+  "generated": "2026-11-26T09:59:26+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 8,
+  "totalCic": 10,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "487356172",
+   "subject": "Clarification Required on Salesforce Notification Regarding Conga Connected App",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "SP Power Systems Limited",
+   "owner": "Hari Pathak",
+   "manager": "Jyothi",
+   "created": "2026-11-26T09:49:40Z",
+   "sev1Start": "2026-11-26T09:49:42Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-26T09:56:05Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CM9M2EHFW",
+    "channelName": "sev1-487356172-sp-power-systems-limited-sig",
+    "channelCreated": "2026-11-26T09:49:47Z",
+    "cicCommander": "David Ryan",
+    "cicJoinedAt": "2026-11-26T09:50:18Z",
+    "lastHumanTs": "2026-11-26T09:58:05Z",
+    "lastCicTs": "2026-11-26T09:50:18Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 3,
+    "participants": [
+     "David Ryan",
+     "Hari Pathak",
+     "Shubha Vijayaraghavan",
+     "Abdullahi Abdillahi",
+     "Jamie Dunnett",
+     "Divya Sharma"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": false,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-26T09:58:05Z",
+      "author": "Hari Pathak",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T09:51:33Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T09:51:21Z",
+      "author": "David Ryan",
+      "text": ""
+     }
+    ],
+    "summary": "SP Power Systems Conga Connected App: 0d. CIC EMEA David Ryan. Working/In Progress. Owner Hari Pathak. Very new case. Conga security advisory.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "487355673",
+   "subject": "Conga Connected Applications",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "British American Shared Services (GSD) Limited",
+   "owner": "Saurabh Khandagale",
+   "manager": "Shubha",
+   "created": "2026-11-26T09:47:16Z",
+   "sev1Start": "2026-11-26T09:47:17Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-26T09:56:00Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.01,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CM40TCHKQ",
+    "channelName": "sev1-487355673-british-american-shared-services-gsd-limited-sig",
+    "channelCreated": "2026-11-26T09:47:25Z",
+    "cicCommander": "Srinivas Vully",
+    "cicJoinedAt": "2026-11-26T09:48:01Z",
+    "lastHumanTs": "2026-11-26T09:56:38Z",
+    "lastCicTs": "2026-11-26T09:56:38Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 2,
+    "participants": [
+     "Srinivas Vully",
+     "Saurabh Khandagale",
+     "Divya Sharma",
+     "Emer Walsh",
+     "Anusha Avula",
+     "James Hickinbottom",
+     "Naga Yasaswini D S"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": false,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-26T09:56:38Z",
+      "author": "Srinivas Vully",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T09:55:32Z",
+      "author": "Saurabh Khandagale",
+      "text": ""
+     }
+    ],
+    "summary": "British American Shared Services Conga Connected App: 0d. CIC EMEA Srinivas Vully. Working/In Progress. Owner Saurabh Khandagale. Conga security advisory - SF disabled Conga connected app.",
+    "error": null
+   }
+  },
   {
    "caseNum": "487336670",
    "subject": "Uninstalling managed Package - 'Lightening Parter Management'",
@@ -25,7 +155,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.05,
+   "ageDays": 0.07,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -36,8 +166,8 @@
     "cicJoinedAt": "2026-11-26T08:13:33Z",
     "lastHumanTs": "2026-11-26T09:15:59Z",
     "lastCicTs": "2026-11-26T08:13:33Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 2,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 1,
     "humanMsgLast24h": 6,
     "participants": [
      "Sindhuja Vanamala",
@@ -74,7 +204,7 @@
       "text": ""
      }
     ],
-    "summary": "LogicMonitor managed package uninstall: 0.05d. CIC EMEA Sindhuja Vanamala. Working/In Progress. First public activity 09:07Z. Last human 14:45 IST. m30=1, m60=2.",
+    "summary": "LogicMonitor managed package uninstall: 0.07d. CIC EMEA Sindhuja Vanamala. Working/In Progress. First public activity 09:07Z. Last human 14:45 IST. m30=0, m60=1.",
     "error": null
    }
   },
@@ -96,7 +226,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.07,
+   "ageDays": 0.09,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -143,7 +273,7 @@
       "text": ""
      }
     ],
-    "summary": "Bajaj Finserv Einstein rate limit 429: 0.06d. CIC EMEA Gianlucantonio Mastrogiacomo. Working/In Progress. Owner Parag Taluka. Last human 13:21 IST. m30=0, m60=0. Silent since 13:21.",
+    "summary": "Bajaj Finserv Einstein rate limit 429: 0.09d. CIC EMEA Gianlucantonio Mastrogiacomo. Working/In Progress. Owner Parag Taluka. Last human 13:21 IST. m30=0, m60=0. Silent since 13:21.",
     "error": null
    }
   },
@@ -158,14 +288,14 @@
    "created": "2026-11-26T03:19:41Z",
    "sev1Start": "2026-11-26T03:19:43Z",
    "cicFlag": true,
-   "cicSubstatus": null,
+   "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-26T05:49:31Z",
-   "lastModified": "2026-11-26T09:07:02Z",
+   "lastModified": "2026-11-26T09:55:32Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.25,
+   "ageDays": 0.28,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -221,7 +351,7 @@
       "text": ""
      }
     ],
-    "summary": "Singapore PSD AI feature missing: 0.25d. CIC EMEA Jens Geschwandtner. Working/In Progress. Owner Ali Arquam Ansari. Last human 12:42 IST. m30=0, m60=0.",
+    "summary": "Singapore PSD AI feature missing: 0.28d. CIC EMEA Jens Geschwandtner. Working/In Progress. cicSubstatus: Support-Internal Troubleshooting. Owner Ali Arquam Ansari. Last human 12:42 IST. m30=0, m60=0.",
     "error": null
    }
   },
@@ -254,8 +384,8 @@
     "cicJoinedAt": "2026-11-26T08:45:23Z",
     "lastHumanTs": "2026-11-26T09:13:09Z",
     "lastCicTs": "2026-11-26T08:45:23Z",
-    "humanMsgLast30m": 3,
-    "humanMsgLast60m": 4,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 3,
     "humanMsgLast24h": 20,
     "participants": [
      "Hugo Chan",
@@ -292,7 +422,7 @@
       "text": ""
      }
     ],
-    "summary": "eBay Exp Cloud email change: 0.45d. CIC EMEA Dominika Barrett (handover from Hugo Chan). Support-Internal Troubleshooting. Owner Baji Shaik. Last human 14:43 IST. m30=3, m60=4.",
+    "summary": "eBay Exp Cloud email change: 0.48d. CIC EMEA Dominika Barrett. Support-Internal Troubleshooting. Owner Baji Shaik. Last human 14:43 IST. m30=0, m60=3.",
     "error": null
    }
   },
@@ -308,13 +438,13 @@
    "sev1Start": "2026-11-26T06:01:34Z",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-26T07:20:36Z",
-   "lastModified": "2026-11-26T09:28:47Z",
+   "lastPublicActivity": "2026-11-26T09:53:31Z",
+   "lastModified": "2026-11-26T09:53:32Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.66,
+   "ageDays": 0.67,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -325,7 +455,7 @@
     "cicJoinedAt": "2026-11-26T08:46:15Z",
     "lastHumanTs": "2026-11-26T09:15:32Z",
     "lastCicTs": "2026-11-26T08:46:15Z",
-    "humanMsgLast30m": 1,
+    "humanMsgLast30m": 0,
     "humanMsgLast60m": 1,
     "humanMsgLast24h": 15,
     "participants": [
@@ -367,7 +497,7 @@
       "text": ""
      }
     ],
-    "summary": "Wolters Kluwer reseller community Spain: 0.64d (sev1 0.13d). CIC EMEA Raj Lakshman. Working/In Progress. Last human 14:45 IST. m30=1, m60=1. Active investigation.",
+    "summary": "Wolters Kluwer reseller community Spain: 0.67d (sev1 0.16d). CIC EMEA Raj Lakshman. Working/In Progress. Last public 15:23 IST. m30=0, m60=1.",
     "error": null
    }
   },
@@ -384,7 +514,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T08:15:42Z",
-   "lastModified": "2026-11-26T09:39:57Z",
+   "lastModified": "2026-11-26T09:52:02Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
@@ -442,7 +572,7 @@
       "text": ""
      }
     ],
-    "summary": "Autodesk chats abruptly ended: 1d. CIC AMER Rahul Chauhan. Working/In Progress. Last human 23:08 IST. m30=0, m60=0. Red account. Silent >21h.",
+    "summary": "Autodesk chats abruptly ended: 1.02d. CIC AMER Rahul Chauhan. Working/In Progress. Last human 23:08 IST. m30=0, m60=0. Red account. Silent >21h.",
     "error": null
    }
   },
@@ -459,12 +589,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T07:13:28Z",
-   "lastModified": "2026-11-26T09:28:32Z",
+   "lastModified": "2026-11-26T09:46:56Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 2.17,
+   "ageDays": 2.19,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -475,8 +605,8 @@
     "cicJoinedAt": "2026-11-26T09:17:05Z",
     "lastHumanTs": "2026-11-26T09:18:03Z",
     "lastCicTs": "2026-11-26T09:17:05Z",
-    "humanMsgLast30m": 1,
-    "humanMsgLast60m": 3,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 1,
     "humanMsgLast24h": 20,
     "participants": [
      "Srinivas Vully",
@@ -513,7 +643,7 @@
       "text": ""
      }
     ],
-    "summary": "GE Precision Healthcare user activity audit: 2.17d. CIC EMEA Srinivas Vully (just joined). Working/In Progress. Product WAD confirmed, waiting INV. Last human 14:48 IST. m30=1, m60=3.",
+    "summary": "GE Precision Healthcare user activity audit: 2.19d. CIC EMEA Srinivas Vully. Working/In Progress. Owner Balu Chennupati. Last human 14:48 IST. m30=0, m60=1.",
     "error": null
    }
   },
@@ -535,7 +665,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 8.07,
+   "ageDays": 8.08,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -586,53 +716,12 @@
       "text": ""
      }
     ],
-    "summary": "BofA scheduling callout slow: 8d (sev1 2d). CIC APAC Hugo Chan. Owner Chiya Sharnagat. NMI/WoC. Last human 08:12 IST. m30=0, m60=0.",
+    "summary": "BofA scheduling callout slow: 8.08d (sev1 2d). CIC APAC Hugo Chan. Owner Chiya Sharnagat. NMI/WoC. Last human 08:12 IST. m30=0, m60=0.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-26T07:52:59+00:00",
-   "cases": {
-    "487331548": {
-     "m60": 4,
-     "m30": 2,
-     "lastHuman": "2026-11-26T07:51:23Z",
-     "status": "Working"
-    },
-    "487279308": {
-     "m60": 5,
-     "m30": 2,
-     "lastHuman": "2026-11-26T07:12:41Z",
-     "status": "Working"
-    },
-    "487220855": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T01:42:35Z",
-     "status": "Working"
-    },
-    "487166860": {
-     "m60": 5,
-     "m30": 3,
-     "lastHuman": "2026-11-26T07:41:05Z",
-     "status": "Working"
-    },
-    "487064776": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T17:38:22Z",
-     "status": "Working"
-    },
-    "484963471": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T02:42:23Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-26T08:02:51+00:00",
    "cases": {
@@ -1073,6 +1162,71 @@
     "486731196": {
      "m60": 3,
      "m30": 1,
+     "lastHuman": "2026-11-26T09:18:03Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T09:59:26+00:00",
+   "cases": {
+    "487356172": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T09:58:05Z",
+     "status": "Working"
+    },
+    "487355673": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T09:56:38Z",
+     "status": "Working"
+    },
+    "487336670": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:59Z",
+     "status": "Working"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Working"
+    },
+    "487279308": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487220855": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:32Z",
+     "status": "Working"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 1,
+     "m30": 0,
      "lastHuman": "2026-11-26T09:18:03Z",
      "status": "Working"
     },
