@@ -1,26 +1,97 @@
 {
  "meta": {
-  "generated": "2026-11-26T08:24:14+00:00",
+  "generated": "2026-11-26T08:35:32+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 4,
+  "totalCic": 5,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "487336670",
+   "subject": "Uninstalling managed Package - 'Lightening Parter Management'",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "LogicMonitor Inc.",
+   "owner": "Baji Shaik",
+   "manager": "Jyothi",
+   "created": "2026-11-26T08:11:32Z",
+   "sev1Start": "2026-11-26T08:11:33Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-26T08:26:10Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.02,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CLYT62TKM",
+    "channelName": "sev1-487336670-logicmonitor-inc-sig",
+    "channelCreated": "2026-11-26T08:11:40Z",
+    "cicCommander": "Sindhuja Vanamala",
+    "cicJoinedAt": "2026-11-26T08:13:33Z",
+    "lastHumanTs": "2026-11-26T08:25:59Z",
+    "lastCicTs": "2026-11-26T08:13:33Z",
+    "humanMsgLast30m": 3,
+    "humanMsgLast60m": 3,
+    "humanMsgLast24h": 5,
+    "participants": [
+     "Sindhuja Vanamala",
+     "Baji Shaik",
+     "Shubha Vijayaraghavan",
+     "Vivek Sharma",
+     "Aksh Kadia",
+     "Divya Sharma",
+     "Melissa Schwartz",
+     "Jim Wolfe",
+     "Disha Shahi",
+     "Raymond Vasquez"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": false,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-26T08:25:59Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T08:14:44Z",
+      "author": "Sindhuja Vanamala",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T08:14:29Z",
+      "author": "Sindhuja Vanamala",
+      "text": ""
+     }
+    ],
+    "summary": "LogicMonitor managed package uninstall: 0d. CIC EMEA Sindhuja Vanamala. Working/In Progress. Last human 13:55 IST. m30=3, m60=3. Very fresh.",
+    "error": null
+   }
+  },
   {
    "caseNum": "487331548",
    "subject": "LLM_GATEKEEPER 429 rate limit exceeded on Einstein prompt template calls",
    "status": "Working",
    "subStatus": "In Progress",
    "account": "Bajaj Finserv Limited (Customer Service)",
-   "owner": "Md Zeeshan Ahmad",
-   "manager": "Arvind",
+   "owner": "Parag Taluka",
+   "manager": "Sai Vikram",
    "created": "2026-11-26T07:45:37Z",
    "sev1Start": "2026-11-26T07:45:39Z",
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T08:07:37Z",
+   "lastModified": "2026-11-26T08:26:01Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -36,8 +107,8 @@
     "cicJoinedAt": "2026-11-26T07:46:31Z",
     "lastHumanTs": "2026-11-26T07:51:23Z",
     "lastCicTs": "2026-11-26T07:46:31Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 4,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 5,
     "participants": [
      "Gianlucantonio Mastrogiacomo",
@@ -46,7 +117,8 @@
      "Shubha Vijayaraghavan",
      "Vivek Sharma",
      "Prashant Mane",
-     "Prashant Dharamthok"
+     "Prashant Dharamthok",
+     "Parag Taluka"
     ],
     "bridgeMentioned": false,
     "lastBridgeTs": null,
@@ -71,7 +143,7 @@
       "text": ""
      }
     ],
-    "summary": "Bajaj Finserv Einstein rate limit 429: 0d. CIC EMEA Gianlucantonio Mastrogiacomo. Working/In Progress. Last human 13:21 IST. m30=2, m60=4. Very fresh.",
+    "summary": "Bajaj Finserv Einstein rate limit 429: 0d. CIC EMEA Gianlucantonio Mastrogiacomo. Working/In Progress. Owner\u2192Parag Taluka. Last human 13:21 IST. m30=0, m60=0.",
     "error": null
    }
   },
@@ -88,12 +160,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T05:49:31Z",
-   "lastModified": "2026-11-26T08:16:56Z",
+   "lastModified": "2026-11-26T08:24:19Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.21,
+   "ageDays": 0.22,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -104,8 +176,8 @@
     "cicJoinedAt": "2026-11-26T06:49:42Z",
     "lastHumanTs": "2026-11-26T07:12:41Z",
     "lastCicTs": "2026-11-26T06:49:42Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 5,
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
     "humanMsgLast24h": 15,
     "participants": [
      "Praveen Kumar Thaduri",
@@ -148,7 +220,7 @@
       "text": ""
      }
     ],
-    "summary": "Singapore PSD AI feature missing: 0.2d. CIC EMEA Jens Geschwandtner. Working/In Progress. Last human 12:42 IST. m30=2, m60=5.",
+    "summary": "Singapore PSD AI feature missing: 0.22d. CIC EMEA Jens Geschwandtner. Working/In Progress. Last human 12:42 IST. m30=0, m60=0.",
     "error": null
    }
   },
@@ -170,7 +242,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.96,
+   "ageDays": 0.97,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -223,7 +295,7 @@
       "text": ""
      }
     ],
-    "summary": "Autodesk chats abruptly ended: 0.96d. CIC AMER Rahul Chauhan. Working/In Progress. Last human 23:08 IST. m30=0, m60=0. Red account. Owner reassigned to MOHAMMADARBAZ PATEL.",
+    "summary": "Autodesk chats abruptly ended: 0.97d. CIC AMER Rahul Chauhan. Working/In Progress. Last human 23:08 IST. m30=0, m60=0. Red account.",
     "error": null
    }
   },
@@ -233,19 +305,19 @@
    "status": "Need More Information",
    "subStatus": "Waiting on Customer",
    "account": "Bank of America, N.A.",
-   "owner": "Venkata Ravi chand Repalle",
-   "manager": "Arvind",
+   "owner": "Chiya Sharnagat",
+   "manager": "Jyothi",
    "created": "2026-11-18T08:01:02Z",
    "sev1Start": "2026-11-24T08:36:32Z",
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-25T10:31:24Z",
-   "lastModified": "2026-11-26T08:17:09Z",
+   "lastModified": "2026-11-26T08:23:14Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 8.01,
+   "ageDays": 8.02,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -296,23 +368,12 @@
       "text": ""
      }
     ],
-    "summary": "BofA scheduling callout slow: 8d (sev1 2d). CIC APAC Hugo Chan. Support-Internal Troubleshooting. NMI/WoC. Last human 08:12 IST. m30=0, m60=0.",
+    "summary": "BofA scheduling callout slow: 8d (sev1 2d). CIC APAC Hugo Chan. Owner\u2192Chiya Sharnagat. NMI/WoC. Last human 08:12 IST. m30=0, m60=0.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-25T16:52:14+00:00",
-   "cases": {
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T03:09:24Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-25T17:42:52+00:00",
    "cases": {
@@ -597,6 +658,41 @@
     "487279308": {
      "m60": 5,
      "m30": 2,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T08:35:32+00:00",
+   "cases": {
+    "487336670": {
+     "m60": 3,
+     "m30": 3,
+     "lastHuman": "2026-11-26T08:25:59Z",
+     "status": "Working"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Working"
+    },
+    "487279308": {
+     "m60": 0,
+     "m30": 0,
      "lastHuman": "2026-11-26T07:12:41Z",
      "status": "Working"
     },
