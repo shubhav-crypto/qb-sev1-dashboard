@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-26T11:05:39+00:00",
+  "generated": "2026-11-26T11:16:27+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 13,
+  "totalCic": 12,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -20,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T10:57:21Z",
+   "lastModified": "2026-11-26T11:05:18Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.01,
+   "ageDays": 0.02,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -80,8 +80,8 @@
   {
    "caseNum": "487363074",
    "subject": "Messaging sessions not connecting to agent",
-   "status": "Call/Meeting Scheduled",
-   "subStatus": "Manually Scheduled",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
    "account": "Iron Mountain Information Management LLC",
    "owner": "Ali Arquam Ansari",
    "manager": "Mirza",
@@ -90,12 +90,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T10:59:00Z",
+   "lastModified": "2026-11-26T11:14:18Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.02,
+   "ageDays": 0.04,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -159,12 +159,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T10:56:24Z",
+   "lastModified": "2026-11-26T11:11:50Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.03,
+   "ageDays": 0.04,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -215,67 +215,6 @@
    }
   },
   {
-   "caseNum": "487358944",
-   "subject": "Enquiry and impact regarding Conga Security incident.",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Office Of Communications",
-   "owner": "Lokesh Verma",
-   "manager": "Rohit",
-   "created": "2026-11-26T10:03:54Z",
-   "sev1Start": "2026-11-26T10:03:56Z",
-   "cicFlag": true,
-   "cicSubstatus": "Initial Impact Assessment",
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-26T10:48:55Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.03,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CN0F7G4U8",
-    "channelName": "sev1-487358944-office-of-communications-sig",
-    "channelCreated": "2026-11-26T10:04:02Z",
-    "cicCommander": "Dominika Barrett",
-    "cicJoinedAt": "2026-11-26T10:05:44Z",
-    "lastHumanTs": "2026-11-26T10:06:38Z",
-    "lastCicTs": "2026-11-26T10:06:38Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 1,
-    "humanMsgLast24h": 2,
-    "participants": [
-     "Dominika Barrett",
-     "Lokesh Verma",
-     "Nathalie Maloy",
-     "Josh Adams",
-     "Divya Sharma"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": false,
-    "nextStepOrEtaStated": false,
-    "csmPresent": true,
-    "backlineEngaged": false,
-    "recent": [
-     {
-      "ts": "2026-11-26T10:06:38Z",
-      "author": "Dominika Barrett",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T10:04:02Z",
-      "author": "Lokesh Verma",
-      "text": ""
-     }
-    ],
-    "summary": "Office Of Communications Conga security enquiry: 0.03d. CIC EMEA Dominika Barrett. New/Initial Impact Assessment. Owner Lokesh Verma. Conga incident related.",
-    "error": null
-   }
-  },
-  {
    "caseNum": "487356172",
    "subject": "Clarification Required on Salesforce Notification Regarding Conga Connected App",
    "status": "Solution Provided",
@@ -288,12 +227,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T10:08:54Z",
-   "lastModified": "2026-11-26T10:41:55Z",
+   "lastModified": "2026-11-26T11:05:18Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 0.04,
+   "ageDays": 0.06,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -360,7 +299,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.05,
+   "ageDays": 0.06,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -418,12 +357,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T10:39:01Z",
+   "lastModified": "2026-11-26T10:57:04Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 0.13,
+   "ageDays": 0.15,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -492,7 +431,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.31,
+   "ageDays": 0.33,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -565,12 +504,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T10:27:45Z",
+   "lastModified": "2026-11-26T10:57:45Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.52,
+   "ageDays": 0.54,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -636,12 +575,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T09:53:31Z",
-   "lastModified": "2026-11-26T10:44:29Z",
+   "lastModified": "2026-11-26T11:11:50Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.71,
+   "ageDays": 0.73,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -711,12 +650,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T10:56:04Z",
-   "lastModified": "2026-11-26T10:56:06Z",
+   "lastModified": "2026-11-26T11:13:20Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 1.07,
+   "ageDays": 1.08,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -785,13 +724,13 @@
    "sev1Start": "2026-11-24T05:27:16Z",
    "cicFlag": true,
    "cicSubstatus": "Initial Impact Assessment",
-   "lastPublicActivity": "2026-11-26T07:13:28Z",
-   "lastModified": "2026-11-26T10:32:12Z",
+   "lastPublicActivity": "2026-11-26T11:09:00Z",
+   "lastModified": "2026-11-26T11:09:02Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 2.23,
+   "ageDays": 2.24,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -857,12 +796,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-25T10:31:24Z",
-   "lastModified": "2026-11-26T10:33:53Z",
+   "lastModified": "2026-11-26T11:09:33Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 8.12,
+   "ageDays": 8.13,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -919,41 +858,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-26T09:06:35+00:00",
-   "cases": {
-    "487336670": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-26T08:25:59Z",
-     "status": "Working"
-    },
-    "487331548": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:51:23Z",
-     "status": "Working"
-    },
-    "487279308": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:12:41Z",
-     "status": "Working"
-    },
-    "487064776": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T17:38:22Z",
-     "status": "Working"
-    },
-    "484963471": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T02:42:23Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-26T09:17:53+00:00",
    "cases": {
@@ -1617,6 +1521,83 @@
      "m60": 1,
      "m30": 0,
      "lastHuman": "2026-11-26T10:06:38Z",
+     "status": "Working"
+    },
+    "487356172": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T09:58:05Z",
+     "status": "Solution Provided"
+    },
+    "487355673": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T09:56:38Z",
+     "status": "Need More Information"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Working"
+    },
+    "487279308": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487220855": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:32Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:18:03Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T11:16:27+00:00",
+   "cases": {
+    "487367238": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:46:23Z",
+     "status": "Working"
+    },
+    "487363074": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:30:17Z",
+     "status": "Need More Information"
+    },
+    "487360736": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T10:17:11Z",
      "status": "Working"
     },
     "487356172": {
