@@ -1,17 +1,17 @@
 {
  "meta": {
-  "generated": "2026-11-26T12:32:22+00:00",
+  "generated": "2026-11-26T12:43:54+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 11,
+  "totalCic": 12,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
   {
    "caseNum": "487383890",
    "subject": "Need help on figuring out which automation closed the case in the system for Case number: 08217011",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Call/Meeting Scheduled",
+   "subStatus": "Manually Scheduled",
    "account": "American Honda Motor Co., Inc.",
    "owner": "Abhimanyu Mandal",
    "manager": "Shubha",
@@ -20,7 +20,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T12:27:25Z",
+   "lastModified": "2026-11-26T12:29:27Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -74,8 +74,8 @@
   {
    "caseNum": "487378223",
    "subject": "Security alert - SFSC access without secure authentication",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
+   "status": "Working",
+   "subStatus": "In Progress",
    "account": "L'OREAL SA",
    "owner": "Balu Chennupati",
    "manager": "Shubha",
@@ -84,7 +84,7 @@
    "cicFlag": true,
    "cicSubstatus": "Initial Impact Assessment",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T12:18:18Z",
+   "lastModified": "2026-11-26T12:40:56Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -159,7 +159,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 0.07,
+   "ageDays": 0.08,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -214,8 +214,8 @@
   {
    "caseNum": "487363074",
    "subject": "Messaging sessions not connecting to agent",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
+   "status": "Working",
+   "subStatus": "In Progress",
    "account": "Iron Mountain Information Management LLC",
    "owner": "Ali Arquam Ansari",
    "manager": "Mirza",
@@ -224,12 +224,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T12:13:37Z",
+   "lastModified": "2026-11-26T12:32:33Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.09,
+   "ageDays": 0.1,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -293,12 +293,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T12:20:23Z",
+   "lastModified": "2026-11-26T12:32:20Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 0.2,
+   "ageDays": 0.21,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -367,7 +367,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.38,
+   "ageDays": 0.39,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -445,7 +445,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.59,
+   "ageDays": 0.6,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -499,6 +499,67 @@
    }
   },
   {
+   "caseNum": "487140583",
+   "subject": "Need Urgent Support for Baxter to Vantive migration",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Vantive US Healthcare, LLC",
+   "owner": "Surendra Reddy Satti (STSE)",
+   "manager": "Arvind",
+   "created": "2026-11-25T15:34:39Z",
+   "sev1Start": "2026-11-26T12:39:15Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": "2026-11-25T16:07:48Z",
+   "lastModified": "2026-11-26T12:39:34Z",
+   "activeSwarm": true,
+   "isEscalated": true,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.88,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CM225VC4D",
+    "channelName": "sev1-487140583-vantive-us-healthcare-llc-sig",
+    "channelCreated": "2026-11-26T12:39:19Z",
+    "cicCommander": "Sonia Notani",
+    "cicJoinedAt": "2026-11-26T12:39:39Z",
+    "lastHumanTs": "2026-11-26T12:40:29Z",
+    "lastCicTs": "2026-11-26T12:39:39Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 1,
+    "participants": [
+     "Sonia Notani",
+     "Surendra Reddy Satti",
+     "Jamie Karoff",
+     "Matt Taflinger",
+     "Naga Yasaswini D S"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": false,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-26T12:40:29Z",
+      "author": "Matt Taflinger",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T12:39:39Z",
+      "author": "Sonia Notani",
+      "text": ""
+     }
+    ],
+    "summary": "Vantive Baxter migration: 0.88d (sev1 just escalated). CIC EMEA Sonia Notani. Working/In Progress. Owner Surendra Reddy Satti. IsEscalated=true. Very new CIC engagement.",
+    "error": null
+   }
+  },
+  {
    "caseNum": "487166860",
    "subject": "Reseller Community Spain - Service Contact and Contact Not Populated After Case Creation",
    "status": "Call/Meeting Scheduled",
@@ -516,7 +577,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.78,
+   "ageDays": 0.79,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -586,12 +647,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T12:08:07Z",
-   "lastModified": "2026-11-26T12:28:55Z",
+   "lastModified": "2026-11-26T12:40:24Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 1.13,
+   "ageDays": 1.14,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -666,7 +727,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 2.29,
+   "ageDays": 2.3,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -794,77 +855,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-26T10:32:33+00:00",
-   "cases": {
-    "487363074": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-26T10:30:17Z",
-     "status": "Working"
-    },
-    "487360736": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-26T10:17:11Z",
-     "status": "Need More Information"
-    },
-    "487356172": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-26T09:58:05Z",
-     "status": "Working"
-    },
-    "487355673": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-26T09:56:38Z",
-     "status": "Working"
-    },
-    "487331548": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:51:23Z",
-     "status": "Working"
-    },
-    "487279308": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:12:41Z",
-     "status": "Working"
-    },
-    "487220855": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:13:09Z",
-     "status": "Working"
-    },
-    "487166860": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:15:32Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "487064776": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T17:38:22Z",
-     "status": "Working"
-    },
-    "486731196": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:18:03Z",
-     "status": "Working"
-    },
-    "484963471": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T02:42:23Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-26T10:43:23+00:00",
    "cases": {
@@ -1648,6 +1638,83 @@
      "m60": 3,
      "m30": 0,
      "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:32Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:18:03Z",
+     "status": "Need More Information"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T12:43:54+00:00",
+   "cases": {
+    "487383890": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T12:26:32Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "487378223": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T11:43:17Z",
+     "status": "Working"
+    },
+    "487367238": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:46:23Z",
+     "status": "Working"
+    },
+    "487363074": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:30:17Z",
+     "status": "Working"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Need More Information"
+    },
+    "487279308": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487220855": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Working"
+    },
+    "487140583": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T12:40:29Z",
      "status": "Working"
     },
     "487166860": {
