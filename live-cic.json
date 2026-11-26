@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-26T07:52:59+00:00",
+  "generated": "2026-11-26T08:02:51+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 6,
@@ -20,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T07:50:38Z",
+   "lastModified": "2026-11-26T07:59:10Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.0,
+   "ageDays": 0.01,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -88,12 +88,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T05:49:31Z",
-   "lastModified": "2026-11-26T06:49:39Z",
+   "lastModified": "2026-11-26T07:56:19Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.18,
+   "ageDays": 0.2,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -383,12 +383,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-25T10:31:24Z",
-   "lastModified": "2026-11-26T07:32:05Z",
+   "lastModified": "2026-11-26T07:59:04Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 7.99,
+   "ageDays": 8.0,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -445,17 +445,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-25T16:22:28+00:00",
-   "cases": {
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T03:09:24Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-25T16:32:21+00:00",
    "cases": {
@@ -646,6 +635,47 @@
   },
   {
    "ts": "2026-11-26T07:52:59+00:00",
+   "cases": {
+    "487331548": {
+     "m60": 4,
+     "m30": 2,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Working"
+    },
+    "487279308": {
+     "m60": 5,
+     "m30": 2,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487220855": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T01:42:35Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 5,
+     "m30": 3,
+     "lastHuman": "2026-11-26T07:41:05Z",
+     "status": "Working"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T08:02:51+00:00",
    "cases": {
     "487331548": {
      "m60": 4,
