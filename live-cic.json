@@ -1,12 +1,82 @@
 {
  "meta": {
-  "generated": "2026-11-26T11:37:10+00:00",
+  "generated": "2026-11-26T11:47:39+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 10,
+  "totalCic": 11,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "487378223",
+   "subject": "Security alert - SFSC access without secure authentication",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "L'OREAL SA",
+   "owner": "Balu Chennupati",
+   "manager": "Shubha",
+   "created": "2026-11-26T11:38:20Z",
+   "sev1Start": null,
+   "cicFlag": true,
+   "cicSubstatus": "Initial Impact Assessment",
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-26T11:45:28Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.01,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CLRFBP4LF",
+    "channelName": "sev1-487378223-loreal-sa-sig",
+    "channelCreated": "2026-11-26T11:38:28Z",
+    "cicCommander": "Dorin Fazli",
+    "cicJoinedAt": "2026-11-26T11:38:50Z",
+    "lastHumanTs": "2026-11-26T11:43:17Z",
+    "lastCicTs": "2026-11-26T11:39:55Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 2,
+    "participants": [
+     "Dorin Fazli",
+     "Balu Chennupati",
+     "Shubha Vijayaraghavan",
+     "Naga Yasaswini D S",
+     "Rachel Edel Donato",
+     "Roxana Garraud",
+     "Clemence Cordival",
+     "Charlotte Navarre",
+     "Divya Sharma"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": false,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-26T11:43:17Z",
+      "author": "Balu Chennupati",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T11:39:55Z",
+      "author": "Dorin Fazli",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T11:39:38Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     }
+    ],
+    "summary": "L'OREAL SA security alert SFSC access: 0.01d. CIC EMEA Dorin Fazli. Working/Initial Impact Assessment. Owner Balu Chennupati. Very new.",
+    "error": null
+   }
+  },
   {
    "caseNum": "487367238",
    "subject": "Request for Extension of OAuth 2.0 Device Flow Restriction",
@@ -20,11 +90,11 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T11:20:21Z",
+   "lastModified": "2026-11-26T11:40:01Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
-   "serviceRestored": false,
+   "serviceRestored": true,
    "ageDays": 0.04,
    "hasBridge": false,
    "slack": {
@@ -95,7 +165,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.05,
+   "ageDays": 0.06,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -222,12 +292,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T11:21:12Z",
+   "lastModified": "2026-11-26T11:43:36Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 0.16,
+   "ageDays": 0.17,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -291,12 +361,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-26T05:49:31Z",
-   "lastModified": "2026-11-26T10:44:47Z",
+   "lastModified": "2026-11-26T11:38:24Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.34,
+   "ageDays": 0.35,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -374,7 +444,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.55,
+   "ageDays": 0.56,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -445,7 +515,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.74,
+   "ageDays": 0.75,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -515,12 +585,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T10:56:04Z",
-   "lastModified": "2026-11-26T11:25:23Z",
+   "lastModified": "2026-11-26T11:38:13Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 1.09,
+   "ageDays": 1.1,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -666,7 +736,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 8.15,
+   "ageDays": 8.16,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -723,59 +793,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-26T09:36:49+00:00",
-   "cases": {
-    "487336670": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-26T09:15:59Z",
-     "status": "Working"
-    },
-    "487331548": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:51:23Z",
-     "status": "Working"
-    },
-    "487279308": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:12:41Z",
-     "status": "Working"
-    },
-    "487220855": {
-     "m60": 4,
-     "m30": 3,
-     "lastHuman": "2026-11-26T09:13:09Z",
-     "status": "Working"
-    },
-    "487166860": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-26T09:15:32Z",
-     "status": "Working"
-    },
-    "487064776": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T17:38:22Z",
-     "status": "Working"
-    },
-    "486731196": {
-     "m60": 3,
-     "m30": 1,
-     "lastHuman": "2026-11-26T09:18:03Z",
-     "status": "Working"
-    },
-    "484963471": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T02:42:23Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-26T09:47:14+00:00",
    "cases": {
@@ -1495,6 +1512,77 @@
   {
    "ts": "2026-11-26T11:37:10+00:00",
    "cases": {
+    "487367238": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:46:23Z",
+     "status": "Working"
+    },
+    "487363074": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:30:17Z",
+     "status": "Need More Information"
+    },
+    "487355673": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T09:56:38Z",
+     "status": "Need More Information"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Working"
+    },
+    "487279308": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487220855": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:32Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:18:03Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T11:47:39+00:00",
+   "cases": {
+    "487378223": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T11:43:17Z",
+     "status": "Working"
+    },
     "487367238": {
      "m60": 2,
      "m30": 2,
