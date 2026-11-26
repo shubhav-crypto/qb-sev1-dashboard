@@ -1,12 +1,74 @@
 {
  "meta": {
-  "generated": "2026-11-26T13:14:26+00:00",
+  "generated": "2026-11-26T13:27:09+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 11,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "487397336",
+   "subject": "Picklist Inactive field values max limit",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Vantive US Healthcare, LLC",
+   "owner": "Hari Pathak",
+   "manager": "Arvind",
+   "created": "2026-11-26T13:13:49Z",
+   "sev1Start": "2026-11-26T13:13:51Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-26T13:23:37Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.01,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CMBA76SFN",
+    "channelName": "sev1-487397336-vantive-us-healthcare-llc-sig",
+    "channelCreated": "2026-11-26T13:13:57Z",
+    "cicCommander": "Srinivas Vully",
+    "cicJoinedAt": "2026-11-26T13:14:25Z",
+    "lastHumanTs": "2026-11-26T13:23:59Z",
+    "lastCicTs": "2026-11-26T13:14:25Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 1,
+    "participants": [
+     "Srinivas Vully",
+     "Hari Pathak",
+     "Shubha Vijayaraghavan",
+     "Jamie Karoff",
+     "Matt Taflinger",
+     "Naga Yasaswini D S"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": false,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-26T13:23:59Z",
+      "author": "Hari Pathak",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T13:16:04Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     }
+    ],
+    "summary": "Vantive Picklist inactive field values max limit: 0.01d. CIC EMEA Srinivas Vully. Working/In Progress. Owner Hari Pathak. Very new.",
+    "error": null
+   }
+  },
   {
    "caseNum": "487388690",
    "subject": "Production - Loyalty real-time API throttled at normal load (HTTP 500s, 30s responses) - RCA and Black Friday readiness needed",
@@ -20,12 +82,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T13:07:14Z",
-   "lastModified": "2026-11-26T13:10:45Z",
+   "lastModified": "2026-11-26T13:18:45Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.03,
+   "ageDays": 0.04,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -142,75 +204,6 @@
    }
   },
   {
-   "caseNum": "487363074",
-   "subject": "Messaging sessions not connecting to agent",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Iron Mountain Information Management LLC",
-   "owner": "Ali Arquam Ansari",
-   "manager": "Mirza",
-   "created": "2026-11-26T10:22:09Z",
-   "sev1Start": "2026-11-26T10:22:11Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-26T12:51:44Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.12,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CN0KPUX6U",
-    "channelName": "sev1-487363074-iron-mountain-information-management-llc-sig",
-    "channelCreated": "2026-11-26T10:22:16Z",
-    "cicCommander": "Benita Lennon",
-    "cicJoinedAt": "2026-11-26T10:27:45Z",
-    "lastHumanTs": "2026-11-26T10:30:17Z",
-    "lastCicTs": "2026-11-26T10:30:17Z",
-    "humanMsgLast30m": 2,
-    "humanMsgLast60m": 2,
-    "humanMsgLast24h": 3,
-    "participants": [
-     "Benita Lennon",
-     "Ali Arquam Ansari",
-     "Shubha Vijayaraghavan",
-     "RamyaJyoshna Saripilli",
-     "Saurabh Khandelwal",
-     "Grant Keller",
-     "Eric Rattner",
-     "Divya Sharma"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": false,
-    "nextStepOrEtaStated": false,
-    "csmPresent": true,
-    "backlineEngaged": false,
-    "recent": [
-     {
-      "ts": "2026-11-26T10:30:17Z",
-      "author": "Benita Lennon",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T10:24:18Z",
-      "author": "Shubha Vijayaraghavan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T10:22:16Z",
-      "author": "Benita Lennon",
-      "text": ""
-     }
-    ],
-    "summary": "Iron Mountain messaging sessions not connecting: 0.01d. CIC EMEA Benita Lennon. Working/In Progress. Owner Ali Arquam Ansari. Very new.",
-    "error": null
-   }
-  },
-  {
    "caseNum": "487331548",
    "subject": "LLM_GATEKEEPER 429 rate limit exceeded on Einstein prompt template calls",
    "status": "Need More Information",
@@ -223,12 +216,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T13:08:51Z",
+   "lastModified": "2026-11-26T13:16:48Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 0.23,
+   "ageDays": 0.24,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -297,7 +290,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.41,
+   "ageDays": 0.42,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -370,12 +363,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T12:59:42Z",
+   "lastModified": "2026-11-26T13:17:40Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.62,
+   "ageDays": 0.63,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -441,12 +434,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-25T16:07:48Z",
-   "lastModified": "2026-11-26T12:45:54Z",
+   "lastModified": "2026-11-26T13:12:25Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.9,
+   "ageDays": 0.91,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -492,8 +485,8 @@
   {
    "caseNum": "487166860",
    "subject": "Reseller Community Spain - Service Contact and Contact Not Populated After Case Creation",
-   "status": "Call/Meeting Scheduled",
-   "subStatus": "Manually Scheduled",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
    "account": "Wolters Kluwer Tax & Accounting EU",
    "owner": "Saipriya Madithati",
    "manager": "Sai Vikram",
@@ -502,12 +495,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T09:53:31Z",
-   "lastModified": "2026-11-26T11:11:50Z",
+   "lastModified": "2026-11-26T13:22:12Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.81,
+   "ageDays": 0.82,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -576,13 +569,13 @@
    "sev1Start": "2026-11-25T09:20:37Z",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-26T12:08:07Z",
-   "lastModified": "2026-11-26T13:03:08Z",
+   "lastPublicActivity": "2026-11-26T13:19:09Z",
+   "lastModified": "2026-11-26T13:19:10Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 1.16,
+   "ageDays": 1.17,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -642,8 +635,8 @@
   {
    "caseNum": "486731196",
    "subject": "Need all the activity done by the user with username = academytest02@uberip.com",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
+   "status": "Working",
+   "subStatus": "In Progress",
    "account": "GE Precision Healthcare LLC",
    "owner": "Balu Chennupati",
    "manager": "Shubha",
@@ -652,12 +645,12 @@
    "cicFlag": true,
    "cicSubstatus": "Initial Impact Assessment",
    "lastPublicActivity": "2026-11-26T11:09:00Z",
-   "lastModified": "2026-11-26T12:13:39Z",
+   "lastModified": "2026-11-26T13:16:53Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 2.32,
+   "ageDays": 2.33,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -785,83 +778,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-26T11:16:27+00:00",
-   "cases": {
-    "487367238": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-26T10:46:23Z",
-     "status": "Working"
-    },
-    "487363074": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-26T10:30:17Z",
-     "status": "Need More Information"
-    },
-    "487360736": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-26T10:17:11Z",
-     "status": "Working"
-    },
-    "487356172": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-26T09:58:05Z",
-     "status": "Solution Provided"
-    },
-    "487355673": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-26T09:56:38Z",
-     "status": "Need More Information"
-    },
-    "487331548": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:51:23Z",
-     "status": "Working"
-    },
-    "487279308": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:12:41Z",
-     "status": "Working"
-    },
-    "487220855": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:13:09Z",
-     "status": "Working"
-    },
-    "487166860": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:15:32Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "487064776": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T17:38:22Z",
-     "status": "Working"
-    },
-    "486731196": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:18:03Z",
-     "status": "Working"
-    },
-    "484963471": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T02:42:23Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-26T11:27:23+00:00",
    "cases": {
@@ -1640,6 +1556,77 @@
      "m30": 0,
      "lastHuman": "2026-11-26T09:18:03Z",
      "status": "Need More Information"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T13:27:09+00:00",
+   "cases": {
+    "487397336": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T13:23:59Z",
+     "status": "Working"
+    },
+    "487388690": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T12:49:24Z",
+     "status": "Working"
+    },
+    "487367238": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:46:23Z",
+     "status": "Working"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Need More Information"
+    },
+    "487279308": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487220855": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Working"
+    },
+    "487140583": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T12:40:29Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:32Z",
+     "status": "Need More Information"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:18:03Z",
+     "status": "Working"
     },
     "484963471": {
      "m60": 0,
