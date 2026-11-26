@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-26T10:20:27+00:00",
+  "generated": "2026-11-26T10:32:33+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 11,
@@ -8,10 +8,79 @@
  },
  "cases": [
   {
-   "caseNum": "487360736",
-   "subject": "Your Org 00D3i000000pFIR on Instance USA312 has been throttled",
+   "caseNum": "487363074",
+   "subject": "Messaging sessions not connecting to agent",
    "status": "Working",
    "subStatus": "In Progress",
+   "account": "Iron Mountain Information Management LLC",
+   "owner": "Ali Arquam Ansari",
+   "manager": "Mirza",
+   "created": "2026-11-26T10:22:09Z",
+   "sev1Start": "2026-11-26T10:22:11Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-26T10:28:14Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.01,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CN0KPUX6U",
+    "channelName": "sev1-487363074-iron-mountain-information-management-llc-sig",
+    "channelCreated": "2026-11-26T10:22:16Z",
+    "cicCommander": "Benita Lennon",
+    "cicJoinedAt": "2026-11-26T10:27:45Z",
+    "lastHumanTs": "2026-11-26T10:30:17Z",
+    "lastCicTs": "2026-11-26T10:30:17Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 3,
+    "participants": [
+     "Benita Lennon",
+     "Ali Arquam Ansari",
+     "Shubha Vijayaraghavan",
+     "RamyaJyoshna Saripilli",
+     "Saurabh Khandelwal",
+     "Grant Keller",
+     "Eric Rattner",
+     "Divya Sharma"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": false,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-26T10:30:17Z",
+      "author": "Benita Lennon",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T10:24:18Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T10:22:16Z",
+      "author": "Benita Lennon",
+      "text": ""
+     }
+    ],
+    "summary": "Iron Mountain messaging sessions not connecting: 0.01d. CIC EMEA Benita Lennon. Working/In Progress. Owner Ali Arquam Ansari. Very new.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "487360736",
+   "subject": "Your Org 00D3i000000pFIR on Instance USA312 has been throttled",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
    "account": "PANDORA A/S",
    "owner": "Aditi Dey",
    "manager": "Rohit",
@@ -20,12 +89,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T10:18:05Z",
+   "lastModified": "2026-11-26T10:26:14Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0,
+   "ageDays": 0.01,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -71,7 +140,7 @@
       "text": ""
      }
     ],
-    "summary": "PANDORA A/S org throttled USA312: 0d. CIC EMEA Raj Lakshman. Working/In Progress. Owner Aditi Dey. Red account. Very new.",
+    "summary": "PANDORA A/S org throttled USA312: 0.01d. CIC EMEA Raj Lakshman. NMI/WoC. Owner Aditi Dey. Red account.",
     "error": null
    }
   },
@@ -93,7 +162,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.02,
+   "ageDays": 0.03,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -160,7 +229,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.02,
+   "ageDays": 0.03,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -202,77 +271,6 @@
      }
     ],
     "summary": "British American Shared Services Conga Connected App: 0d. CIC EMEA Srinivas Vully. Working/In Progress. Owner Saurabh Khandagale. Conga security advisory - SF disabled Conga connected app.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "487336670",
-   "subject": "Uninstalling managed Package - 'Lightening Parter Management'",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "LogicMonitor Inc.",
-   "owner": "Baji Shaik",
-   "manager": "Jyothi",
-   "created": "2026-11-26T08:11:32Z",
-   "sev1Start": "2026-11-26T08:11:33Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-26T09:07:11Z",
-   "lastModified": "2026-11-26T09:44:59Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.09,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CLYT62TKM",
-    "channelName": "sev1-487336670-logicmonitor-inc-sig",
-    "channelCreated": "2026-11-26T08:11:40Z",
-    "cicCommander": "Sindhuja Vanamala",
-    "cicJoinedAt": "2026-11-26T08:13:33Z",
-    "lastHumanTs": "2026-11-26T09:15:59Z",
-    "lastCicTs": "2026-11-26T08:13:33Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 1,
-    "humanMsgLast24h": 6,
-    "participants": [
-     "Sindhuja Vanamala",
-     "Baji Shaik",
-     "Shubha Vijayaraghavan",
-     "Vivek Sharma",
-     "Aksh Kadia",
-     "Divya Sharma",
-     "Melissa Schwartz",
-     "Jim Wolfe",
-     "Disha Shahi",
-     "Raymond Vasquez"
-    ],
-    "bridgeMentioned": false,
-    "lastBridgeTs": null,
-    "customerUpdateGiven": false,
-    "nextStepOrEtaStated": false,
-    "csmPresent": true,
-    "backlineEngaged": false,
-    "recent": [
-     {
-      "ts": "2026-11-26T09:15:59Z",
-      "author": "Baji Shaik",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T08:25:59Z",
-      "author": "Shubha Vijayaraghavan",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T08:14:44Z",
-      "author": "Sindhuja Vanamala",
-      "text": ""
-     }
-    ],
-    "summary": "LogicMonitor managed package uninstall: 0.07d. CIC EMEA Sindhuja Vanamala. Working/In Progress. First public activity 09:07Z. Last human 14:45 IST. m30=0, m60=1.",
     "error": null
    }
   },
@@ -363,7 +361,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.29,
+   "ageDays": 0.3,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -436,12 +434,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T09:43:34Z",
+   "lastModified": "2026-11-26T10:27:45Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.5,
+   "ageDays": 0.51,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -582,12 +580,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T10:11:02Z",
-   "lastModified": "2026-11-26T10:16:23Z",
+   "lastModified": "2026-11-26T10:26:01Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 1.04,
+   "ageDays": 1.05,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -662,7 +660,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 2.2,
+   "ageDays": 2.21,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -728,7 +726,7 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-25T10:31:24Z",
-   "lastModified": "2026-11-26T10:02:04Z",
+   "lastModified": "2026-11-26T10:22:39Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -790,35 +788,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-26T08:24:14+00:00",
-   "cases": {
-    "487331548": {
-     "m60": 4,
-     "m30": 2,
-     "lastHuman": "2026-11-26T07:51:23Z",
-     "status": "Working"
-    },
-    "487279308": {
-     "m60": 5,
-     "m30": 2,
-     "lastHuman": "2026-11-26T07:12:41Z",
-     "status": "Working"
-    },
-    "487064776": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T17:38:22Z",
-     "status": "Working"
-    },
-    "484963471": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T02:42:23Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-26T08:35:32+00:00",
    "cases": {
@@ -1320,6 +1289,77 @@
      "m60": 1,
      "m30": 0,
      "lastHuman": "2026-11-26T09:15:59Z",
+     "status": "Working"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Working"
+    },
+    "487279308": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487220855": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:32Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:18:03Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T10:32:33+00:00",
+   "cases": {
+    "487363074": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:30:17Z",
+     "status": "Working"
+    },
+    "487360736": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T10:17:11Z",
+     "status": "Need More Information"
+    },
+    "487356172": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T09:58:05Z",
+     "status": "Working"
+    },
+    "487355673": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T09:56:38Z",
      "status": "Working"
     },
     "487331548": {
