@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-25T19:02:27+00:00",
+  "generated": "2026-11-26T03:54:42+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 4,
@@ -8,309 +8,289 @@
  },
  "cases": [
   {
-   "caseNum": "487064776",
-   "subject": "Increased number in chats being abruptly ended by the customers",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Autodesk, Inc.",
-   "owner": "Faizan Ahmed",
-   "manager": "Prakash",
-   "created": "2026-11-25T09:20:36Z",
-   "sev1Start": "2026-11-25T09:20:37Z",
+   "caseNum": "487265975",
+   "subject": "Omni Outage in Production",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
+   "account": "Great Wolf Lodge",
+   "owner": "Sheeldarshi Shakya",
+   "manager": "Arvind",
+   "created": "2026-11-26T02:11:43Z",
+   "sev1Start": "2026-11-26T02:11:44Z",
    "cicFlag": true,
-   "cicSubstatus": "T&P - Waiting for Resolution",
-   "lastPublicActivity": "2026-11-25T14:54:21Z",
-   "lastModified": "2026-11-25T18:28:22Z",
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-26T03:14:16Z",
    "activeSwarm": true,
    "isEscalated": false,
-   "redAccount": true,
+   "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.62,
+   "ageDays": 0.07,
    "hasBridge": false,
    "slack": {
     "found": true,
-    "channelId": "C0CLWELGH41",
-    "channelName": "sev1-487064776-autodesk-inc-sig",
-    "channelCreated": "2026-11-25T09:20:42Z",
-    "cicCommander": "Rahul Chauhan",
-    "cicJoinedAt": "2026-11-25T16:37:19Z",
-    "lastHumanTs": "2026-11-25T17:38:22Z",
-    "lastCicTs": "2026-11-25T16:37:19Z",
+    "channelId": "C0CLMEJHJGP",
+    "channelName": "sev1-487265975-great-wolf-lodge-sig",
+    "channelCreated": "2026-11-26T02:11:48Z",
+    "cicCommander": "Praveen Kumar Thaduri",
+    "cicJoinedAt": "2026-11-26T02:12:39Z",
+    "lastHumanTs": "2026-11-26T02:56:15Z",
+    "lastCicTs": "2026-11-26T02:12:39Z",
     "humanMsgLast30m": 0,
-    "humanMsgLast60m": 1,
-    "humanMsgLast24h": 15,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 8,
     "participants": [
-     "Srinivas Vully",
-     "Jyothirmayee Ramineni",
-     "MOHAMMADARBAZ PATEL",
-     "Meghana Rao Ravula",
-     "Rahul Chauhan",
-     "Faizan Ahmed",
-     "Akshay Dikare",
-     "Subash Gutala",
-     "Kevin Lin",
-     "Ravi Sankar Kota",
-     "Pramod Kumar Dattatreya",
-     "Balaji Lakshmanan",
-     "Sai Kiran Aravelly"
+     "Praveen Kumar Thaduri",
+     "Sheeldarshi Shakya",
+     "Arvind Kumar Attri",
+     "Ritu Dwivedi",
+     "Vivek Sharma",
+     "Donna Wehan",
+     "Karen Walker"
     ],
     "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-25T09:38:47Z",
+    "lastBridgeTs": "2026-11-26T02:15:37Z",
+    "customerUpdateGiven": true,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-26T02:56:15Z",
+      "author": "Arvind Kumar Attri",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T02:54:47Z",
+      "author": "Sheeldarshi Shakya",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T02:54:42Z",
+      "author": "Sheeldarshi Shakya",
+      "text": ""
+     }
+    ],
+    "summary": "Great Wolf Lodge Omni: 0.1d. CIC APAC Praveen Kumar Thaduri. NMI/WoC. Last human 08:26 IST. m30=0, m60=2. CIC disengaging.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "487220855",
+   "subject": "Experience Cloud User Email Change returns Insufficient Privileges for standard users",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "eBay - IRIS Main",
+   "owner": "Rushikesh Satpute",
+   "manager": "Vamsi",
+   "created": "2026-11-25T22:22:14Z",
+   "sev1Start": "2026-11-25T22:22:15Z",
+   "cicFlag": true,
+   "cicSubstatus": "Support - Internal Troubleshooting",
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-26T03:08:08Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.23,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CLZG3J3LN",
+    "channelName": "sev1-487220855-ebay-iris-main-sig",
+    "channelCreated": "2026-11-25T22:22:20Z",
+    "cicCommander": "Hugo Chan",
+    "cicJoinedAt": "2026-11-25T22:22:48Z",
+    "lastHumanTs": "2026-11-26T01:42:35Z",
+    "lastCicTs": "2026-11-25T22:22:48Z",
+    "humanMsgLast30m": 0,
+    "humanMsgLast60m": 0,
+    "humanMsgLast24h": 12,
+    "participants": [
+     "Hugo Chan",
+     "Harshita Saxena",
+     "Rushikesh Satpute",
+     "Ritu Dwivedi",
+     "Maninder Singh Mistry",
+     "Scott Gilbert",
+     "Sushma Mallikarjunaiah",
+     "Nishitha Mittapally"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-25T22:31:15Z",
+    "customerUpdateGiven": true,
+    "nextStepOrEtaStated": true,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-26T01:42:35Z",
+      "author": "Rushikesh Satpute",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T01:41:20Z",
+      "author": "Hugo Chan",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T00:27:03Z",
+      "author": "Hugo Chan",
+      "text": ""
+     }
+    ],
+    "summary": "eBay Exp Cloud email change: 0.2d. CIC APAC Hugo Chan. Support-Internal Troubleshooting. Working/In Progress. Last human 07:12 IST. m30=0, m60=0.",
+    "error": null
+   }
+  },
+  {
+   "caseNum": "484963471",
+   "subject": "Repeated instance as of #481055367",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
+   "account": "Bank of America, N.A.",
+   "owner": "Venkata Ravi chand Repalle",
+   "manager": "Arvind",
+   "created": "2026-11-18T08:01:02Z",
+   "sev1Start": "2026-11-24T08:36:32Z",
+   "cicFlag": true,
+   "cicSubstatus": "Support - Internal Troubleshooting",
+   "lastPublicActivity": "2026-11-25T10:31:24Z",
+   "lastModified": "2026-11-26T02:40:30Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 7.83,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CLA0XFX19",
+    "channelName": "sev1-484963471-bank-of-america-na-sig",
+    "channelCreated": "2026-11-24T08:36:37Z",
+    "cicCommander": "Hugo Chan",
+    "cicJoinedAt": "2026-11-25T23:30:30Z",
+    "lastHumanTs": "2026-11-26T02:42:23Z",
+    "lastCicTs": "2026-11-25T23:30:30Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 30,
+    "participants": [
+     "Bharat Karira",
+     "Jessi Carini",
+     "Hugo Chan",
+     "Chiya Sharnagat",
+     "Venkata Ravi chand Repalle",
+     "Ritu Dwivedi",
+     "Jyothirmayee Ramineni",
+     "Michael Lacey",
+     "Victor Rivera",
+     "Lakshmana Rao Chintala",
+     "Himanshu Sharma",
+     "Vinith Tirumanapalli"
+    ],
+    "bridgeMentioned": true,
+    "lastBridgeTs": "2026-11-25T17:12:08Z",
     "customerUpdateGiven": true,
     "nextStepOrEtaStated": true,
     "csmPresent": false,
     "backlineEngaged": true,
     "recent": [
      {
-      "ts": "2026-11-25T17:38:22Z",
-      "author": "Subash Gutala",
+      "ts": "2026-11-26T02:42:23Z",
+      "author": "Hugo Chan",
       "text": ""
      },
      {
-      "ts": "2026-11-25T17:14:21Z",
-      "author": "Rahul Chauhan",
+      "ts": "2026-11-26T01:09:23Z",
+      "author": "Hugo Chan",
       "text": ""
      },
      {
-      "ts": "2026-11-25T17:00:57Z",
-      "author": "Rahul Chauhan",
+      "ts": "2026-11-26T00:44:17Z",
+      "author": "Jessi Carini",
       "text": ""
      }
     ],
-    "summary": "Autodesk: 0.6d. CIC AMER Rahul Chauhan. T&P Waiting for Resolution. Status\u2192Working / In Progress. Last human 23:08 IST. m30=0, m60=1. Red account.",
+    "summary": "BofA scheduling callout slow: 7.8d (sev1 2d). CIC APAC Hugo Chan. Support-Internal Troubleshooting. NMI/WoC. Last human 08:12 IST. m30=1, m60=1.",
     "error": null
    }
   },
   {
-   "caseNum": "484884227",
-   "subject": "Dashboard Latency occurred in Production and UAT",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
-   "account": "Pacific Gas & Electric Company",
-   "owner": "Rahul Raj Varla",
-   "manager": "Rohit",
-   "created": "2026-11-18T01:24:10Z",
-   "sev1Start": "2026-11-18T01:24:11Z",
-   "cicFlag": true,
-   "cicSubstatus": "T&P - Waiting for Resolution",
-   "lastPublicActivity": "2026-11-24T21:32:46Z",
-   "lastModified": "2026-11-25T19:00:57Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 7.73,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CJH7C8E8K",
-    "channelName": "sev1-484884227-pacific-gas--electric-company-sig",
-    "channelCreated": "2026-11-18T01:24:10Z",
-    "cicCommander": "Maninder Singh Mistry",
-    "cicJoinedAt": "2026-11-25T00:32:03Z",
-    "lastHumanTs": "2026-11-25T03:09:24Z",
-    "lastCicTs": "2026-11-25T00:32:03Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 0,
-    "humanMsgLast24h": 36,
-    "participants": [
-     "Jens Geschwandtner",
-     "Maninder Singh Mistry",
-     "Madhurima Juyal",
-     "Vin Rai",
-     "Pavan Kumar Boya",
-     "Rahul Raj Varla",
-     "Rushikesh Satpute",
-     "Prudhvi Donempudi",
-     "Himanshu Sharma",
-     "Aman Maheshwari",
-     "Divya Sharma",
-     "Mirza Ameer Ali Baig",
-     "Cara Cephus",
-     "Archita Srivastava",
-     "Roozbeh Arshadi",
-     "Naveen Salutagi"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-24T04:41:38Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-25T03:09:24Z",
-      "author": "Maninder Singh Mistry",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-25T00:53:20Z",
-      "author": "Vin Rai",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-25T00:32:22Z",
-      "author": "Vin Rai",
-      "text": ""
-     }
-    ],
-    "summary": "PG&E Dashboard: 7.7d. CIC APAC Maninder Singh Mistry. T&P Waiting for Resolution. Status\u2192Need More Information / Waiting on Customer. Last human 08:39 IST. m30=0, m60=0.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "482712784",
-   "subject": "Apex Continuation calls fail with 401 and truncated response (ERR_HTTP2_PROTOCOL_ERROR) when Experience Cloud site is served through a third-party WAF (Imperva)",
+   "caseNum": "484954572",
+   "subject": "Sandbox refresh (UAT & SIT) - gack error on partial copy",
    "status": "Working",
    "subStatus": "In Progress",
-   "account": "Enel Global Services S.r.l.",
-   "owner": "Akshay Dikare",
-   "manager": "Aditya",
-   "created": "2026-11-10T14:17:29Z",
-   "sev1Start": "2026-11-25T15:52:44Z",
+   "account": "Ferguson Enterprises, LLC",
+   "owner": "RAJASHREE DAS",
+   "manager": "Vamsi",
+   "created": "2026-11-18T07:17:05Z",
+   "sev1Start": "2026-11-26T02:32:28Z",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-25T17:35:12Z",
-   "lastModified": "2026-11-25T18:38:29Z",
-   "activeSwarm": true,
-   "isEscalated": true,
-   "redAccount": false,
-   "serviceRestored": true,
-   "ageDays": 15.19,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CLSSF27SR",
-    "channelName": "sev1-482712784-enel-global-services-srl-enel-distribuzione-sig",
-    "channelCreated": "2026-11-25T15:52:52Z",
-    "cicCommander": "Sudha Rayaprolu",
-    "cicJoinedAt": "2026-11-25T15:54:23Z",
-    "lastHumanTs": "2026-11-25T18:29:57Z",
-    "lastCicTs": "2026-11-25T15:54:23Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 2,
-    "humanMsgLast24h": 20,
-    "participants": [
-     "Sudha Rayaprolu",
-     "Akshay Dikare",
-     "Pramod Kumar Dattatreya",
-     "Stephen Stokes",
-     "Saverio Guardato",
-     "Balaji Lakshmanan",
-     "Silvia Di Gregorio"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-25T16:11:14Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-25T18:29:57Z",
-      "author": "Akshay Dikare",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-25T18:24:10Z",
-      "author": "Akshay Dikare",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-25T18:01:15Z",
-      "author": "Akshay Dikare",
-      "text": ""
-     }
-    ],
-    "summary": "Enel WAF/Imperva: 15d (sev1 0.3d). CIC AMER Sudha Rayaprolu. Status\u2192Working / In Progress. Last human 23:59 IST. m30=0, m60=2. Service restored, escalated.",
-    "error": null
-   }
-  },
-  {
-   "caseNum": "477628114",
-   "subject": "Unable to Activate WhatsApp and Facebook Messaging Channels After Deployment",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
-   "account": "The Coca-Cola Company",
-   "owner": "Rajendra Patil",
-   "manager": "Prakash",
-   "created": "2026-10-30T08:40:55Z",
-   "sev1Start": "2026-11-25T14:57:04Z",
-   "cicFlag": true,
-   "cicSubstatus": "Initial Impact Assessment",
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-25T18:17:13Z",
+   "lastPublicActivity": "2026-11-26T03:33:41Z",
+   "lastModified": "2026-11-26T03:37:41Z",
    "activeSwarm": true,
    "isEscalated": false,
-   "redAccount": false,
+   "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 26.42,
+   "ageDays": 7.86,
    "hasBridge": false,
    "slack": {
     "found": true,
-    "channelId": "C0CLVJ13BM4",
-    "channelName": "sev1-477628114-the-coca-cola-company-sig",
-    "channelCreated": "2026-11-25T14:57:09Z",
-    "cicCommander": "Kaya Cook",
-    "cicJoinedAt": "2026-11-25T16:38:53Z",
-    "lastHumanTs": "2026-11-25T18:50:27Z",
-    "lastCicTs": "2026-11-25T16:38:53Z",
+    "channelId": "C0CM2PRP7NE",
+    "channelName": "sev1-484954572-ferguson-enterprises-llc-sig",
+    "channelCreated": "2026-11-26T02:32:33Z",
+    "cicCommander": "Hanain Hafeez",
+    "cicJoinedAt": "2026-11-26T02:37:50Z",
+    "lastHumanTs": "2026-11-26T03:28:04Z",
+    "lastCicTs": "2026-11-26T02:37:50Z",
     "humanMsgLast30m": 1,
     "humanMsgLast60m": 2,
-    "humanMsgLast24h": 25,
+    "humanMsgLast24h": 10,
     "participants": [
-     "Sonia Notani Notani",
-     "Kaya Cook",
-     "Rakesh Marka",
-     "Hafiza Ramzah Rehman",
-     "Maria Victoria Basanta",
-     "Jyothirmayee Ramineni",
-     "Manpreet Sareen",
-     "Patrick Schanze",
-     "Molly Ross",
-     "Sudhakar Navuluri",
-     "Daryl Kurtz"
+     "Hanain Hafeez",
+     "RAJASHREE DAS",
+     "Arvind Kumar Attri",
+     "Ritu Dwivedi",
+     "Vivek Sharma",
+     "Efrilyn Tejano",
+     "Stephen Congdon",
+     "Elizabeth Music",
+     "Julia Chapman",
+     "Nick Bruni",
+     "Vinay Pratap Singh"
     ],
     "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-25T15:52:10Z",
+    "lastBridgeTs": "2026-11-26T02:50:17Z",
     "customerUpdateGiven": true,
     "nextStepOrEtaStated": true,
     "csmPresent": true,
     "backlineEngaged": true,
     "recent": [
      {
-      "ts": "2026-11-25T18:50:27Z",
-      "author": "Hafiza Ramzah Rehman",
+      "ts": "2026-11-26T03:28:04Z",
+      "author": "RAJASHREE DAS",
       "text": ""
      },
      {
-      "ts": "2026-11-25T18:33:43Z",
-      "author": "Hafiza Ramzah Rehman",
+      "ts": "2026-11-26T03:08:44Z",
+      "author": "Hanain Hafeez",
       "text": ""
      },
      {
-      "ts": "2026-11-25T17:53:42Z",
-      "author": "Hafiza Ramzah Rehman",
+      "ts": "2026-11-26T02:50:17Z",
+      "author": "RAJASHREE DAS",
       "text": ""
      }
     ],
-    "summary": "Coca-Cola Messaging Channels: 26d (sev1 0.4d). CIC AMER Kaya Cook. Initial Impact Assessment. Status\u2192Need More Information / Waiting on Customer. Last human 00:20 IST. m30=1, m60=2.",
+    "summary": "Ferguson sandbox refresh gack: 7.9d (sev1 0.3d). CIC APAC Hanain Hafeez. Working/In Progress. Red acct. Last human 08:58 IST. m30=1, m60=2.",
     "error": null
    }
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-25T15:52:13+00:00",
-   "cases": {
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T03:09:24Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-25T16:02:20+00:00",
    "cases": {
@@ -465,6 +445,35 @@
      "m30": 1,
      "lastHuman": "2026-11-25T18:50:27Z",
      "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T03:54:42+00:00",
+   "cases": {
+    "487265975": {
+     "m60": 2,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:56:15Z",
+     "status": "Need More Information"
+    },
+    "487220855": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T01:42:35Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    },
+    "484954572": {
+     "m60": 2,
+     "m30": 1,
+     "lastHuman": "2026-11-26T03:28:04Z",
+     "status": "Working"
     }
    }
   }
