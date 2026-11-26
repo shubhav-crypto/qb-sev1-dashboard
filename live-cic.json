@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-26T15:16:07+00:00",
+  "generated": "2026-11-26T15:26:57+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 8,
+  "totalCic": 7,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -25,7 +25,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.08,
+   "ageDays": 0.09,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -82,12 +82,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T13:33:20Z",
-   "lastModified": "2026-11-26T15:03:23Z",
+   "lastModified": "2026-11-26T15:15:08Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.11,
+   "ageDays": 0.12,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -146,12 +146,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T14:54:40Z",
+   "lastModified": "2026-11-26T15:19:52Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 0.31,
+   "ageDays": 0.32,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -220,7 +220,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.7,
+   "ageDays": 0.71,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -335,81 +335,6 @@
    }
   },
   {
-   "caseNum": "487166860",
-   "subject": "Reseller Community Spain - Service Contact and Contact Not Populated After Case Creation",
-   "status": "Need More Information",
-   "subStatus": "Waiting on Customer",
-   "account": "Wolters Kluwer Tax & Accounting EU",
-   "owner": "Saipriya Madithati",
-   "manager": "Sai Vikram",
-   "created": "2026-11-25T17:49:56Z",
-   "sev1Start": "2026-11-26T06:01:34Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-26T09:53:31Z",
-   "lastModified": "2026-11-26T14:57:28Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.89,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CLNQDGC1M",
-    "channelName": "sev1-487166860-wolters-kluwer-tax--accounting-eu-sig",
-    "channelCreated": "2026-11-26T06:01:39Z",
-    "cicCommander": "Raj Lakshman",
-    "cicJoinedAt": "2026-11-26T08:46:15Z",
-    "lastHumanTs": "2026-11-26T09:15:32Z",
-    "lastCicTs": "2026-11-26T08:46:15Z",
-    "humanMsgLast30m": 0,
-    "humanMsgLast60m": 1,
-    "humanMsgLast24h": 15,
-    "participants": [
-     "Raj Lakshman",
-     "Poorna Chander Chiliveri",
-     "Saipriya Madithati",
-     "Ravindra Ejjada",
-     "Jagadeesh Adaveni",
-     "RAJASHREE DAS",
-     "Arvind Kumar Attri",
-     "William Tse",
-     "Dennis Scholten",
-     "Vivek Sharma",
-     "Lindsay Cirne",
-     "Sean Chen",
-     "Madhuri Revuri",
-     "Ritu Dwivedi"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-26T06:04:54Z",
-    "customerUpdateGiven": true,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-26T09:15:32Z",
-      "author": "Saipriya Madithati",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T08:27:48Z",
-      "author": "Poorna Chander Chiliveri",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T07:55:54Z",
-      "author": "Poorna Chander Chiliveri",
-      "text": ""
-     }
-    ],
-    "summary": "Wolters Kluwer reseller community Spain: 0.67d (sev1 0.16d). CIC EMEA Raj Lakshman. Working/In Progress. Last public 15:23 IST. m30=0, m60=1.",
-    "error": null
-   }
-  },
-  {
    "caseNum": "487064776",
    "subject": "Increased number in chats being abruptly ended by the customers",
    "status": "Working",
@@ -502,7 +427,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 8.3,
+   "ageDays": 8.31,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -559,77 +484,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-26T13:14:26+00:00",
-   "cases": {
-    "487388690": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-26T12:49:24Z",
-     "status": "Working"
-    },
-    "487367238": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-26T10:46:23Z",
-     "status": "Working"
-    },
-    "487363074": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-26T10:30:17Z",
-     "status": "Working"
-    },
-    "487331548": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:51:23Z",
-     "status": "Need More Information"
-    },
-    "487279308": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:12:41Z",
-     "status": "Working"
-    },
-    "487220855": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:13:09Z",
-     "status": "Working"
-    },
-    "487140583": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-26T12:40:29Z",
-     "status": "Working"
-    },
-    "487166860": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:15:32Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "487064776": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T17:38:22Z",
-     "status": "Working"
-    },
-    "486731196": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:18:03Z",
-     "status": "Need More Information"
-    },
-    "484963471": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T02:42:23Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-26T13:27:09+00:00",
    "cases": {
@@ -1324,6 +1178,53 @@
      "m30": 0,
      "lastHuman": "2026-11-26T09:15:32Z",
      "status": "Need More Information"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T15:26:57+00:00",
+   "cases": {
+    "487397336": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T13:23:59Z",
+     "status": "Working"
+    },
+    "487388690": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T12:49:24Z",
+     "status": "Working"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Need More Information"
+    },
+    "487220855": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Need More Information"
+    },
+    "487140583": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T12:40:29Z",
+     "status": "Working"
     },
     "487064776": {
      "m60": 0,
