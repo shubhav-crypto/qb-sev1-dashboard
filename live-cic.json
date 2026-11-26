@@ -1,12 +1,80 @@
 {
  "meta": {
-  "generated": "2026-11-26T07:44:04+00:00",
+  "generated": "2026-11-26T07:52:59+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 5,
+  "totalCic": 6,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "487331548",
+   "subject": "LLM_GATEKEEPER 429 rate limit exceeded on Einstein prompt template calls",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "Bajaj Finserv Limited (Customer Service)",
+   "owner": "Md Zeeshan Ahmad",
+   "manager": "Arvind",
+   "created": "2026-11-26T07:45:37Z",
+   "sev1Start": "2026-11-26T07:45:39Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-26T07:50:38Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.0,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CLYLUUASX",
+    "channelName": "sev1-487331548-bajaj-finserv-limited-customer-service-sig",
+    "channelCreated": "2026-11-26T07:45:44Z",
+    "cicCommander": "Gianlucantonio Mastrogiacomo",
+    "cicJoinedAt": "2026-11-26T07:46:31Z",
+    "lastHumanTs": "2026-11-26T07:51:23Z",
+    "lastCicTs": "2026-11-26T07:46:31Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 4,
+    "humanMsgLast24h": 5,
+    "participants": [
+     "Gianlucantonio Mastrogiacomo",
+     "Md Zeeshan Ahmad",
+     "Ritu Dwivedi",
+     "Shubha Vijayaraghavan",
+     "Vivek Sharma",
+     "Prashant Mane",
+     "Prashant Dharamthok"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": false,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-26T07:51:23Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T07:51:20Z",
+      "author": "Ritu Dwivedi",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T07:47:16Z",
+      "author": "Gianlucantonio Mastrogiacomo",
+      "text": ""
+     }
+    ],
+    "summary": "Bajaj Finserv Einstein rate limit 429: 0d. CIC EMEA Gianlucantonio Mastrogiacomo. Working/In Progress. Last human 13:21 IST. m30=2, m60=4. Very fresh.",
+    "error": null
+   }
+  },
   {
    "caseNum": "487279308",
    "subject": "AI feature is missing in Case AI",
@@ -378,17 +446,6 @@
  ],
  "history": [
   {
-   "ts": "2026-11-25T16:12:18+00:00",
-   "cases": {
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T03:09:24Z",
-     "status": "Need More Information"
-    }
-   }
-  },
-  {
    "ts": "2026-11-25T16:22:28+00:00",
    "cases": {
     "484884227": {
@@ -555,6 +612,47 @@
   {
    "ts": "2026-11-26T07:44:04+00:00",
    "cases": {
+    "487279308": {
+     "m60": 5,
+     "m30": 2,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487220855": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T01:42:35Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 5,
+     "m30": 3,
+     "lastHuman": "2026-11-26T07:41:05Z",
+     "status": "Working"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T07:52:59+00:00",
+   "cases": {
+    "487331548": {
+     "m60": 4,
+     "m30": 2,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Working"
+    },
     "487279308": {
      "m60": 5,
      "m30": 2,
