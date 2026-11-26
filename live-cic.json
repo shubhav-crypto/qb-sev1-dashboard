@@ -1,12 +1,80 @@
 {
  "meta": {
-  "generated": "2026-11-26T10:10:00+00:00",
+  "generated": "2026-11-26T10:20:27+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 10,
+  "totalCic": 11,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "487360736",
+   "subject": "Your Org 00D3i000000pFIR on Instance USA312 has been throttled",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "PANDORA A/S",
+   "owner": "Aditi Dey",
+   "manager": "Rohit",
+   "created": "2026-11-26T10:12:38Z",
+   "sev1Start": "2026-11-26T10:12:39Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-26T10:18:05Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": true,
+   "serviceRestored": false,
+   "ageDays": 0,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CLZV43UV9",
+    "channelName": "sev1-487360736-pandora-as-sig",
+    "channelCreated": "2026-11-26T10:12:45Z",
+    "cicCommander": "Raj Lakshman",
+    "cicJoinedAt": "2026-11-26T10:13:06Z",
+    "lastHumanTs": "2026-11-26T10:17:11Z",
+    "lastCicTs": "2026-11-26T10:13:06Z",
+    "humanMsgLast30m": 1,
+    "humanMsgLast60m": 1,
+    "humanMsgLast24h": 2,
+    "participants": [
+     "Raj Lakshman",
+     "Aditi Dey",
+     "Shubha Vijayaraghavan",
+     "Martijn Moens",
+     "Jonas Gottfredsen",
+     "Divya Sharma",
+     "Michael Helveg Larsen"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": false,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-26T10:17:11Z",
+      "author": "Aditi Dey",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T10:14:55Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T10:13:06Z",
+      "author": "Raj Lakshman",
+      "text": ""
+     }
+    ],
+    "summary": "PANDORA A/S org throttled USA312: 0d. CIC EMEA Raj Lakshman. Working/In Progress. Owner Aditi Dey. Red account. Very new.",
+    "error": null
+   }
+  },
   {
    "caseNum": "487356172",
    "subject": "Clarification Required on Salesforce Notification Regarding Conga Connected App",
@@ -25,7 +93,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.01,
+   "ageDays": 0.02,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -77,8 +145,8 @@
   {
    "caseNum": "487355673",
    "subject": "Conga Connected Applications",
-   "status": "Call/Meeting Scheduled",
-   "subStatus": "Manually Scheduled",
+   "status": "Working",
+   "subStatus": "In Progress",
    "account": "British American Shared Services (GSD) Limited",
    "owner": "Saurabh Khandagale",
    "manager": "Shubha",
@@ -86,8 +154,8 @@
    "sev1Start": "2026-11-26T09:47:17Z",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": null,
-   "lastModified": "2026-11-26T09:57:20Z",
+   "lastPublicActivity": "2026-11-26T10:14:25Z",
+   "lastModified": "2026-11-26T10:14:27Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -155,7 +223,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.08,
+   "ageDays": 0.09,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -226,7 +294,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.1,
+   "ageDays": 0.11,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -295,7 +363,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.28,
+   "ageDays": 0.29,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -373,7 +441,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.49,
+   "ageDays": 0.5,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -444,7 +512,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.68,
+   "ageDays": 0.69,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -513,13 +581,13 @@
    "sev1Start": "2026-11-25T09:20:37Z",
    "cicFlag": true,
    "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-26T08:15:42Z",
-   "lastModified": "2026-11-26T10:03:34Z",
+   "lastPublicActivity": "2026-11-26T10:11:02Z",
+   "lastModified": "2026-11-26T10:16:23Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 1.03,
+   "ageDays": 1.04,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -665,7 +733,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 8.09,
+   "ageDays": 8.1,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -722,41 +790,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-26T08:12:50+00:00",
-   "cases": {
-    "487331548": {
-     "m60": 4,
-     "m30": 2,
-     "lastHuman": "2026-11-26T07:51:23Z",
-     "status": "Working"
-    },
-    "487279308": {
-     "m60": 5,
-     "m30": 2,
-     "lastHuman": "2026-11-26T07:12:41Z",
-     "status": "Working"
-    },
-    "487220855": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T01:42:35Z",
-     "status": "Working"
-    },
-    "487064776": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T17:38:22Z",
-     "status": "Working"
-    },
-    "484963471": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T02:42:23Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-26T08:24:14+00:00",
    "cases": {
@@ -1211,6 +1244,77 @@
      "m30": 1,
      "lastHuman": "2026-11-26T09:56:38Z",
      "status": "Call/Meeting Scheduled"
+    },
+    "487336670": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:59Z",
+     "status": "Working"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Working"
+    },
+    "487279308": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487220855": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:32Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:18:03Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T10:20:27+00:00",
+   "cases": {
+    "487360736": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T10:17:11Z",
+     "status": "Working"
+    },
+    "487356172": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T09:58:05Z",
+     "status": "Working"
+    },
+    "487355673": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T09:56:38Z",
+     "status": "Working"
     },
     "487336670": {
      "m60": 1,
