@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-26T11:47:39+00:00",
+  "generated": "2026-11-26T11:57:59+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 11,
@@ -10,8 +10,8 @@
   {
    "caseNum": "487378223",
    "subject": "Security alert - SFSC access without secure authentication",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
    "account": "L'OREAL SA",
    "owner": "Balu Chennupati",
    "manager": "Shubha",
@@ -20,7 +20,7 @@
    "cicFlag": true,
    "cicSubstatus": "Initial Impact Assessment",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T11:45:28Z",
+   "lastModified": "2026-11-26T11:48:33Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -160,7 +160,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T11:14:18Z",
+   "lastModified": "2026-11-26T11:55:37Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -229,7 +229,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T10:14:25Z",
-   "lastModified": "2026-11-26T11:15:26Z",
+   "lastModified": "2026-11-26T11:54:38Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -282,8 +282,8 @@
   {
    "caseNum": "487331548",
    "subject": "LLM_GATEKEEPER 429 rate limit exceeded on Einstein prompt template calls",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
    "account": "Bajaj Finserv Limited (Customer Service)",
    "owner": "Parag Taluka",
    "manager": "Sai Vikram",
@@ -292,7 +292,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T11:43:36Z",
+   "lastModified": "2026-11-26T11:54:10Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -590,7 +590,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 1.1,
+   "ageDays": 1.11,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -650,8 +650,8 @@
   {
    "caseNum": "486731196",
    "subject": "Need all the activity done by the user with username = academytest02@uberip.com",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
    "account": "GE Precision Healthcare LLC",
    "owner": "Balu Chennupati",
    "manager": "Shubha",
@@ -660,12 +660,12 @@
    "cicFlag": true,
    "cicSubstatus": "Initial Impact Assessment",
    "lastPublicActivity": "2026-11-26T11:09:00Z",
-   "lastModified": "2026-11-26T11:09:02Z",
+   "lastModified": "2026-11-26T11:53:41Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 2.26,
+   "ageDays": 2.27,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -731,7 +731,7 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-25T10:31:24Z",
-   "lastModified": "2026-11-26T11:23:42Z",
+   "lastModified": "2026-11-26T11:48:31Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -793,59 +793,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-26T09:47:14+00:00",
-   "cases": {
-    "487336670": {
-     "m60": 2,
-     "m30": 1,
-     "lastHuman": "2026-11-26T09:15:59Z",
-     "status": "Working"
-    },
-    "487331548": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:51:23Z",
-     "status": "Working"
-    },
-    "487279308": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:12:41Z",
-     "status": "Working"
-    },
-    "487220855": {
-     "m60": 4,
-     "m30": 3,
-     "lastHuman": "2026-11-26T09:13:09Z",
-     "status": "Working"
-    },
-    "487166860": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-26T09:15:32Z",
-     "status": "Working"
-    },
-    "487064776": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T17:38:22Z",
-     "status": "Working"
-    },
-    "486731196": {
-     "m60": 3,
-     "m30": 1,
-     "lastHuman": "2026-11-26T09:18:03Z",
-     "status": "Working"
-    },
-    "484963471": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T02:42:23Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-26T09:59:26+00:00",
    "cases": {
@@ -1636,6 +1583,77 @@
      "m30": 0,
      "lastHuman": "2026-11-26T09:18:03Z",
      "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T11:57:59+00:00",
+   "cases": {
+    "487378223": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T11:43:17Z",
+     "status": "Need More Information"
+    },
+    "487367238": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:46:23Z",
+     "status": "Working"
+    },
+    "487363074": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:30:17Z",
+     "status": "Need More Information"
+    },
+    "487355673": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T09:56:38Z",
+     "status": "Need More Information"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Need More Information"
+    },
+    "487279308": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487220855": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:32Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:18:03Z",
+     "status": "Need More Information"
     },
     "484963471": {
      "m60": 0,
