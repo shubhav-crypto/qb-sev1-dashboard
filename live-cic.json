@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-26T14:22:41+00:00",
+  "generated": "2026-11-26T14:33:35+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
   "totalCic": 10,
@@ -20,7 +20,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T14:09:15Z",
+   "lastModified": "2026-11-26T14:28:58Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -73,7 +73,7 @@
    "caseNum": "487388690",
    "subject": "Production - Loyalty real-time API throttled at normal load (HTTP 500s, 30s responses) - RCA and Black Friday readiness needed",
    "status": "Working",
-   "subStatus": "In Progress",
+   "subStatus": "Waiting for TMP",
    "account": "PANDORA A/S",
    "owner": "Aditi Dey",
    "manager": "Jyothi",
@@ -82,7 +82,7 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T13:33:20Z",
-   "lastModified": "2026-11-26T14:19:13Z",
+   "lastModified": "2026-11-26T14:29:15Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": true,
@@ -151,7 +151,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 0.15,
+   "ageDays": 0.16,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -221,7 +221,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 0.27,
+   "ageDays": 0.28,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -285,7 +285,7 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T14:15:57Z",
+   "lastModified": "2026-11-26T14:27:24Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -356,12 +356,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-25T16:07:48Z",
-   "lastModified": "2026-11-26T14:18:14Z",
+   "lastModified": "2026-11-26T14:28:21Z",
    "activeSwarm": true,
    "isEscalated": true,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.95,
+   "ageDays": 0.96,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -497,7 +497,7 @@
    "isEscalated": true,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 1.21,
+   "ageDays": 1.22,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -557,8 +557,8 @@
   {
    "caseNum": "486731196",
    "subject": "Need all the activity done by the user with username = academytest02@uberip.com",
-   "status": "Working",
-   "subStatus": "In Progress",
+   "status": "Need More Information",
+   "subStatus": "Waiting on Customer",
    "account": "GE Precision Healthcare LLC",
    "owner": "Balu Chennupati",
    "manager": "Shubha",
@@ -567,12 +567,12 @@
    "cicFlag": true,
    "cicSubstatus": "Initial Impact Assessment",
    "lastPublicActivity": "2026-11-26T11:09:00Z",
-   "lastModified": "2026-11-26T13:49:34Z",
+   "lastModified": "2026-11-26T14:30:56Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 2.37,
+   "ageDays": 2.38,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -638,12 +638,12 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-25T10:31:24Z",
-   "lastModified": "2026-11-26T13:31:51Z",
+   "lastModified": "2026-11-26T14:29:58Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 8.26,
+   "ageDays": 8.27,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -700,77 +700,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-26T12:20:01+00:00",
-   "cases": {
-    "487378223": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-26T11:43:17Z",
-     "status": "Need More Information"
-    },
-    "487367238": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-26T10:46:23Z",
-     "status": "Working"
-    },
-    "487363074": {
-     "m60": 2,
-     "m30": 2,
-     "lastHuman": "2026-11-26T10:30:17Z",
-     "status": "Need More Information"
-    },
-    "487355673": {
-     "m60": 1,
-     "m30": 1,
-     "lastHuman": "2026-11-26T09:56:38Z",
-     "status": "Need More Information"
-    },
-    "487331548": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:51:23Z",
-     "status": "Need More Information"
-    },
-    "487279308": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:12:41Z",
-     "status": "Working"
-    },
-    "487220855": {
-     "m60": 3,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:13:09Z",
-     "status": "Working"
-    },
-    "487166860": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:15:32Z",
-     "status": "Call/Meeting Scheduled"
-    },
-    "487064776": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T17:38:22Z",
-     "status": "Working"
-    },
-    "486731196": {
-     "m60": 1,
-     "m30": 0,
-     "lastHuman": "2026-11-26T09:18:03Z",
-     "status": "Need More Information"
-    },
-    "484963471": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T02:42:23Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-26T12:32:22+00:00",
    "cases": {
@@ -1531,6 +1460,71 @@
      "m30": 0,
      "lastHuman": "2026-11-26T09:18:03Z",
      "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T14:33:35+00:00",
+   "cases": {
+    "487397336": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T13:23:59Z",
+     "status": "Working"
+    },
+    "487388690": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T12:49:24Z",
+     "status": "Working"
+    },
+    "487367238": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:46:23Z",
+     "status": "Working"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Need More Information"
+    },
+    "487220855": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Need More Information"
+    },
+    "487140583": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T12:40:29Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:32Z",
+     "status": "Need More Information"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:18:03Z",
+     "status": "Need More Information"
     },
     "484963471": {
      "m60": 0,
