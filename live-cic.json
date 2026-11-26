@@ -1,12 +1,82 @@
 {
  "meta": {
-  "generated": "2026-11-26T10:43:23+00:00",
+  "generated": "2026-11-26T10:54:29+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 12,
+  "totalCic": 13,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
+  {
+   "caseNum": "487367238",
+   "subject": "Request for Extension of OAuth 2.0 Device Flow Restriction",
+   "status": "Working",
+   "subStatus": "In Progress",
+   "account": "St. James's Place Management Services Limited",
+   "owner": "Baji Shaik",
+   "manager": "Jyothi",
+   "created": "2026-11-26T10:42:24Z",
+   "sev1Start": "2026-11-26T10:42:25Z",
+   "cicFlag": true,
+   "cicSubstatus": null,
+   "lastPublicActivity": null,
+   "lastModified": "2026-11-26T10:46:12Z",
+   "activeSwarm": true,
+   "isEscalated": false,
+   "redAccount": false,
+   "serviceRestored": false,
+   "ageDays": 0.01,
+   "hasBridge": false,
+   "slack": {
+    "found": true,
+    "channelId": "C0CM8ACP75X",
+    "channelName": "sev1-487367238-st-jamess-place-management-services-limited-sig",
+    "channelCreated": "2026-11-26T10:42:32Z",
+    "cicCommander": "David Ryan",
+    "cicJoinedAt": "2026-11-26T10:42:51Z",
+    "lastHumanTs": "2026-11-26T10:46:23Z",
+    "lastCicTs": "2026-11-26T10:43:13Z",
+    "humanMsgLast30m": 2,
+    "humanMsgLast60m": 2,
+    "humanMsgLast24h": 3,
+    "participants": [
+     "David Ryan",
+     "Baji Shaik",
+     "Shubha Vijayaraghavan",
+     "Kal Kaul",
+     "N.V.R.K. Prasad",
+     "Alan Saldanha",
+     "Tamara Barack",
+     "Divya Sharma",
+     "Andrew Morrison"
+    ],
+    "bridgeMentioned": false,
+    "lastBridgeTs": null,
+    "customerUpdateGiven": false,
+    "nextStepOrEtaStated": false,
+    "csmPresent": true,
+    "backlineEngaged": false,
+    "recent": [
+     {
+      "ts": "2026-11-26T10:46:23Z",
+      "author": "Shubha Vijayaraghavan",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T10:43:13Z",
+      "author": "David Ryan",
+      "text": ""
+     },
+     {
+      "ts": "2026-11-26T10:42:51Z",
+      "author": "David Ryan",
+      "text": ""
+     }
+    ],
+    "summary": "St. James's Place OAuth 2.0 Device Flow extension: 0.01d. CIC EMEA David Ryan. Working/In Progress. Owner Baji Shaik. CIC elevated-volume interim process active.",
+    "error": null
+   }
+  },
   {
    "caseNum": "487363074",
    "subject": "Messaging sessions not connecting to agent",
@@ -25,7 +95,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.01,
+   "ageDays": 0.02,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -94,7 +164,7 @@
    "isEscalated": false,
    "redAccount": true,
    "serviceRestored": false,
-   "ageDays": 0.02,
+   "ageDays": 0.03,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -147,8 +217,8 @@
   {
    "caseNum": "487358944",
    "subject": "Enquiry and impact regarding Conga Security incident.",
-   "status": "New",
-   "subStatus": "New",
+   "status": "Working",
+   "subStatus": "In Progress",
    "account": "Office Of Communications",
    "owner": "Lokesh Verma",
    "manager": "Rohit",
@@ -157,7 +227,7 @@
    "cicFlag": true,
    "cicSubstatus": "Initial Impact Assessment",
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T10:39:42Z",
+   "lastModified": "2026-11-26T10:48:55Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -290,7 +360,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.04,
+   "ageDays": 0.05,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -353,7 +423,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": true,
-   "ageDays": 0.12,
+   "ageDays": 0.13,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -417,7 +487,7 @@
    "cicFlag": true,
    "cicSubstatus": "Support - Internal Troubleshooting",
    "lastPublicActivity": "2026-11-26T05:49:31Z",
-   "lastModified": "2026-11-26T09:55:32Z",
+   "lastModified": "2026-11-26T10:44:47Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
@@ -500,7 +570,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.51,
+   "ageDays": 0.52,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -566,12 +636,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": "2026-11-26T09:53:31Z",
-   "lastModified": "2026-11-26T10:01:41Z",
+   "lastModified": "2026-11-26T10:44:29Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.7,
+   "ageDays": 0.71,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -721,7 +791,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 2.22,
+   "ageDays": 2.23,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -792,7 +862,7 @@
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 8.11,
+   "ageDays": 8.12,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -849,41 +919,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-26T08:45:47+00:00",
-   "cases": {
-    "487336670": {
-     "m60": 3,
-     "m30": 3,
-     "lastHuman": "2026-11-26T08:25:59Z",
-     "status": "Working"
-    },
-    "487331548": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:51:23Z",
-     "status": "Working"
-    },
-    "487279308": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T07:12:41Z",
-     "status": "Working"
-    },
-    "487064776": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T17:38:22Z",
-     "status": "Working"
-    },
-    "484963471": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-26T02:42:23Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-26T08:55:48+00:00",
    "cases": {
@@ -1452,6 +1487,89 @@
      "m30": 0,
      "lastHuman": "2026-11-26T10:06:38Z",
      "status": "New"
+    },
+    "487356172": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T09:58:05Z",
+     "status": "Solution Provided"
+    },
+    "487355673": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T09:56:38Z",
+     "status": "Working"
+    },
+    "487331548": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Working"
+    },
+    "487279308": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487220855": {
+     "m60": 3,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:13:09Z",
+     "status": "Working"
+    },
+    "487166860": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:15:32Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "486731196": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T09:18:03Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T10:54:29+00:00",
+   "cases": {
+    "487367238": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:46:23Z",
+     "status": "Working"
+    },
+    "487363074": {
+     "m60": 2,
+     "m30": 2,
+     "lastHuman": "2026-11-26T10:30:17Z",
+     "status": "Call/Meeting Scheduled"
+    },
+    "487360736": {
+     "m60": 1,
+     "m30": 1,
+     "lastHuman": "2026-11-26T10:17:11Z",
+     "status": "Need More Information"
+    },
+    "487358944": {
+     "m60": 1,
+     "m30": 0,
+     "lastHuman": "2026-11-26T10:06:38Z",
+     "status": "Working"
     },
     "487356172": {
      "m60": 2,
