@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-11-26T08:02:51+00:00",
+  "generated": "2026-11-26T08:12:50+00:00",
   "intervalMin": 10,
   "refreshedBy": "shubhav-crypto",
-  "totalCic": 6,
+  "totalCic": 5,
   "source": "OrgCS Case (open, Level 1 - Critical, Escalate_to_CIC__c = true) + Slack sev1 channels"
  },
  "cases": [
@@ -20,12 +20,12 @@
    "cicFlag": true,
    "cicSubstatus": null,
    "lastPublicActivity": null,
-   "lastModified": "2026-11-26T07:59:10Z",
+   "lastModified": "2026-11-26T08:07:37Z",
    "activeSwarm": true,
    "isEscalated": false,
    "redAccount": false,
    "serviceRestored": false,
-   "ageDays": 0.01,
+   "ageDays": 0.02,
    "hasBridge": false,
    "slack": {
     "found": true,
@@ -222,80 +222,6 @@
    }
   },
   {
-   "caseNum": "487166860",
-   "subject": "Reseller Community Spain - Service Contact and Contact Not Populated After Case Creation",
-   "status": "Working",
-   "subStatus": "In Progress",
-   "account": "Wolters Kluwer Tax & Accounting EU",
-   "owner": "RAJASHREE DAS",
-   "manager": "Vamsi",
-   "created": "2026-11-25T17:49:56Z",
-   "sev1Start": "2026-11-26T06:01:34Z",
-   "cicFlag": true,
-   "cicSubstatus": null,
-   "lastPublicActivity": "2026-11-26T07:20:36Z",
-   "lastModified": "2026-11-26T07:34:01Z",
-   "activeSwarm": true,
-   "isEscalated": false,
-   "redAccount": false,
-   "serviceRestored": false,
-   "ageDays": 0.58,
-   "hasBridge": false,
-   "slack": {
-    "found": true,
-    "channelId": "C0CLNQDGC1M",
-    "channelName": "sev1-487166860-wolters-kluwer-tax--accounting-eu-sig",
-    "channelCreated": "2026-11-26T06:01:39Z",
-    "cicCommander": "Poorna Chander Chiliveri",
-    "cicJoinedAt": "2026-11-26T06:02:18Z",
-    "lastHumanTs": "2026-11-26T07:41:05Z",
-    "lastCicTs": "2026-11-26T06:02:18Z",
-    "humanMsgLast30m": 3,
-    "humanMsgLast60m": 5,
-    "humanMsgLast24h": 20,
-    "participants": [
-     "Poorna Chander Chiliveri",
-     "RAJASHREE DAS",
-     "Arvind Kumar Attri",
-     "Ritu Dwivedi",
-     "Vivek Sharma",
-     "Jagadeesh Adaveni",
-     "Ravindra Ejjada",
-     "William Tse",
-     "Lindsay Cirne",
-     "Sean Chen",
-     "Madhuri Revuri",
-     "Dennis Scholten",
-     "Stijn Braspennincx"
-    ],
-    "bridgeMentioned": true,
-    "lastBridgeTs": "2026-11-26T06:04:54Z",
-    "customerUpdateGiven": false,
-    "nextStepOrEtaStated": true,
-    "csmPresent": true,
-    "backlineEngaged": true,
-    "recent": [
-     {
-      "ts": "2026-11-26T07:41:05Z",
-      "author": "Poorna Chander Chiliveri",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T07:40:44Z",
-      "author": "RAJASHREE DAS",
-      "text": ""
-     },
-     {
-      "ts": "2026-11-26T07:40:24Z",
-      "author": "Poorna Chander Chiliveri",
-      "text": ""
-     }
-    ],
-    "summary": "Wolters Kluwer Reseller Community: 0.6d. CIC EMEA Poornachander Chiliveri. Working/In Progress. Last human 13:11 IST. m30=3, m60=5.",
-    "error": null
-   }
-  },
-  {
    "caseNum": "487064776",
    "subject": "Increased number in chats being abruptly ended by the customers",
    "status": "Working",
@@ -445,17 +371,6 @@
   }
  ],
  "history": [
-  {
-   "ts": "2026-11-25T16:32:21+00:00",
-   "cases": {
-    "484884227": {
-     "m60": 0,
-     "m30": 0,
-     "lastHuman": "2026-11-25T03:09:24Z",
-     "status": "Need More Information"
-    }
-   }
-  },
   {
    "ts": "2026-11-25T16:42:18+00:00",
    "cases": {
@@ -699,6 +614,41 @@
      "m60": 5,
      "m30": 3,
      "lastHuman": "2026-11-26T07:41:05Z",
+     "status": "Working"
+    },
+    "487064776": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-25T17:38:22Z",
+     "status": "Working"
+    },
+    "484963471": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T02:42:23Z",
+     "status": "Need More Information"
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26T08:12:50+00:00",
+   "cases": {
+    "487331548": {
+     "m60": 4,
+     "m30": 2,
+     "lastHuman": "2026-11-26T07:51:23Z",
+     "status": "Working"
+    },
+    "487279308": {
+     "m60": 5,
+     "m30": 2,
+     "lastHuman": "2026-11-26T07:12:41Z",
+     "status": "Working"
+    },
+    "487220855": {
+     "m60": 0,
+     "m30": 0,
+     "lastHuman": "2026-11-26T01:42:35Z",
      "status": "Working"
     },
     "487064776": {
